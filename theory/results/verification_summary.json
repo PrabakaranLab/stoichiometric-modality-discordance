@@ -1,0 +1,29 @@
+{
+  "exact_rational_check": {
+    "exact_rational_match": true,
+    "dx_di_exact_fraction": "4760732081251850/28881519070604033",
+    "error_numerator": 0
+  },
+  "monte_carlo_10k": {
+    "exact_rational_Q_trials": "1000/1000",
+    "n_trials_6_decades": 10000,
+    "pass_2014_baseline": 10000,
+    "pass_theorem1_modality_shielding": 10000,
+    "pass_theorem2_degrader_vs_catalytic": 9999,
+    "pass_theorem2_degrader_vs_ternary_trap": 9999
+  },
+  "theorem4_general_network_check": {
+    "exact_Q_bipartite_trees_strictly_positive": "300/300",
+    "loopy_bipartite_cycle_sharpness_witness_found": true
+  },
+  "highlights": {
+    "theorem1_occupancy_max_x_fold": 2.1619,
+    "theorem1_partial_shield_biphasic_peak_x_fold": 1.2284,
+    "theorem1_partial_shield_terminal_x_fold": 1.0546,
+    "theorem1b_washout_rebound_peak_y_fold": 1.7561,
+    "theorem2_degrader_collateral_y2_peak_fold": 1.3423,
+    "theorem2_inhibitor_collateral_y2_min_fold": 0.0008,
+    "theorem3A_monophospho_erkp_bell_peak_fold": 6.1921,
+    "theorem3B_downstream_elk1p_paradoxical_peak_fold": 2.1712
+  }
+}

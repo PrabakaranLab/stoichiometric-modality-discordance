@@ -1,0 +1,691 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1080" width="1440" height="1080" font-family="Helvetica Neue, Arial, sans-serif">
+
+    <defs>
+      <style>
+        .title { font-size: 18.5px; font-weight: 700; fill: #0f172a; }
+        .subtitle { font-size: 11.4px; fill: #475569; }
+        .ptitle { font-size: 12.8px; font-weight: 700; fill: #0f172a; }
+        .psub { font-size: 10.2px; fill: #475569; }
+        .sec { font-size: 10.6px; font-weight: 700; fill: #1e293b; }
+        .axlbl { font-size: 9.9px; font-weight: 600; fill: #334155; }
+        .tick { font-size: 9.0px; fill: #475569; }
+        .leg { font-size: 9.4px; fill: #1e293b; }
+        .badge { font-size: 9.2px; font-weight: 700; }
+        .small { font-size: 8.8px; fill: #475569; }
+        .gene { font-size: 9.2px; font-weight: 600; fill: #0f172a; }
+      </style>
+    </defs>
+    
+<rect x="0" y="0" width="1440" height="1080" fill="#f8fafc"/>
+<text x="22" y="30" class="title">Figure 4 | Pan-Cancer Degrader Cytotoxicity, Dual-MS Stoichiometric Predictors &amp; Kinome-Wide Modality Non-Equivalence</text>
+<text x="22" y="48" class="subtitle">Validation of Theorems 1-4 across 25,254 raw AKT GI wells (302 lines), CCLE RPPA + Sanger ProCan DIA-MS + Broad CCLE TMT-MS, and 285 pure kinase inhibitors x DepMap 24Q2 CRISPR</text>
+<rect x="20" y="62" width="690" height="480" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="726" y="62" width="694" height="480" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="20" y="558" width="690" height="502" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="726" y="558" width="694" height="502" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="36" y="85" class="ptitle">A. Pan-Cancer AKT Degraders Convert Catalytic Cytostasis into On-Target Net Cell Death (N = 302)</text>
+<text x="36" y="102" class="psub">OSF us45v Day-0-normalized 144 h curves (25,254 wells); selective &lt;=3.33 uM window excludes 10 uM tox spike</text>
+<text x="36" y="125" class="sec">Mean Day-0 Growth Inhibition Trajectory (9 Doses)</text>
+<rect x="74" y="138" width="264.2" height="292" fill="#f0fdf4" opacity="0.7"/>
+<rect x="338.2" y="138" width="37.8" height="292" fill="#fef2f2" opacity="0.85"/>
+<text x="206.1" y="151" text-anchor="middle" font-size="8.5" font-weight="700" fill="#15803d">Selective On-Target Window (&lt;=3.33 uM)</text>
+<text x="357.1" y="162" text-anchor="middle" font-size="7.8" font-weight="700" fill="#b91c1c">10 uM</text>
+<text x="357.1" y="172" text-anchor="middle" font-size="7.8" font-weight="700" fill="#b91c1c">Tox</text>
+<line x1="74" y1="415.0" x2="376" y2="415.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="68" y="418.0" text-anchor="end" class="tick">0.0</text>
+<line x1="74" y1="340.2" x2="376" y2="340.2" stroke="#64748b" stroke-width="1.0" stroke-dasharray="4,3"/>
+<text x="68" y="343.2" text-anchor="end" class="tick">0.5</text>
+<line x1="74" y1="265.3" x2="376" y2="265.3" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="68" y="268.3" text-anchor="end" class="tick">1.0</text>
+<line x1="74" y1="190.4" x2="376" y2="190.4" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="68" y="193.4" text-anchor="end" class="tick">1.5</text>
+<text x="78" y="260.3" font-size="8.4" font-weight="700" fill="#dc2626">GI = 1.0 (Day-0 Seeding: Net Cytotoxicity Above)</text>
+<text x="78" y="336.2" font-size="8.2" fill="#475569">GI50 (50% Growth Inhibition)</text>
+<line x1="74.0" y1="430" x2="74.0" y2="434" stroke="#64748b"/>
+<text x="74.0" y="444" text-anchor="middle" font-size="8.1" fill="#475569">1.5nM</text>
+<line x1="149.5" y1="430" x2="149.5" y2="434" stroke="#64748b"/>
+<text x="149.5" y="444" text-anchor="middle" font-size="8.1" fill="#475569">14nM</text>
+<line x1="225.0" y1="430" x2="225.0" y2="434" stroke="#64748b"/>
+<text x="225.0" y="444" text-anchor="middle" font-size="8.1" fill="#475569">123nM</text>
+<line x1="262.8" y1="430" x2="262.8" y2="434" stroke="#64748b"/>
+<text x="262.8" y="444" text-anchor="middle" font-size="8.1" fill="#475569">370nM</text>
+<line x1="300.5" y1="430" x2="300.5" y2="434" stroke="#64748b"/>
+<text x="300.5" y="444" text-anchor="middle" font-size="8.1" fill="#475569">1.1uM</text>
+<line x1="338.2" y1="430" x2="338.2" y2="434" stroke="#64748b"/>
+<text x="338.2" y="444" text-anchor="middle" font-size="8.1" fill="#475569">3.3uM</text>
+<line x1="376.0" y1="430" x2="376.0" y2="434" stroke="#64748b"/>
+<text x="376.0" y="444" text-anchor="middle" font-size="8.1" fill="#475569">10uM</text>
+<line x1="74" y1="138" x2="74" y2="430" stroke="#475569" stroke-width="1.1"/>
+<line x1="74" y1="430" x2="376" y2="430" stroke="#475569" stroke-width="1.1"/>
+<text x="225.0" y="458" text-anchor="middle" class="axlbl">Concentration (144 h Head-to-Head Assay)</text>
+<text x="35" y="284.0" text-anchor="middle" class="axlbl" transform="rotate(-90 35 284.0)">Mean Normalized GI</text>
+<polyline points="74.0,414.5 111.8,415.8 149.5,413.8 187.2,412.6 225.0,408.4 262.8,397.2 300.5,378.1 338.2,358.3" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+<line x1="338.2" y1="358.3" x2="376.0" y2="337.3" stroke="#2563eb" stroke-width="1.9" stroke-dasharray="3,3" opacity="0.75"/>
+<circle cx="74.0" cy="414.5" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="111.8" cy="415.8" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="149.5" cy="413.8" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="187.2" cy="412.6" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="225.0" cy="408.4" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="262.8" cy="397.2" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="300.5" cy="378.1" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="338.2" cy="358.3" r="3.3" fill="#2563eb" stroke="#2563eb" stroke-width="1.6"/>
+<circle cx="376.0" cy="337.3" r="3.3" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+<polyline points="74.0,414.5 111.8,412.5 149.5,410.7 187.2,404.2 225.0,393.1 262.8,381.3 300.5,363.5 338.2,320.8" fill="none" stroke="#f59e0b" stroke-width="2.4"/>
+<line x1="338.2" y1="320.8" x2="376.0" y2="151.6" stroke="#f59e0b" stroke-width="1.9" stroke-dasharray="3,3" opacity="0.75"/>
+<circle cx="74.0" cy="414.5" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="111.8" cy="412.5" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="149.5" cy="410.7" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="187.2" cy="404.2" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="225.0" cy="393.1" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="262.8" cy="381.3" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="300.5" cy="363.5" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="338.2" cy="320.8" r="3.3" fill="#f59e0b" stroke="#f59e0b" stroke-width="1.6"/>
+<circle cx="376.0" cy="151.6" r="3.3" fill="#ffffff" stroke="#f59e0b" stroke-width="1.6"/>
+<polyline points="74.0,414.4 111.8,413.2 149.5,409.2 187.2,395.9 225.0,374.9 262.8,352.9 300.5,326.0 338.2,247.4" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+<line x1="338.2" y1="247.4" x2="376.0" y2="128.8" stroke="#dc2626" stroke-width="1.9" stroke-dasharray="3,3" opacity="0.75"/>
+<circle cx="74.0" cy="414.4" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="111.8" cy="413.2" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="149.5" cy="409.2" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="187.2" cy="395.9" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="225.0" cy="374.9" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="262.8" cy="352.9" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="300.5" cy="326.0" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="338.2" cy="247.4" r="3.3" fill="#dc2626" stroke="#dc2626" stroke-width="1.6"/>
+<circle cx="376.0" cy="128.8" r="3.3" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+<line x1="74" y1="471" x2="92" y2="471" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="83" cy="471" r="3.0" fill="#2563eb"/>
+<text x="98" y="474" class="leg">Ipatasertib (GDC-0068, Catalytic) (mean &lt;=1.1uM: 0.062)</text>
+<line x1="74" y1="486" x2="92" y2="486" stroke="#f59e0b" stroke-width="2.5"/>
+<circle cx="83" cy="486" r="3.0" fill="#f59e0b"/>
+<text x="98" y="489" class="leg">INY-03-041 (1st-Gen AKT PROTAC) (mean &lt;=1.1uM: 0.120)</text>
+<line x1="74" y1="501" x2="92" y2="501" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="83" cy="501" r="3.0" fill="#dc2626"/>
+<text x="98" y="504" class="leg">INY-05-040 (2nd-Gen AKT PROTAC) (mean &lt;=1.1uM: 0.209)</text>
+<text x="398" y="125" class="sec">On-Target Net Cytotoxicity (% GI &gt; 1.0)</text>
+<line x1="428" y1="340.0" x2="692" y2="340.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="423" y="343.0" text-anchor="end" class="tick">0%</text>
+<line x1="428" y1="304.4" x2="692" y2="304.4" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="423" y="307.4" text-anchor="end" class="tick">10%</text>
+<line x1="428" y1="268.7" x2="692" y2="268.7" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="423" y="271.7" text-anchor="end" class="tick">20%</text>
+<line x1="428" y1="233.1" x2="692" y2="233.1" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="423" y="236.1" text-anchor="end" class="tick">30%</text>
+<line x1="428" y1="197.5" x2="692" y2="197.5" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="423" y="200.5" text-anchor="end" class="tick">40%</text>
+<line x1="428" y1="161.8" x2="692" y2="161.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="423" y="164.8" text-anchor="end" class="tick">50%</text>
+<line x1="428" y1="144" x2="428" y2="340" stroke="#475569" stroke-width="1.1"/>
+<line x1="428" y1="340" x2="692" y2="340" stroke="#475569" stroke-width="1.1"/>
+<rect x="443.0" y="340.0" width="18.0" height="1.5" rx="2" fill="#2563eb"/>
+<text x="452.0" y="336.0" text-anchor="middle" font-size="8.0" font-weight="700" fill="#2563eb">0.0%</text>
+<rect x="463.0" y="328.2" width="18.0" height="11.8" rx="2" fill="#f59e0b"/>
+<text x="472.0" y="324.2" text-anchor="middle" font-size="8.0" font-weight="700" fill="#f59e0b">3.3%</text>
+<rect x="483.0" y="307.0" width="18.0" height="33.0" rx="2" fill="#dc2626"/>
+<text x="492.0" y="303.0" text-anchor="middle" font-size="8.0" font-weight="700" fill="#dc2626">9.3%</text>
+<text x="472.0" y="354" text-anchor="middle" class="axlbl">370 nM</text>
+<text x="472.0" y="154" text-anchor="middle" font-size="8.0" font-weight="700" fill="#0f172a">p=3.9e-09</text>
+<rect x="531.0" y="330.6" width="18.0" height="9.4" rx="2" fill="#2563eb"/>
+<text x="540.0" y="326.6" text-anchor="middle" font-size="8.0" font-weight="700" fill="#2563eb">2.6%</text>
+<rect x="551.0" y="321.1" width="18.0" height="18.9" rx="2" fill="#f59e0b"/>
+<text x="560.0" y="317.1" text-anchor="middle" font-size="8.0" font-weight="700" fill="#f59e0b">5.3%</text>
+<rect x="571.0" y="291.6" width="18.0" height="48.4" rx="2" fill="#dc2626"/>
+<text x="580.0" y="287.6" text-anchor="middle" font-size="8.0" font-weight="700" fill="#dc2626">13.6%</text>
+<text x="560.0" y="354" text-anchor="middle" class="axlbl">1.11 uM</text>
+<text x="560.0" y="154" text-anchor="middle" font-size="8.0" font-weight="700" fill="#0f172a">p=7.5e-07</text>
+<rect x="619.0" y="319.9" width="18.0" height="20.1" rx="2" fill="#2563eb"/>
+<text x="628.0" y="315.9" text-anchor="middle" font-size="8.0" font-weight="700" fill="#2563eb">5.6%</text>
+<rect x="639.0" y="289.3" width="18.0" height="50.7" rx="2" fill="#f59e0b"/>
+<text x="648.0" y="285.3" text-anchor="middle" font-size="8.0" font-weight="700" fill="#f59e0b">14.2%</text>
+<rect x="659.0" y="168.9" width="18.0" height="171.1" rx="2" fill="#dc2626"/>
+<text x="668.0" y="164.9" text-anchor="middle" font-size="8.0" font-weight="700" fill="#dc2626">48.0%</text>
+<text x="648.0" y="354" text-anchor="middle" class="axlbl">3.33 uM</text>
+<text x="648.0" y="154" text-anchor="middle" font-size="8.0" font-weight="700" fill="#0f172a">p=1.3e-34</text>
+<rect x="396" y="368" width="298" height="158" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+<text x="408" y="387" class="sec" fill="#0f172a">Theorem 1 &amp; 4.1: On-Target Genetic Alignment</text>
+<text x="408" y="405" class="small">• Sub-uM superiority (&lt;=1.11 uM): <tspan font-weight="700" fill="#dc2626">260/302 (86.1%)</tspan> lines</text>
+<text x="408" y="421" class="small">• Cytostatic-&gt;Cytotoxic (&lt;=3.33 uM): <tspan font-weight="700" fill="#dc2626">128 cell lines rescued</tspan></text>
+<text x="408" y="437" class="small">• AZ 288-line potency gain: <tspan font-weight="700" fill="#0f172a">5.3x</tspan> (287/288 lines)</text>
+<text x="408" y="458" font-size="8.9" font-weight="700" fill="#334155">Correlation with Chronos Pan-AKT Knockout (N = 226):</text>
+<text x="512" y="479" text-anchor="end" font-size="8.4" fill="#1e293b">Ipatasertib (&lt;=1.1uM)</text>
+<rect x="518" y="470" width="61.9" height="11" rx="2" fill="#2563eb"/>
+<text x="584.9" y="479" font-size="8.2" font-weight="700" fill="#2563eb">r=+0.236 (p=3.5e-04)</text>
+<text x="512" y="497" text-anchor="end" font-size="8.4" fill="#1e293b">INY-05-040 (&lt;=1.1uM)</text>
+<rect x="518" y="488" width="83.9" height="11" rx="2" fill="#dc2626"/>
+<text x="606.9" y="497" font-size="8.2" font-weight="700" fill="#dc2626">r=+0.320 (p=9.3e-07)</text>
+<text x="512" y="515" text-anchor="end" font-size="8.4" fill="#1e293b">Residual Adv. (orth)</text>
+<rect x="518" y="506" width="68.1" height="11" rx="2" fill="#7c3aed"/>
+<text x="591.1" y="515" font-size="8.2" font-weight="700" fill="#7c3aed">r=+0.259 (p=8.0e-05)</text>
+<text x="742" y="85" class="ptitle">B. Dual-MS Replicated Stoichiometric Biomarkers (209 Proteins) &amp; Leak-Free Out-of-Sample CV</text>
+<text x="742" y="102" class="psub">Deconfounding ABCB1 efflux isolates AKT flux, Bim, PP2A inhibitor ENSA &amp; sterol synthase LSS across ProCan + CCLE TMT</text>
+<text x="742" y="125" class="sec">Confounders, RPPA &amp; Dual-MS Replicated Predictors</text>
+<line x1="920.6" y1="138" x2="920.6" y2="500" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="920.6" y="513" text-anchor="middle" class="tick">-0.4</text>
+<line x1="969.4" y1="138" x2="969.4" y2="500" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="969.4" y="513" text-anchor="middle" class="tick">-0.2</text>
+<line x1="1018.2" y1="138" x2="1018.2" y2="500" stroke="#334155" stroke-width="1.2"/>
+<text x="1018.2" y="513" text-anchor="middle" class="tick">+0.0</text>
+<line x1="1067.0" y1="138" x2="1067.0" y2="500" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1067.0" y="513" text-anchor="middle" class="tick">+0.2</text>
+<line x1="1115.8" y1="138" x2="1115.8" y2="500" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1115.8" y="513" text-anchor="middle" class="tick">+0.4</text>
+<text x="1006.0" y="528" text-anchor="middle" class="axlbl">Spearman r with Clean Sub-uM PROTAC Advantage</text>
+<text x="878" y="154.7" text-anchor="end" class="gene">Doubling Time (h)</text>
+<rect x="1018.2" y="146.2" width="11.6" height="11" rx="2" fill="#94a3b8"/>
+<text x="1033.8" y="154.7" text-anchor="start" font-size="7.9" font-weight="700" fill="#94a3b8">NS</text>
+<text x="878" y="182.1" text-anchor="end" class="gene">CRBN (E3 Ligase)</text>
+<rect x="1018.2" y="173.6" width="1.5" height="11" rx="2" fill="#94a3b8"/>
+<text x="1022.8" y="182.1" text-anchor="start" font-size="7.9" font-weight="700" fill="#94a3b8">NS</text>
+<text x="878" y="209.5" text-anchor="end" class="gene">VHL (E3 Control)</text>
+<rect x="1018.2" y="201.0" width="40.0" height="11" rx="2" fill="#94a3b8"/>
+<text x="1062.2" y="209.5" text-anchor="start" font-size="7.9" font-weight="700" fill="#94a3b8">NS</text>
+<text x="878" y="236.8" text-anchor="end" class="gene">ABCB1 (MDR1 Efflux)</text>
+<rect x="935.1" y="228.3" width="83.1" height="11" rx="2" fill="#ea580c"/>
+<text x="1023.2" y="236.8" text-anchor="start" font-size="7.9" font-weight="700" fill="#ea580c">p=4.9e-09</text>
+<text x="878" y="264.2" text-anchor="end" class="gene">RPPA: Akt_pT308</text>
+<rect x="1018.2" y="255.7" width="70.7" height="11" rx="2" fill="#16a34a"/>
+<text x="1092.9" y="264.2" text-anchor="start" font-size="7.9" font-weight="700" fill="#16a34a">q=8.7e-05</text>
+<text x="878" y="291.6" text-anchor="end" class="gene">RPPA: TSC2_pT1462</text>
+<rect x="1018.2" y="283.1" width="70.2" height="11" rx="2" fill="#16a34a"/>
+<text x="1092.4" y="291.6" text-anchor="start" font-size="7.9" font-weight="700" fill="#16a34a">q=8.7e-05</text>
+<text x="878" y="319.0" text-anchor="end" class="gene">RPPA: Akt_pS473</text>
+<rect x="1018.2" y="310.5" width="61.5" height="11" rx="2" fill="#16a34a"/>
+<text x="1083.7" y="319.0" text-anchor="start" font-size="7.9" font-weight="700" fill="#16a34a">q=9.3e-04</text>
+<text x="878" y="346.4" text-anchor="end" class="gene">RPPA: Bim (Apoptosis)</text>
+<rect x="1018.2" y="337.9" width="50.6" height="11" rx="2" fill="#16a34a"/>
+<text x="1072.8" y="346.4" text-anchor="start" font-size="7.9" font-weight="700" fill="#16a34a">q=0.010</text>
+<text x="878" y="373.8" text-anchor="end" class="gene">MS: ENSA (PP2A Inh.)</text>
+<rect x="1018.2" y="364.3" width="67.1" height="5.8" rx="1.5" fill="#dc2626"/>
+<rect x="1018.2" y="371.3" width="68.5" height="5.8" rx="1.5" fill="#991b1b"/>
+<text x="1090.7" y="373.8" text-anchor="start" font-size="7.9" font-weight="700" fill="#991b1b">FDR=2.5e-04</text>
+<text x="878" y="401.2" text-anchor="end" class="gene">MS: LSS (Sterol Syn.)</text>
+<rect x="1018.2" y="391.7" width="55.5" height="5.8" rx="1.5" fill="#dc2626"/>
+<rect x="1018.2" y="398.7" width="79.3" height="5.8" rx="1.5" fill="#991b1b"/>
+<text x="1101.5" y="401.2" text-anchor="start" font-size="7.9" font-weight="700" fill="#991b1b">FDR=2.5e-04</text>
+<text x="878" y="428.5" text-anchor="end" class="gene">MS: PARP1</text>
+<rect x="1018.2" y="419.0" width="55.5" height="5.8" rx="1.5" fill="#dc2626"/>
+<rect x="1018.2" y="426.0" width="67.3" height="5.8" rx="1.5" fill="#991b1b"/>
+<text x="1089.5" y="428.5" text-anchor="start" font-size="7.9" font-weight="700" fill="#991b1b">FDR=5.8e-04</text>
+<text x="878" y="455.9" text-anchor="end" class="gene">RPPA: PKC-alpha</text>
+<rect x="963.4" y="447.4" width="54.8" height="11" rx="2" fill="#2563eb"/>
+<text x="1023.2" y="455.9" text-anchor="start" font-size="7.9" font-weight="700" fill="#2563eb">q=0.004</text>
+<text x="878" y="483.3" text-anchor="end" class="gene">MS: ANXA1 (Bypass)</text>
+<rect x="940.9" y="473.8" width="77.3" height="5.8" rx="1.5" fill="#0284c7"/>
+<rect x="902.3" y="480.8" width="115.9" height="5.8" rx="1.5" fill="#0369a1"/>
+<text x="1023.2" y="483.3" text-anchor="start" font-size="7.9" font-weight="700" fill="#0369a1">FDR=8.5e-10</text>
+<text x="1146" y="125" class="sec">Leak-Free 5-Fold Nested CV (N = 280)</text>
+<line x1="1172" y1="328.0" x2="1402" y2="328.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1167" y="331.0" text-anchor="end" class="tick">0.0</text>
+<line x1="1172" y1="273.9" x2="1402" y2="273.9" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1167" y="276.9" text-anchor="end" class="tick">0.2</text>
+<line x1="1172" y1="219.8" x2="1402" y2="219.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1167" y="222.8" text-anchor="end" class="tick">0.4</text>
+<line x1="1172" y1="165.6" x2="1402" y2="165.6" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1167" y="168.6" text-anchor="end" class="tick">0.6</text>
+<line x1="1172" y1="144" x2="1172" y2="328" stroke="#475569"/>
+<line x1="1172" y1="328" x2="1402" y2="328" stroke="#475569"/>
+<text x="1176" y="154" font-size="8.4" font-weight="700" fill="#334155">Out-of-Sample Pearson r (95% Boot CI)</text>
+<rect x="1184.8" y="228.1" width="32" height="99.9" rx="3" fill="#94a3b8"/>
+<line x1="1200.8" y1="199.6" x2="1200.8" y2="258.3" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1195.8" y1="199.6" x2="1205.8" y2="199.6" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1200.8" y="195.6" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0f172a">0.369</text>
+<text x="1200.8" y="341" text-anchor="middle" class="axlbl">M0</text>
+<rect x="1242.2" y="193.9" width="32" height="134.1" rx="3" fill="#f59e0b"/>
+<line x1="1258.2" y1="173.6" x2="1258.2" y2="218.0" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1253.2" y1="173.6" x2="1263.2" y2="173.6" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1258.2" y="169.6" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0f172a">0.496</text>
+<text x="1258.2" y="341" text-anchor="middle" class="axlbl">M1</text>
+<rect x="1299.8" y="186.9" width="32" height="141.1" rx="3" fill="#16a34a"/>
+<line x1="1315.8" y1="165.9" x2="1315.8" y2="211.1" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1310.8" y1="165.9" x2="1320.8" y2="165.9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1315.8" y="161.9" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0f172a">0.521</text>
+<text x="1315.8" y="341" text-anchor="middle" class="axlbl">M2A</text>
+<rect x="1357.2" y="182.8" width="32" height="145.2" rx="3" fill="#dc2626"/>
+<line x1="1373.2" y1="161.9" x2="1373.2" y2="207.6" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1368.2" y1="161.9" x2="1378.2" y2="161.9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1373.2" y="157.9" text-anchor="middle" font-size="8.2" font-weight="700" fill="#0f172a">0.537</text>
+<text x="1373.2" y="341" text-anchor="middle" class="axlbl">M2B</text>
+<rect x="1146" y="354" width="258" height="172" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+<text x="1156" y="372" class="sec">Cytotoxic Rescue OOS ROC-AUC (&lt;=3.33 uM)</text>
+<text x="1250" y="394" text-anchor="end" font-size="8.1" font-weight="600" fill="#1e293b">M0: Genotype+DT</text>
+<rect x="1256" y="385" width="12.2" height="12" rx="2" fill="#94a3b8"/>
+<text x="1272.2" y="394" font-size="8.0" font-weight="700" fill="#0f172a">0.549 [0.48-0.62]</text>
+<text x="1250" y="416" text-anchor="end" font-size="8.1" font-weight="600" fill="#1e293b">M1: +ABCB1 &amp; E3</text>
+<rect x="1256" y="407" width="22.2" height="12" rx="2" fill="#f59e0b"/>
+<text x="1282.2" y="416" font-size="8.0" font-weight="700" fill="#0f172a">0.589 [0.52-0.65]</text>
+<text x="1250" y="438" text-anchor="end" font-size="8.1" font-weight="600" fill="#1e293b">M2A: +Pathway</text>
+<rect x="1256" y="429" width="21.4" height="12" rx="2" fill="#16a34a"/>
+<text x="1281.4" y="438" font-size="8.0" font-weight="700" fill="#0f172a">0.586 [0.52-0.65]</text>
+<text x="1250" y="460" text-anchor="end" font-size="8.1" font-weight="600" fill="#1e293b">M2B: +In-Fold Omics</text>
+<rect x="1256" y="451" width="27.8" height="12" rx="2" fill="#dc2626"/>
+<text x="1287.8" y="460" font-size="8.0" font-weight="700" fill="#0f172a">0.611 [0.55-0.68]</text>
+<text x="1156" y="487" class="small">• M2A (Pathway) vs M1: <tspan font-weight="700" fill="#15803d">dr=+0.026 (p=0.162)</tspan></text>
+<text x="1156" y="503" class="small">• M2B (In-Fold Omics) vs M1: <tspan font-weight="700" fill="#dc2626">dr=+0.041 (p=0.128)</tspan></text>
+<text x="1156" y="518" font-size="8.0" fill="#475569">Dual-MS bars: top = ProCan DIA-MS, bottom = CCLE TMT-MS</text>
+<text x="36" y="581" class="ptitle">C. Kinome-Wide Drug-CRISPR Non-Equivalence Atlas (285 Pure Kinase Inhibitors, 76 Kinases)</text>
+<text x="36" y="598" class="psub">Theorem 4.1: Median Spearman r = +0.088; 72.3% weak/discordant (r &lt; 0.15) &amp; 15.8% inverted (r &lt; 0)</text>
+<text x="36" y="621" class="sec">Ranked Catalytic vs. Genetic Concordance Across 285 Inhibitors</text>
+<line x1="74" y1="971.6" x2="452" y2="971.6" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="68" y="974.6" text-anchor="end" class="tick">-0.2</text>
+<line x1="74" y1="882.1" x2="452" y2="882.1" stroke="#334155" stroke-width="1.2"/>
+<text x="68" y="885.1" text-anchor="end" class="tick">+0.0</text>
+<line x1="74" y1="792.6" x2="452" y2="792.6" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="68" y="795.6" text-anchor="end" class="tick">+0.2</text>
+<line x1="74" y1="703.1" x2="452" y2="703.1" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="68" y="706.1" text-anchor="end" class="tick">+0.4</text>
+<line x1="74" y1="842.9" x2="452" y2="842.9" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="448" y="837.9" text-anchor="end" font-size="8.4" font-weight="700" fill="#7c3aed">Kinome Median r = +0.088</text>
+<rect x="74.0" y="686.9" width="1.63" height="195.2" fill="#0d9488" opacity="0.88"/>
+<rect x="75.3" y="690.2" width="1.63" height="191.9" fill="#0d9488" opacity="0.88"/>
+<rect x="76.7" y="695.8" width="1.63" height="186.3" fill="#0d9488" opacity="0.88"/>
+<rect x="78.0" y="712.3" width="1.63" height="169.9" fill="#0d9488" opacity="0.88"/>
+<rect x="79.3" y="718.0" width="1.63" height="164.1" fill="#0d9488" opacity="0.88"/>
+<rect x="80.7" y="719.8" width="1.63" height="162.4" fill="#0d9488" opacity="0.88"/>
+<rect x="82.0" y="720.7" width="1.63" height="161.4" fill="#0d9488" opacity="0.88"/>
+<rect x="83.3" y="722.4" width="1.63" height="159.8" fill="#0d9488" opacity="0.88"/>
+<rect x="84.6" y="726.4" width="1.63" height="155.8" fill="#0d9488" opacity="0.88"/>
+<rect x="86.0" y="727.5" width="1.63" height="154.7" fill="#0d9488" opacity="0.88"/>
+<rect x="87.3" y="733.2" width="1.63" height="149.0" fill="#0d9488" opacity="0.88"/>
+<rect x="88.6" y="734.2" width="1.63" height="147.9" fill="#0d9488" opacity="0.88"/>
+<rect x="90.0" y="734.4" width="1.63" height="147.8" fill="#0d9488" opacity="0.88"/>
+<rect x="91.3" y="736.2" width="1.63" height="145.9" fill="#0d9488" opacity="0.88"/>
+<rect x="92.6" y="737.3" width="1.63" height="144.8" fill="#0d9488" opacity="0.88"/>
+<rect x="94.0" y="738.2" width="1.63" height="144.0" fill="#0d9488" opacity="0.88"/>
+<rect x="95.3" y="739.0" width="1.63" height="143.1" fill="#0d9488" opacity="0.88"/>
+<rect x="96.6" y="739.4" width="1.63" height="142.8" fill="#0d9488" opacity="0.88"/>
+<rect x="98.0" y="741.4" width="1.63" height="140.7" fill="#0d9488" opacity="0.88"/>
+<rect x="99.3" y="742.5" width="1.63" height="139.6" fill="#0d9488" opacity="0.88"/>
+<rect x="100.6" y="747.9" width="1.63" height="134.2" fill="#0d9488" opacity="0.88"/>
+<rect x="102.0" y="749.1" width="1.63" height="133.0" fill="#0d9488" opacity="0.88"/>
+<rect x="103.3" y="750.1" width="1.63" height="132.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="104.6" y="750.7" width="1.63" height="131.4" fill="#0d9488" opacity="0.88"/>
+<rect x="105.9" y="753.2" width="1.63" height="129.0" fill="#0d9488" opacity="0.88"/>
+<rect x="107.3" y="754.2" width="1.63" height="127.9" fill="#0d9488" opacity="0.88"/>
+<rect x="108.6" y="757.7" width="1.63" height="124.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="109.9" y="759.2" width="1.63" height="122.9" fill="#0d9488" opacity="0.88"/>
+<rect x="111.3" y="760.6" width="1.63" height="121.5" fill="#dc2626" opacity="0.88"/>
+<rect x="112.6" y="766.2" width="1.63" height="115.9" fill="#0d9488" opacity="0.88"/>
+<rect x="113.9" y="770.7" width="1.63" height="111.5" fill="#0d9488" opacity="0.88"/>
+<rect x="115.3" y="772.1" width="1.63" height="110.0" fill="#0d9488" opacity="0.88"/>
+<rect x="116.6" y="772.8" width="1.63" height="109.4" fill="#0d9488" opacity="0.88"/>
+<rect x="117.9" y="774.9" width="1.63" height="107.2" fill="#0d9488" opacity="0.88"/>
+<rect x="119.3" y="775.4" width="1.63" height="106.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="120.6" y="777.8" width="1.63" height="104.3" fill="#0d9488" opacity="0.88"/>
+<rect x="121.9" y="777.9" width="1.63" height="104.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="123.2" y="778.4" width="1.63" height="103.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="124.6" y="779.2" width="1.63" height="102.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="125.9" y="779.3" width="1.63" height="102.8" fill="#0d9488" opacity="0.88"/>
+<rect x="127.2" y="780.9" width="1.63" height="101.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="128.6" y="783.5" width="1.63" height="98.6" fill="#dc2626" opacity="0.88"/>
+<rect x="129.9" y="784.0" width="1.63" height="98.1" fill="#0d9488" opacity="0.88"/>
+<rect x="131.2" y="785.3" width="1.63" height="96.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="132.6" y="788.0" width="1.63" height="94.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="133.9" y="789.3" width="1.63" height="92.9" fill="#0d9488" opacity="0.88"/>
+<rect x="135.2" y="790.1" width="1.63" height="92.0" fill="#0d9488" opacity="0.88"/>
+<rect x="136.6" y="791.1" width="1.63" height="91.1" fill="#0d9488" opacity="0.88"/>
+<rect x="137.9" y="792.3" width="1.63" height="89.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="139.2" y="792.7" width="1.63" height="89.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="140.5" y="793.6" width="1.63" height="88.6" fill="#0d9488" opacity="0.88"/>
+<rect x="141.9" y="795.0" width="1.63" height="87.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="143.2" y="795.8" width="1.63" height="86.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="144.5" y="796.2" width="1.63" height="86.0" fill="#0d9488" opacity="0.88"/>
+<rect x="145.9" y="796.3" width="1.63" height="85.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="147.2" y="796.3" width="1.63" height="85.8" fill="#0d9488" opacity="0.88"/>
+<rect x="148.5" y="796.6" width="1.63" height="85.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="149.9" y="796.7" width="1.63" height="85.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="151.2" y="799.3" width="1.63" height="82.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="152.5" y="801.4" width="1.63" height="80.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="153.9" y="804.1" width="1.63" height="78.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="155.2" y="804.1" width="1.63" height="78.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="156.5" y="804.3" width="1.63" height="77.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="157.9" y="805.0" width="1.63" height="77.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="159.2" y="805.6" width="1.63" height="76.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="160.5" y="807.1" width="1.63" height="75.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="161.8" y="807.8" width="1.63" height="74.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="163.2" y="807.9" width="1.63" height="74.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="164.5" y="809.5" width="1.63" height="72.7" fill="#0d9488" opacity="0.88"/>
+<rect x="165.8" y="811.6" width="1.63" height="70.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="167.2" y="811.9" width="1.63" height="70.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="168.5" y="812.1" width="1.63" height="70.0" fill="#0d9488" opacity="0.88"/>
+<rect x="169.8" y="812.1" width="1.63" height="70.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="171.2" y="812.5" width="1.63" height="69.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="172.5" y="812.7" width="1.63" height="69.4" fill="#0d9488" opacity="0.88"/>
+<rect x="173.8" y="812.8" width="1.63" height="69.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="175.2" y="813.4" width="1.63" height="68.7" fill="#dc2626" opacity="0.88"/>
+<rect x="176.5" y="814.2" width="1.63" height="67.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="177.8" y="814.6" width="1.63" height="67.6" fill="#0d9488" opacity="0.88"/>
+<rect x="179.1" y="815.1" width="1.63" height="67.0" fill="#dc2626" opacity="0.88"/>
+<rect x="180.5" y="815.4" width="1.63" height="66.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="181.8" y="815.9" width="1.63" height="66.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="183.1" y="816.3" width="1.63" height="65.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="184.5" y="816.7" width="1.63" height="65.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="185.8" y="817.0" width="1.63" height="65.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="187.1" y="817.4" width="1.63" height="64.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="188.5" y="817.6" width="1.63" height="64.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="189.8" y="817.8" width="1.63" height="64.3" fill="#0d9488" opacity="0.88"/>
+<rect x="191.1" y="818.3" width="1.63" height="63.8" fill="#0d9488" opacity="0.88"/>
+<rect x="192.5" y="818.8" width="1.63" height="63.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="193.8" y="820.3" width="1.63" height="61.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="195.1" y="820.5" width="1.63" height="61.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="196.5" y="820.8" width="1.63" height="61.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="197.8" y="821.3" width="1.63" height="60.9" fill="#dc2626" opacity="0.88"/>
+<rect x="199.1" y="821.8" width="1.63" height="60.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="200.4" y="822.3" width="1.63" height="59.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="201.8" y="822.7" width="1.63" height="59.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="203.1" y="824.0" width="1.63" height="58.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="204.4" y="824.2" width="1.63" height="57.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="205.8" y="824.6" width="1.63" height="57.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="207.1" y="825.2" width="1.63" height="56.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="208.4" y="825.4" width="1.63" height="56.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="209.8" y="825.5" width="1.63" height="56.6" fill="#0d9488" opacity="0.88"/>
+<rect x="211.1" y="825.8" width="1.63" height="56.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="212.4" y="826.4" width="1.63" height="55.7" fill="#dc2626" opacity="0.88"/>
+<rect x="213.8" y="826.5" width="1.63" height="55.7" fill="#dc2626" opacity="0.88"/>
+<rect x="215.1" y="826.9" width="1.63" height="55.3" fill="#dc2626" opacity="0.88"/>
+<rect x="216.4" y="829.1" width="1.63" height="53.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="217.7" y="829.4" width="1.63" height="52.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="219.1" y="829.4" width="1.63" height="52.7" fill="#0d9488" opacity="0.88"/>
+<rect x="220.4" y="829.5" width="1.63" height="52.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="221.7" y="829.5" width="1.63" height="52.6" fill="#0d9488" opacity="0.88"/>
+<rect x="223.1" y="829.7" width="1.63" height="52.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="224.4" y="830.2" width="1.63" height="51.9" fill="#0d9488" opacity="0.88"/>
+<rect x="225.7" y="830.5" width="1.63" height="51.6" fill="#0d9488" opacity="0.88"/>
+<rect x="227.1" y="832.9" width="1.63" height="49.3" fill="#0d9488" opacity="0.88"/>
+<rect x="228.4" y="834.6" width="1.63" height="47.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="229.7" y="834.7" width="1.63" height="47.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="231.1" y="834.8" width="1.63" height="47.3" fill="#0d9488" opacity="0.88"/>
+<rect x="232.4" y="835.1" width="1.63" height="47.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="233.7" y="835.5" width="1.63" height="46.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="235.0" y="835.9" width="1.63" height="46.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="236.4" y="835.9" width="1.63" height="46.2" fill="#0d9488" opacity="0.88"/>
+<rect x="237.7" y="836.2" width="1.63" height="45.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="239.0" y="836.9" width="1.63" height="45.2" fill="#0d9488" opacity="0.88"/>
+<rect x="240.4" y="836.9" width="1.63" height="45.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="241.7" y="837.1" width="1.63" height="45.0" fill="#0d9488" opacity="0.88"/>
+<rect x="243.0" y="837.2" width="1.63" height="44.9" fill="#dc2626" opacity="0.88"/>
+<rect x="244.4" y="838.3" width="1.63" height="43.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="245.7" y="838.6" width="1.63" height="43.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="247.0" y="839.3" width="1.63" height="42.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="248.4" y="839.7" width="1.63" height="42.4" fill="#0d9488" opacity="0.88"/>
+<rect x="249.7" y="839.7" width="1.63" height="42.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="251.0" y="839.7" width="1.63" height="42.4" fill="#0d9488" opacity="0.88"/>
+<rect x="252.4" y="840.0" width="1.63" height="42.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="253.7" y="840.1" width="1.63" height="42.0" fill="#dc2626" opacity="0.88"/>
+<rect x="255.0" y="840.3" width="1.63" height="41.8" fill="#0d9488" opacity="0.88"/>
+<rect x="256.3" y="840.6" width="1.63" height="41.5" fill="#0d9488" opacity="0.88"/>
+<rect x="257.7" y="841.2" width="1.63" height="40.9" fill="#0d9488" opacity="0.88"/>
+<rect x="259.0" y="841.6" width="1.63" height="40.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="260.3" y="841.7" width="1.63" height="40.5" fill="#0d9488" opacity="0.88"/>
+<rect x="261.7" y="841.8" width="1.63" height="40.3" fill="#0d9488" opacity="0.88"/>
+<rect x="263.0" y="842.9" width="1.63" height="39.2" fill="#dc2626" opacity="0.88"/>
+<rect x="264.3" y="843.1" width="1.63" height="39.0" fill="#0d9488" opacity="0.88"/>
+<rect x="265.7" y="843.3" width="1.63" height="38.8" fill="#0d9488" opacity="0.88"/>
+<rect x="267.0" y="843.3" width="1.63" height="38.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="268.3" y="843.5" width="1.63" height="38.7" fill="#dc2626" opacity="0.88"/>
+<rect x="269.7" y="844.1" width="1.63" height="38.0" fill="#0d9488" opacity="0.88"/>
+<rect x="271.0" y="844.5" width="1.63" height="37.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="272.3" y="845.2" width="1.63" height="36.9" fill="#0d9488" opacity="0.88"/>
+<rect x="273.6" y="846.7" width="1.63" height="35.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="275.0" y="847.0" width="1.63" height="35.1" fill="#0d9488" opacity="0.88"/>
+<rect x="276.3" y="847.0" width="1.63" height="35.1" fill="#0d9488" opacity="0.88"/>
+<rect x="277.6" y="847.7" width="1.63" height="34.5" fill="#dc2626" opacity="0.88"/>
+<rect x="279.0" y="848.0" width="1.63" height="34.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="280.3" y="850.0" width="1.63" height="32.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="281.6" y="850.6" width="1.63" height="31.5" fill="#0d9488" opacity="0.88"/>
+<rect x="283.0" y="850.8" width="1.63" height="31.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="284.3" y="851.8" width="1.63" height="30.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="285.6" y="852.1" width="1.63" height="30.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="287.0" y="852.2" width="1.63" height="29.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="288.3" y="852.3" width="1.63" height="29.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="289.6" y="852.4" width="1.63" height="29.8" fill="#dc2626" opacity="0.88"/>
+<rect x="291.0" y="852.5" width="1.63" height="29.6" fill="#0d9488" opacity="0.88"/>
+<rect x="292.3" y="852.5" width="1.63" height="29.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="293.6" y="852.8" width="1.63" height="29.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="294.9" y="853.2" width="1.63" height="28.9" fill="#0d9488" opacity="0.88"/>
+<rect x="296.3" y="853.2" width="1.63" height="28.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="297.6" y="853.7" width="1.63" height="28.5" fill="#0d9488" opacity="0.88"/>
+<rect x="298.9" y="853.8" width="1.63" height="28.4" fill="#0d9488" opacity="0.88"/>
+<rect x="300.3" y="854.5" width="1.63" height="27.6" fill="#dc2626" opacity="0.88"/>
+<rect x="301.6" y="854.9" width="1.63" height="27.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="302.9" y="855.5" width="1.63" height="26.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="304.3" y="855.8" width="1.63" height="26.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="305.6" y="855.9" width="1.63" height="26.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="306.9" y="856.6" width="1.63" height="25.5" fill="#dc2626" opacity="0.88"/>
+<rect x="308.3" y="856.8" width="1.63" height="25.3" fill="#0d9488" opacity="0.88"/>
+<rect x="309.6" y="857.2" width="1.63" height="24.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="310.9" y="857.4" width="1.63" height="24.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="312.2" y="857.6" width="1.63" height="24.5" fill="#dc2626" opacity="0.88"/>
+<rect x="313.6" y="857.7" width="1.63" height="24.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="314.9" y="858.1" width="1.63" height="24.0" fill="#dc2626" opacity="0.88"/>
+<rect x="316.2" y="858.6" width="1.63" height="23.5" fill="#0d9488" opacity="0.88"/>
+<rect x="317.6" y="858.8" width="1.63" height="23.3" fill="#dc2626" opacity="0.88"/>
+<rect x="318.9" y="859.2" width="1.63" height="23.0" fill="#dc2626" opacity="0.88"/>
+<rect x="320.2" y="859.6" width="1.63" height="22.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="321.6" y="859.8" width="1.63" height="22.3" fill="#0d9488" opacity="0.88"/>
+<rect x="322.9" y="859.8" width="1.63" height="22.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="324.2" y="860.6" width="1.63" height="21.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="325.6" y="860.7" width="1.63" height="21.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="326.9" y="861.1" width="1.63" height="21.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="328.2" y="862.0" width="1.63" height="20.1" fill="#dc2626" opacity="0.88"/>
+<rect x="329.5" y="862.1" width="1.63" height="20.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="330.9" y="862.3" width="1.63" height="19.8" fill="#0d9488" opacity="0.88"/>
+<rect x="332.2" y="862.5" width="1.63" height="19.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="333.5" y="862.6" width="1.63" height="19.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="334.9" y="862.7" width="1.63" height="19.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="336.2" y="863.0" width="1.63" height="19.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="337.5" y="863.7" width="1.63" height="18.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="338.9" y="864.4" width="1.63" height="17.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="340.2" y="864.4" width="1.63" height="17.7" fill="#dc2626" opacity="0.88"/>
+<rect x="341.5" y="865.0" width="1.63" height="17.1" fill="#0d9488" opacity="0.88"/>
+<rect x="342.9" y="865.5" width="1.63" height="16.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="344.2" y="865.8" width="1.63" height="16.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="345.5" y="865.8" width="1.63" height="16.3" fill="#dc2626" opacity="0.88"/>
+<rect x="346.9" y="865.9" width="1.63" height="16.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="348.2" y="865.9" width="1.63" height="16.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="349.5" y="866.2" width="1.63" height="15.9" fill="#dc2626" opacity="0.88"/>
+<rect x="350.8" y="866.4" width="1.63" height="15.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="352.2" y="866.6" width="1.63" height="15.6" fill="#dc2626" opacity="0.88"/>
+<rect x="353.5" y="867.0" width="1.63" height="15.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="354.8" y="867.2" width="1.63" height="14.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="356.2" y="867.2" width="1.63" height="14.9" fill="#dc2626" opacity="0.88"/>
+<rect x="357.5" y="867.3" width="1.63" height="14.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="358.8" y="867.5" width="1.63" height="14.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="360.2" y="867.9" width="1.63" height="14.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="361.5" y="868.2" width="1.63" height="14.0" fill="#0d9488" opacity="0.88"/>
+<rect x="362.8" y="868.7" width="1.63" height="13.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="364.2" y="869.3" width="1.63" height="12.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="365.5" y="869.4" width="1.63" height="12.7" fill="#0d9488" opacity="0.88"/>
+<rect x="366.8" y="869.8" width="1.63" height="12.4" fill="#dc2626" opacity="0.88"/>
+<rect x="368.1" y="870.6" width="1.63" height="11.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="369.5" y="871.4" width="1.63" height="10.7" fill="#0d9488" opacity="0.88"/>
+<rect x="370.8" y="871.5" width="1.63" height="10.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="372.1" y="871.7" width="1.63" height="10.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="373.5" y="871.7" width="1.63" height="10.4" fill="#94a3b8" opacity="0.88"/>
+<rect x="374.8" y="872.0" width="1.63" height="10.2" fill="#0d9488" opacity="0.88"/>
+<rect x="376.1" y="872.0" width="1.63" height="10.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="377.5" y="872.4" width="1.63" height="9.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="378.8" y="872.4" width="1.63" height="9.8" fill="#0d9488" opacity="0.88"/>
+<rect x="380.1" y="872.9" width="1.63" height="9.2" fill="#0d9488" opacity="0.88"/>
+<rect x="381.5" y="873.6" width="1.63" height="8.5" fill="#0d9488" opacity="0.88"/>
+<rect x="382.8" y="874.0" width="1.63" height="8.1" fill="#dc2626" opacity="0.88"/>
+<rect x="384.1" y="874.7" width="1.63" height="7.5" fill="#dc2626" opacity="0.88"/>
+<rect x="385.5" y="875.1" width="1.63" height="7.0" fill="#dc2626" opacity="0.88"/>
+<rect x="386.8" y="876.4" width="1.63" height="5.7" fill="#dc2626" opacity="0.88"/>
+<rect x="388.1" y="876.6" width="1.63" height="5.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="389.4" y="878.0" width="1.63" height="4.2" fill="#dc2626" opacity="0.88"/>
+<rect x="390.8" y="880.1" width="1.63" height="2.1" fill="#0d9488" opacity="0.88"/>
+<rect x="392.1" y="880.1" width="1.63" height="2.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="393.4" y="882.1" width="1.63" height="1.5" fill="#94a3b8" opacity="0.88"/>
+<rect x="394.8" y="882.1" width="1.63" height="1.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="396.1" y="882.1" width="1.63" height="1.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="397.4" y="882.1" width="1.63" height="1.9" fill="#dc2626" opacity="0.88"/>
+<rect x="398.8" y="882.1" width="1.63" height="2.0" fill="#0d9488" opacity="0.88"/>
+<rect x="400.1" y="882.1" width="1.63" height="2.1" fill="#dc2626" opacity="0.88"/>
+<rect x="401.4" y="882.1" width="1.63" height="2.2" fill="#0d9488" opacity="0.88"/>
+<rect x="402.8" y="882.1" width="1.63" height="2.2" fill="#0d9488" opacity="0.88"/>
+<rect x="404.1" y="882.1" width="1.63" height="2.8" fill="#0d9488" opacity="0.88"/>
+<rect x="405.4" y="882.1" width="1.63" height="2.9" fill="#dc2626" opacity="0.88"/>
+<rect x="406.7" y="882.1" width="1.63" height="4.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="408.1" y="882.1" width="1.63" height="4.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="409.4" y="882.1" width="1.63" height="4.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="410.7" y="882.1" width="1.63" height="4.7" fill="#0d9488" opacity="0.88"/>
+<rect x="412.1" y="882.1" width="1.63" height="6.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="413.4" y="882.1" width="1.63" height="6.0" fill="#94a3b8" opacity="0.88"/>
+<rect x="414.7" y="882.1" width="1.63" height="6.8" fill="#0d9488" opacity="0.88"/>
+<rect x="416.1" y="882.1" width="1.63" height="7.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="417.4" y="882.1" width="1.63" height="8.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="418.7" y="882.1" width="1.63" height="8.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="420.1" y="882.1" width="1.63" height="9.7" fill="#94a3b8" opacity="0.88"/>
+<rect x="421.4" y="882.1" width="1.63" height="10.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="422.7" y="882.1" width="1.63" height="10.9" fill="#0d9488" opacity="0.88"/>
+<rect x="424.0" y="882.1" width="1.63" height="12.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="425.4" y="882.1" width="1.63" height="12.9" fill="#0d9488" opacity="0.88"/>
+<rect x="426.7" y="882.1" width="1.63" height="13.1" fill="#dc2626" opacity="0.88"/>
+<rect x="428.0" y="882.1" width="1.63" height="14.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="429.4" y="882.1" width="1.63" height="15.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="430.7" y="882.1" width="1.63" height="19.0" fill="#0d9488" opacity="0.88"/>
+<rect x="432.0" y="882.1" width="1.63" height="20.7" fill="#0d9488" opacity="0.88"/>
+<rect x="433.4" y="882.1" width="1.63" height="22.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="434.7" y="882.1" width="1.63" height="23.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="436.0" y="882.1" width="1.63" height="25.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="437.4" y="882.1" width="1.63" height="28.1" fill="#94a3b8" opacity="0.88"/>
+<rect x="438.7" y="882.1" width="1.63" height="28.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="440.0" y="882.1" width="1.63" height="29.2" fill="#94a3b8" opacity="0.88"/>
+<rect x="441.4" y="882.1" width="1.63" height="31.8" fill="#dc2626" opacity="0.88"/>
+<rect x="442.7" y="882.1" width="1.63" height="32.4" fill="#dc2626" opacity="0.88"/>
+<rect x="444.0" y="882.1" width="1.63" height="34.6" fill="#dc2626" opacity="0.88"/>
+<rect x="445.3" y="882.1" width="1.63" height="34.8" fill="#94a3b8" opacity="0.88"/>
+<rect x="446.7" y="882.1" width="1.63" height="36.3" fill="#94a3b8" opacity="0.88"/>
+<rect x="448.0" y="882.1" width="1.63" height="40.6" fill="#94a3b8" opacity="0.88"/>
+<rect x="449.3" y="882.1" width="1.63" height="41.9" fill="#94a3b8" opacity="0.88"/>
+<rect x="450.7" y="882.1" width="1.63" height="65.2" fill="#dc2626" opacity="0.88"/>
+<rect x="452.0" y="882.1" width="1.63" height="69.9" fill="#dc2626" opacity="0.88"/>
+<line x1="74" y1="636" x2="74" y2="994" stroke="#475569"/>
+<line x1="74" y1="994" x2="452" y2="994" stroke="#475569"/>
+<text x="263.0" y="1012" text-anchor="middle" class="axlbl">Rank Across 285 Pure Kinase Inhibitors (N &gt;= 200 Cell Lines Each)</text>
+<text x="35" y="815.0" text-anchor="middle" class="axlbl" transform="rotate(-90 35 815.0)">Spearman r (Drug 1-AUC vs. -Target CRISPR)</text>
+<text x="82" y="690.9" font-size="8.3" font-weight="700" fill="#0f766e">• poziotinib (EGFR, r=+0.44)</text>
+<text x="102" y="704.2" font-size="8.3" font-weight="700" fill="#0f766e">• taselisib (PIK3CA, r=+0.43)</text>
+<text x="444" y="964.0" text-anchor="end" font-size="8.3" font-weight="700" fill="#b91c1c">NVP-TAE226 (PTK2/FAK, r=-0.16) •</text>
+<rect x="74" y="1020" width="10" height="10" rx="2" fill="#0d9488"/>
+<text x="88" y="1028" font-size="8.5" fill="#1e293b">Single-Axis RTK / Lipid Oncogene</text>
+<rect x="74" y="1034" width="10" height="10" rx="2" fill="#dc2626"/>
+<text x="88" y="1042" font-size="8.5" fill="#1e293b">Multi-Domain Scaffold Hub (FAK/IGF1R/SYK/JNK)</text>
+<rect x="309" y="1020" width="10" height="10" rx="2" fill="#94a3b8"/>
+<text x="323" y="1028" font-size="8.5" fill="#1e293b">Other Ser/Thr &amp; Cell-Cycle</text>
+<text x="470" y="621" class="sec">Catalytic vs. Scaffold Kinases</text>
+<line x1="500" y1="834.0" x2="690" y2="834.0" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="495" y="837.0" text-anchor="end" class="tick">-0.1</text>
+<line x1="500" y1="790.9" x2="690" y2="790.9" stroke="#334155" stroke-width="1.0"/>
+<text x="495" y="793.9" text-anchor="end" class="tick">+0.0</text>
+<line x1="500" y1="747.8" x2="690" y2="747.8" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="495" y="750.8" text-anchor="end" class="tick">+0.1</text>
+<line x1="500" y1="704.7" x2="690" y2="704.7" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="495" y="707.7" text-anchor="end" class="tick">+0.2</text>
+<line x1="500" y1="661.6" x2="690" y2="661.6" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="495" y="664.6" text-anchor="end" class="tick">+0.3</text>
+<line x1="500" y1="640" x2="500" y2="834" stroke="#475569"/>
+<line x1="500" y1="834" x2="690" y2="834" stroke="#475569"/>
+<rect x="523.5" y="721.5" width="48" height="69.4" rx="3" fill="#0d9488"/>
+<text x="547.5" y="716.5" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0d9488">mean +0.161</text>
+<text x="547.5" y="847" text-anchor="middle" class="axlbl">Single-Axis</text>
+<text x="547.5" y="858" text-anchor="middle" class="small">(N=97) med +0.12</text>
+<rect x="618.5" y="770.9" width="48" height="20.0" rx="3" fill="#dc2626"/>
+<text x="642.5" y="765.9" text-anchor="middle" font-size="8.5" font-weight="700" fill="#dc2626">mean +0.046</text>
+<text x="642.5" y="847" text-anchor="middle" class="axlbl">Scaffold Hub</text>
+<text x="642.5" y="858" text-anchor="middle" class="small">(N=41) med +0.04</text>
+<text x="595.0" y="652" text-anchor="middle" font-size="8.6" font-weight="700" fill="#0f172a">Welch p = 1.0e-08</text>
+<rect x="470" y="872" width="224" height="172" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+<text x="480" y="890" class="sec">PTK2 (FAK) Scaffold Discordance</text>
+<text x="480" y="905" class="small">FERM/FAT scaffold survives ATP blockade:</text>
+<text x="482" y="922" font-size="8.4" fill="#1e293b">• <tspan font-weight="700">defactinib</tspan>: <tspan font-weight="700" fill="#dc2626">r = +0.028</tspan> (N=300)</text>
+<text x="482" y="942" font-size="8.4" fill="#1e293b">• <tspan font-weight="700">NVP-TAE226</tspan>: <tspan font-weight="700" fill="#dc2626">r = -0.156</tspan> (N=386)</text>
+<text x="480" y="1012" class="small">• Positive FDR&lt;0.05: <tspan font-weight="700" fill="#0f172a">109/285 (38.2%)</tspan></text>
+<text x="480" y="1028" class="small">• Inverted (r &lt; 0): <tspan font-weight="700" fill="#dc2626">45/285 (15.8%)</tspan></text>
+<text x="742" y="581" class="ptitle">D. Three Stoichiometric Mechanisms Govern Pan-Cancer Modality Inversion (Theorems 1, 2 &amp; 3)</text>
+<text x="742" y="598" class="psub">Interfacial RAF dimer transactivation, branched mTORC1 FRB allostery, and dual-MS CDK6:CDK4 paralog stoichiometry</text>
+<text x="742" y="621" class="sec">1. Interfacial Dimer Transactivation: RAF Monomer vs. Pan-RAF Dimer Inhibitors (PRISM Viability AUC)</text>
+<rect x="1208.3" y="632" width="185.7" height="140" fill="#fef2f2" opacity="0.8"/>
+<text x="1301.1" y="644" text-anchor="middle" font-size="8.2" font-weight="700" fill="#b91c1c">Paradoxical Growth Surge (AUC &gt; 1.0)</text>
+<line x1="911.1" y1="632" x2="911.1" y2="772" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="911.1" y="784" text-anchor="middle" class="tick">0.6</text>
+<line x1="1059.7" y1="632" x2="1059.7" y2="772" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1059.7" y="784" text-anchor="middle" class="tick">0.8</text>
+<line x1="1208.3" y1="632" x2="1208.3" y2="772" stroke="#dc2626" stroke-width="1.3"/>
+<text x="1208.3" y="784" text-anchor="middle" class="tick">1.0</text>
+<line x1="1356.9" y1="632" x2="1356.9" y2="772" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1356.9" y="784" text-anchor="middle" class="tick">1.2</text>
+<text x="868" y="663.0" text-anchor="end" class="gene">Dabrafenib (Monomer)</text>
+<line x1="960.2" y1="660.0" x2="1177.9" y2="660.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="960.2" cy="660.0" r="4.5" fill="#2563eb"/>
+<circle cx="1177.9" cy="660.0" r="4.8" fill="#0d9488"/>
+<text x="1184.9" y="663.0" font-size="8.0" font-weight="700" fill="#0d9488">RAS AUC=0.96 (20% &gt;1)</text>
+<text x="868" y="695.0" text-anchor="end" class="gene">Vemurafenib (Monomer)</text>
+<line x1="1099.5" y1="692.0" x2="1259.8" y2="692.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="1099.5" cy="692.0" r="4.5" fill="#2563eb"/>
+<circle cx="1259.8" cy="692.0" r="4.8" fill="#dc2626"/>
+<text x="1266.8" y="695.0" font-size="8.0" font-weight="700" fill="#dc2626">RAS AUC=1.07 (45% &gt;1)</text>
+<text x="868" y="727.0" text-anchor="end" class="gene">Encorafenib (Monomer)</text>
+<line x1="1055.3" y1="724.0" x2="1323.7" y2="724.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="1055.3" cy="724.0" r="4.5" fill="#2563eb"/>
+<circle cx="1323.7" cy="724.0" r="4.8" fill="#dc2626"/>
+<text x="1330.7" y="727.0" font-size="8.0" font-weight="700" fill="#dc2626">RAS AUC=1.16 (54% &gt;1)</text>
+<text x="868" y="759.0" text-anchor="end" class="gene">AZ-628 (Pan-RAF Dimer)</text>
+<line x1="1097.7" y1="756.0" x2="1172.0" y2="756.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="1097.7" cy="756.0" r="4.5" fill="#2563eb"/>
+<circle cx="1172.0" cy="756.0" r="4.8" fill="#0d9488"/>
+<text x="1179.0" y="759.0" font-size="8.0" font-weight="700" fill="#0d9488">RAS AUC=0.95 (25% &gt;1)</text>
+<circle cx="884" cy="796" r="4" fill="#2563eb"/>
+<text x="892" y="799" font-size="8.4" fill="#1e293b">BRAF-Hotspot Mutant (Monomer Oncogene)</text>
+<circle cx="1099" cy="796" r="4" fill="#dc2626"/>
+<text x="1107" y="799" font-size="8.4" fill="#1e293b">KRAS/NRAS-Hotspot (Dimer Transactivation; Vem vs AZ-628 p=1.8e-07)</text>
+<text x="742" y="820" class="sec">2. mTOR FRB Allosteric vs. Catalytic</text>
+<line x1="848.5" y1="834" x2="848.5" y2="1026" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="848.5" y="1038" text-anchor="middle" class="tick">-0.1</text>
+<line x1="900.9" y1="834" x2="900.9" y2="1026" stroke="#334155" stroke-width="1.0"/>
+<text x="900.9" y="1038" text-anchor="middle" class="tick">+0.0</text>
+<line x1="953.2" y1="834" x2="953.2" y2="1026" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="953.2" y="1038" text-anchor="middle" class="tick">+0.1</text>
+<line x1="1005.6" y1="834" x2="1005.6" y2="1026" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1005.6" y="1038" text-anchor="middle" class="tick">+0.2</text>
+<text x="948.0" y="1051" text-anchor="middle" class="axlbl">Spearman r (RPTOR CRISPR / RPPA pS6)</text>
+<text x="833" y="856.2" text-anchor="end" font-size="8.4" font-weight="600" fill="#0f172a">Everolimus (FRB)</text>
+<rect x="900.9" y="846.2" width="114.5" height="6" rx="1.5" fill="#7c3aed"/>
+<rect x="900.9" y="853.7" width="6.9" height="6" rx="1.5" fill="#ec4899"/>
+<text x="833" y="894.6" text-anchor="end" font-size="8.4" font-weight="600" fill="#0f172a">Temsirolimus (FRB)</text>
+<rect x="900.9" y="884.6" width="108.6" height="6" rx="1.5" fill="#7c3aed"/>
+<rect x="900.9" y="892.1" width="54.0" height="6" rx="1.5" fill="#ec4899"/>
+<text x="833" y="933.0" text-anchor="end" font-size="8.4" font-weight="600" fill="#0f172a">Sirolimus (FRB)</text>
+<rect x="900.9" y="923.0" width="102.2" height="6" rx="1.5" fill="#7c3aed"/>
+<rect x="900.9" y="930.5" width="36.0" height="6" rx="1.5" fill="#ec4899"/>
+<text x="833" y="971.4" text-anchor="end" font-size="8.4" font-weight="600" fill="#0f172a">AZD2014 (Catalytic)</text>
+<rect x="900.9" y="961.4" width="44.4" height="6" rx="1.5" fill="#64748b"/>
+<rect x="861.7" y="968.9" width="39.1" height="6" rx="1.5" fill="#94a3b8"/>
+<text x="833" y="1009.8" text-anchor="end" font-size="8.4" font-weight="600" fill="#0f172a">PP242 (Catalytic)</text>
+<rect x="900.9" y="999.8" width="36.3" height="6" rx="1.5" fill="#64748b"/>
+<rect x="864.0" y="1007.3" width="36.8" height="6" rx="1.5" fill="#94a3b8"/>
+<text x="1080" y="820" class="sec">3. CDK6:CDK4 Stoichiometry vs. p16 Bypass</text>
+<line x1="1226.3" y1="834" x2="1226.3" y2="1026" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1226.3" y="1038" text-anchor="middle" class="tick">-0.2</text>
+<line x1="1277.4" y1="834" x2="1277.4" y2="1026" stroke="#334155" stroke-width="1.0"/>
+<text x="1277.4" y="1038" text-anchor="middle" class="tick">+0.0</text>
+<line x1="1328.5" y1="834" x2="1328.5" y2="1026" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1328.5" y="1038" text-anchor="middle" class="tick">+0.2</text>
+<line x1="1379.6" y1="834" x2="1379.6" y2="1026" stroke="#e2e8f0" stroke-width="1.0"/>
+<text x="1379.6" y="1038" text-anchor="middle" class="tick">+0.4</text>
+<text x="1294.0" y="1051" text-anchor="middle" class="axlbl">Spearman r (ProCan DIA / CCLE TMT)</text>
+<text x="1183" y="856.2" text-anchor="end" font-size="8.3" font-weight="600" fill="#0f172a">Palb: CDK6/4->Disc</text>
+<rect x="1277.4" y="846.2" width="92.5" height="6" rx="1.5" fill="#dc2626"/>
+<rect x="1277.4" y="853.7" width="117.0" height="6" rx="1.5" fill="#991b1b"/>
+<text x="1183" y="894.6" text-anchor="end" font-size="8.3" font-weight="600" fill="#0f172a">Ribo: CDK6/4->Disc</text>
+<rect x="1277.4" y="884.6" width="96.3" height="6" rx="1.5" fill="#dc2626"/>
+<rect x="1277.4" y="892.1" width="135.5" height="6" rx="1.5" fill="#991b1b"/>
+<text x="1183" y="933.0" text-anchor="end" font-size="8.3" font-weight="600" fill="#0f172a">Abem: CDK6/4->Disc</text>
+<rect x="1277.4" y="923.0" width="97.2" height="6" rx="1.5" fill="#dc2626"/>
+<rect x="1277.4" y="930.5" width="144.8" height="6" rx="1.5" fill="#991b1b"/>
+<text x="1183" y="971.4" text-anchor="end" font-size="8.3" font-weight="600" fill="#0f172a">p16 -> Palbociclib</text>
+<rect x="1245.0" y="961.4" width="32.4" height="6" rx="1.5" fill="#0284c7"/>
+<rect x="1214.2" y="968.9" width="63.2" height="6" rx="1.5" fill="#0369a1"/>
+<text x="1183" y="1009.8" text-anchor="end" font-size="8.3" font-weight="600" fill="#0f172a">p16 -> Dual CRISPR</text>
+<rect x="1260.7" y="999.8" width="16.7" height="6" rx="1.5" fill="#0284c7"/>
+<rect x="1226.2" y="1007.3" width="51.2" height="6" rx="1.5" fill="#0369a1"/>
+</svg>

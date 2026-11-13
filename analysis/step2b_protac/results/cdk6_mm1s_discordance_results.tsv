@@ -1,0 +1,4 @@
+id	gene	ols_resid_Palb_24h	ols_resid_BSJ_24h	ols_resid_Pom_24h	ols_resid_PomPalb_24h	ols_resid_YKL_24h	raw_phospho_Palb_24h	raw_phospho_BSJ_24h	prot_Palb_24h	prot_BSJ_24h	q_phospho_Palb_24h	q_phospho_BSJ_24h	abundance_invariant_raw_flip
+GTPBP2.82.S.1	GTPBP2	1.58	-2.842	-1.356	-2.442	-3.167	1.329	-2.591	-0.643	0.745	0.3866965	0.008872152	1
+NEDD1.404.S.1	NEDD1	1.514	-1.933	0.451	0.112	0.448	0.835	-2.242	-1.737	-0.915		0.0183807	1
+GTSE1.439.S.1	GTSE1	-1.5	1.174	1.465	0.736	1.679	-5.119	-1.836	-9.263	-8.911	0.03121681	0.1239401	0

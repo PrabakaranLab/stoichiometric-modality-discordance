@@ -1,0 +1,451 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1060" width="1440" height="1060" font-family="Helvetica Neue, Arial, sans-serif">
+
+    <defs>
+      <style>
+        .title { font-size: 19px; font-weight: 700; fill: #0f172a; }
+        .subtitle { font-size: 11.6px; fill: #475569; }
+        .ptitle { font-size: 13.0px; font-weight: 700; fill: #0f172a; }
+        .psub { font-size: 10.4px; fill: #475569; }
+        .sec { font-size: 10.7px; font-weight: 700; fill: #1e293b; }
+        .axlbl { font-size: 10.1px; font-weight: 600; fill: #334155; }
+        .tick { font-size: 9.3px; fill: #475569; }
+        .leg { font-size: 9.6px; fill: #1e293b; }
+        .badge { font-size: 9.3px; font-weight: 700; }
+        .small { font-size: 9.0px; fill: #475569; }
+        .gene { font-size: 9.4px; font-weight: 600; fill: #0f172a; }
+      </style>
+    </defs>
+    
+<rect x="0" y="0" width="1440" height="1060" fill="#f8fafc"/>
+<text x="22" y="31" class="title">Figure 3 | Empirical Validation of Inhibitor-Degrader Discordance &amp; Non-Catalytic Scaffolding Across Kinase Networks</text>
+<text x="22" y="49" class="subtitle">Multi-omic validation of Theorems 1(3), 2, 2b &amp; 4 across AKT (MOLT4 MS3 + 10 h RNA/TF + COSMOS), BTK-WT / T474I / L528W (PXD039012, 871 unique pY sites), and CDK6 (PXD021265)</text>
+<rect x="20" y="64" width="690" height="468" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="726" y="64" width="694" height="468" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="20" y="548" width="690" height="492" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<rect x="726" y="548" width="694" height="492" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="36" y="88" class="ptitle">A. AKT PROTAC (INY-05-040) vs. Parental GDC-0068: Target Inversion &amp; 10 h Transcriptomic Flip</text>
+<text x="36" y="105" class="psub">Erickson et al. Sci. Signal. 2024 (7,428 proteins, 4 h MS3) + Measured 10 h RNA/TF t-Statistics &amp; COSMOS Ensembles</text>
+<text x="36" y="130" class="sec">Target Depletion vs. CRBN Specificity (4 h)</text>
+<line x1="127.1" y1="146" x2="127.1" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="127.1" y="470" text-anchor="middle" class="tick">-4</text>
+<line x1="165.3" y1="146" x2="165.3" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="165.3" y="470" text-anchor="middle" class="tick">-3</text>
+<line x1="203.5" y1="146" x2="203.5" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="203.5" y="470" text-anchor="middle" class="tick">-2</text>
+<line x1="241.6" y1="146" x2="241.6" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="241.6" y="470" text-anchor="middle" class="tick">-1</text>
+<line x1="279.8" y1="146" x2="279.8" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="279.8" y="470" text-anchor="middle" class="tick">+0</text>
+<line x1="318.0" y1="146" x2="318.0" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="318.0" y="470" text-anchor="middle" class="tick">+1</text>
+<line x1="279.8" y1="146" x2="279.8" y2="456" stroke="#64748b" stroke-width="1.2"/>
+<text x="213.0" y="486" text-anchor="middle" class="axlbl">Protein log2FC (250 nM INY-05-040, 4 h)</text>
+<text x="102" y="166.7" text-anchor="end" class="gene">AKT1 (#1)</text>
+<rect x="126.6" y="155.2" width="153.3" height="16" rx="2.5" fill="#0284c7"/>
+<text x="130.6" y="166.4" class="small" fill="#ffffff" font-weight="700">-93.8%***</text>
+<text x="102" y="201.2" text-anchor="end" class="gene">AKT2 (#2)</text>
+<rect x="173.8" y="189.7" width="106.1" height="16" rx="2.5" fill="#0284c7"/>
+<text x="177.8" y="200.9" class="small" fill="#ffffff" font-weight="700">-85.4%***</text>
+<text x="102" y="235.6" text-anchor="end" class="gene">AKT3 (#3)</text>
+<rect x="178.9" y="224.1" width="101.0" height="16" rx="2.5" fill="#0284c7"/>
+<text x="182.9" y="235.3" class="small" fill="#ffffff" font-weight="700">-84.0%**</text>
+<text x="102" y="270.1" text-anchor="end" class="gene">PDPK1</text>
+<rect x="276.3" y="258.6" width="3.5" height="16" rx="2.5" fill="#94a3b8"/>
+<text x="284.8" y="269.8" class="small">NS</text>
+<text x="102" y="304.5" text-anchor="end" class="gene">MTOR</text>
+<rect x="279.8" y="293.0" width="5.8" height="16" rx="2.5" fill="#94a3b8"/>
+<text x="290.6" y="304.2" class="small">NS</text>
+<text x="102" y="338.9" text-anchor="end" class="gene">IKZF1</text>
+<rect x="279.8" y="327.4" width="2.6" height="16" rx="2.5" fill="#64748b"/>
+<text x="287.4" y="338.6" class="small">spared</text>
+<text x="102" y="373.4" text-anchor="end" class="gene">IKZF3</text>
+<rect x="279.8" y="361.9" width="5.5" height="16" rx="2.5" fill="#64748b"/>
+<text x="290.3" y="373.1" class="small">spared</text>
+<text x="102" y="407.8" text-anchor="end" class="gene">ZFP91</text>
+<rect x="278.9" y="396.3" width="2.0" height="16" rx="2.5" fill="#64748b"/>
+<text x="284.8" y="407.5" class="small">spared</text>
+<text x="102" y="442.3" text-anchor="end" class="gene">GSPT1</text>
+<rect x="278.9" y="430.8" width="2.0" height="16" rx="2.5" fill="#64748b"/>
+<text x="284.8" y="442.0" class="small">spared</text>
+<rect x="34" y="494" width="292" height="26" rx="5" fill="#eff6ff" stroke="#bfdbfe"/>
+<text x="42" y="511" class="badge" fill="#1d4ed8">Thm 1: GDC-0068 locks AKT pT308 +3.4-20x vs PROTAC -94%</text>
+<text x="344" y="130" class="sec">Measured 10 h Experimental t-Scores (SREBP Flip &amp; RTKs)</text>
+<line x1="448.0" y1="146" x2="448.0" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="448.0" y="470" text-anchor="middle" class="tick">-5</text>
+<line x1="507.5" y1="146" x2="507.5" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="507.5" y="470" text-anchor="middle" class="tick">+0</text>
+<line x1="567.0" y1="146" x2="567.0" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="567.0" y="470" text-anchor="middle" class="tick">+5</text>
+<line x1="626.5" y1="146" x2="626.5" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="626.5" y="470" text-anchor="middle" class="tick">+10</text>
+<line x1="686.0" y1="146" x2="686.0" y2="456" stroke="#f1f5f9" stroke-width="1"/>
+<text x="686.0" y="470" text-anchor="middle" class="tick">+15</text>
+<line x1="507.5" y1="146" x2="507.5" y2="456" stroke="#64748b" stroke-width="1.2"/>
+<text x="567.0" y="486" text-anchor="middle" class="axlbl">Experimental Differential t-Statistic (10 h vs DMSO)</text>
+<line x1="344" y1="249.3" x2="696" y2="249.3" stroke="#cbd5e1" stroke-dasharray="4,3"/>
+<text x="436" y="166.7" text-anchor="end" class="gene" fill="#15803d">IRS2 mRNA</text>
+<line x1="611.4" y1="163.2" x2="678.9" y2="163.2" stroke="#cbd5e1" stroke-width="2.4"/>
+<rect x="606.9" y="158.7" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="678.9" cy="163.2" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="201.2" text-anchor="end" class="gene" fill="#15803d">ERBB3 mRNA</text>
+<line x1="596.0" y1="197.7" x2="657.2" y2="197.7" stroke="#cbd5e1" stroke-width="2.4"/>
+<rect x="591.5" y="193.2" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="657.2" cy="197.7" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="235.6" text-anchor="end" class="gene" fill="#15803d">AHR (VIPER)</text>
+<line x1="540.5" y1="232.1" x2="575.0" y2="232.1" stroke="#cbd5e1" stroke-width="2.4"/>
+<rect x="536.0" y="227.6" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="575.0" cy="232.1" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="270.1" text-anchor="end" class="gene" fill="#0f172a">MSMO1 mRNA*</text>
+<line x1="467.1" y1="266.6" x2="568.3" y2="266.6" stroke="#fca5a5" stroke-width="2.4"/>
+<rect x="462.6" y="262.1" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="568.3" cy="266.6" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="304.5" text-anchor="end" class="gene" fill="#0f172a">INSIG1 mRNA*</text>
+<line x1="490.9" y1="301.0" x2="572.8" y2="301.0" stroke="#fca5a5" stroke-width="2.4"/>
+<rect x="486.4" y="296.5" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="572.8" cy="301.0" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="338.9" text-anchor="end" class="gene" fill="#0f172a">LDLR mRNA*</text>
+<line x1="499.8" y1="335.4" x2="572.4" y2="335.4" stroke="#fca5a5" stroke-width="2.4"/>
+<rect x="495.3" y="330.9" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="572.4" cy="335.4" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="373.4" text-anchor="end" class="gene" fill="#0f172a">SQLE mRNA*</text>
+<line x1="486.9" y1="369.9" x2="545.6" y2="369.9" stroke="#fca5a5" stroke-width="2.4"/>
+<rect x="482.4" y="365.4" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="545.6" cy="369.9" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="407.8" text-anchor="end" class="gene" fill="#0f172a">SREBF1 (TF)*</text>
+<line x1="456.2" y1="404.3" x2="508.1" y2="404.3" stroke="#fca5a5" stroke-width="2.4"/>
+<rect x="451.7" y="399.8" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="508.1" cy="404.3" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<text x="436" y="442.3" text-anchor="end" class="gene" fill="#0f172a">SREBF2 (TF)*</text>
+<line x1="463.4" y1="438.8" x2="512.5" y2="438.8" stroke="#fca5a5" stroke-width="2.4"/>
+<rect x="458.9" y="434.3" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="512.5" cy="438.8" r="5" fill="#0284c7" stroke="#ffffff" stroke-width="0.8"/>
+<circle cx="346" cy="507" r="4.8" fill="#0284c7"/>
+<text x="355" y="511" class="leg">INY-05-040</text>
+<rect x="428" y="502.5" width="9" height="9" rx="1.5" fill="#ea580c"/>
+<text x="441" y="511" class="leg">GDC-0068</text>
+<text x="512" y="511" class="badge" fill="#b91c1c">COSMOS: 47/285 (16.5%) flip</text>
+<text x="742" y="88" class="ptitle">B. Theorem 4.2-4.3 Verification: Local Tree Polarity Decay &amp; Leak-Free Out-of-Sample CV</text>
+<text x="742" y="105" class="psub">Tree law holds at d=1-2 (~87-92%) then decays to 50%; GDC-0068-only graph propagation yields 85.7% Acc (MCC 0.70)</text>
+<text x="742" y="130" class="sec">Forward Tree Polarity vs. Hop Distance d</text>
+<line x1="778" y1="436.0" x2="1070" y2="436.0" stroke="#f1f5f9" stroke-width="1.1"/>
+<text x="772" y="439.2" text-anchor="end" class="tick">40%</text>
+<line x1="778" y1="388.3" x2="1070" y2="388.3" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="5,4"/>
+<text x="772" y="391.5" text-anchor="end" class="tick">50%</text>
+<line x1="778" y1="340.7" x2="1070" y2="340.7" stroke="#f1f5f9" stroke-width="1.1"/>
+<text x="772" y="343.9" text-anchor="end" class="tick">60%</text>
+<line x1="778" y1="293.0" x2="1070" y2="293.0" stroke="#f1f5f9" stroke-width="1.1"/>
+<text x="772" y="296.2" text-anchor="end" class="tick">70%</text>
+<line x1="778" y1="245.3" x2="1070" y2="245.3" stroke="#f1f5f9" stroke-width="1.1"/>
+<text x="772" y="248.5" text-anchor="end" class="tick">80%</text>
+<line x1="778" y1="197.7" x2="1070" y2="197.7" stroke="#f1f5f9" stroke-width="1.1"/>
+<text x="772" y="200.9" text-anchor="end" class="tick">90%</text>
+<line x1="778" y1="150.0" x2="1070" y2="150.0" stroke="#f1f5f9" stroke-width="1.1"/>
+<text x="772" y="153.2" text-anchor="end" class="tick">100%</text>
+<line x1="778" y1="150" x2="778" y2="436" stroke="#64748b" stroke-width="1.2"/>
+<line x1="778" y1="436" x2="1070" y2="436" stroke="#64748b" stroke-width="1.2"/>
+<text x="1066" y="383.3" text-anchor="end" class="small" fill="#64748b">50% cyclic coin-flip floor (Thm 4.3)</text>
+<text x="807.2" y="451" text-anchor="middle" class="tick">d=1</text>
+<text x="865.6" y="451" text-anchor="middle" class="tick">d=2</text>
+<text x="924.0" y="451" text-anchor="middle" class="tick">d=3</text>
+<text x="982.4" y="451" text-anchor="middle" class="tick">d=4</text>
+<text x="1040.8" y="451" text-anchor="middle" class="tick">d&gt;=5</text>
+<text x="924.0" y="468" text-anchor="middle" class="axlbl">Shortest Directed Path Distance from AKT1/2</text>
+<polyline points="807.2,186.7 865.6,284.0 924.0,338.4 982.4,314.7 1040.8,380.5" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+<polyline points="807.2,213.5 865.6,287.2 924.0,365.3 982.4,353.3 1040.8,367.5" fill="none" stroke="#0284c7" stroke-width="2.4"/>
+<rect x="802.7" y="182.2" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff"/>
+<text x="807.2" y="178.7" text-anchor="middle" class="badge" fill="#c2410c">92.3%**</text>
+<rect x="861.1" y="279.5" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff"/>
+<text x="865.6" y="276.0" text-anchor="middle" class="badge" fill="#c2410c">71.9%**</text>
+<rect x="919.5" y="333.9" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff"/>
+<rect x="977.9" y="310.2" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff"/>
+<rect x="1036.3" y="376.0" width="9" height="9" rx="1.5" fill="#ea580c" stroke="#ffffff"/>
+<circle cx="807.2" cy="213.5" r="4.8" fill="#0284c7" stroke="#ffffff"/>
+<text x="811.2" y="227.5" text-anchor="middle" class="badge" fill="#0369a1">86.7%**</text>
+<circle cx="865.6" cy="287.2" r="4.8" fill="#0284c7" stroke="#ffffff"/>
+<circle cx="924.0" cy="365.3" r="4.8" fill="#0284c7" stroke="#ffffff"/>
+<circle cx="982.4" cy="353.3" r="4.8" fill="#0284c7" stroke="#ffffff"/>
+<circle cx="1040.8" cy="367.5" r="4.8" fill="#0284c7" stroke="#ffffff"/>
+<rect x="742" y="490" width="330" height="28" rx="5" fill="#fff7ed" stroke="#fed7aa"/>
+<text x="750" y="508" class="badge" fill="#9a3412">Upstream/parallel hubs (d=inf): 5/19 (26.3%) flip</text>
+<text x="1094" y="130" class="sec">Leak-Free 5-Fold CV on GDC-0068 Graph (n = 256)</text>
+<line x1="1130" y1="436.0" x2="1402" y2="436.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1124" y="439.2" text-anchor="end" class="tick">0.0</text>
+<line x1="1130" y1="378.8" x2="1402" y2="378.8" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1124" y="382.0" text-anchor="end" class="tick">0.2</text>
+<line x1="1130" y1="321.6" x2="1402" y2="321.6" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1124" y="324.8" text-anchor="end" class="tick">0.4</text>
+<line x1="1130" y1="264.4" x2="1402" y2="264.4" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1124" y="267.6" text-anchor="end" class="tick">0.6</text>
+<line x1="1130" y1="207.2" x2="1402" y2="207.2" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1124" y="210.4" text-anchor="end" class="tick">0.8</text>
+<line x1="1130" y1="150.0" x2="1402" y2="150.0" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1124" y="153.2" text-anchor="end" class="tick">1.0</text>
+<line x1="1130" y1="150" x2="1130" y2="436" stroke="#64748b" stroke-width="1.2"/>
+<line x1="1130" y1="436" x2="1402" y2="436" stroke="#64748b" stroke-width="1.2"/>
+<text x="1175.3" y="452" text-anchor="middle" class="tick">Sign Accuracy</text>
+<rect x="1139.3" y="272.9" width="22.0" height="163.1" rx="2.5" fill="#94a3b8"/>
+<text x="1150.3" y="268.9" text-anchor="middle" class="small" font-weight="400">0.57</text>
+<rect x="1164.3" y="232.3" width="22.0" height="203.7" rx="2.5" fill="#f59e0b"/>
+<line x1="1175.3" y1="229.3" x2="1175.3" y2="239.4" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1171.8" y1="229.3" x2="1178.8" y2="229.3" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1171.8" y1="239.4" x2="1178.8" y2="239.4" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1175.3" y="224.3" text-anchor="middle" class="small" font-weight="400">0.71</text>
+<rect x="1189.3" y="190.8" width="22.0" height="245.2" rx="2.5" fill="#0f766e"/>
+<line x1="1200.3" y1="186.9" x2="1200.3" y2="194.7" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1196.8" y1="186.9" x2="1203.8" y2="186.9" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1196.8" y1="194.7" x2="1203.8" y2="194.7" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1200.3" y="181.9" text-anchor="middle" class="small" font-weight="700">0.86</text>
+<text x="1266.0" y="452" text-anchor="middle" class="tick">Matthews MCC</text>
+<rect x="1230.0" y="412.1" width="22.0" height="23.9" rx="2.5" fill="#94a3b8"/>
+<text x="1241.0" y="408.1" text-anchor="middle" class="small" font-weight="400">0.08</text>
+<rect x="1255.0" y="329.6" width="22.0" height="106.4" rx="2.5" fill="#f59e0b"/>
+<line x1="1266.0" y1="322.8" x2="1266.0" y2="345.9" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1262.5" y1="322.8" x2="1269.5" y2="322.8" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1262.5" y1="345.9" x2="1269.5" y2="345.9" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1266.0" y="317.8" text-anchor="middle" class="small" font-weight="400">0.37</text>
+<rect x="1280.0" y="237.1" width="22.0" height="198.9" rx="2.5" fill="#0f766e"/>
+<line x1="1291.0" y1="228.6" x2="1291.0" y2="245.4" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1287.5" y1="228.6" x2="1294.5" y2="228.6" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1287.5" y1="245.4" x2="1294.5" y2="245.4" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1291.0" y="223.6" text-anchor="middle" class="small" font-weight="700">0.70</text>
+<text x="1356.7" y="452" text-anchor="middle" class="tick">Discordance F1</text>
+<rect x="1320.7" y="362.6" width="22.0" height="73.4" rx="2.5" fill="#94a3b8"/>
+<text x="1331.7" y="358.6" text-anchor="middle" class="small" font-weight="400">0.26</text>
+<rect x="1345.7" y="373.6" width="22.0" height="62.4" rx="2.5" fill="#f59e0b"/>
+<line x1="1356.7" y1="352.8" x2="1356.7" y2="412.2" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1353.2" y1="352.8" x2="1360.2" y2="352.8" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1353.2" y1="412.2" x2="1360.2" y2="412.2" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1356.7" y="347.8" text-anchor="middle" class="small" font-weight="400">0.22</text>
+<rect x="1370.7" y="294.6" width="22.0" height="141.4" rx="2.5" fill="#0f766e"/>
+<line x1="1381.7" y1="279.3" x2="1381.7" y2="309.8" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1378.2" y1="279.3" x2="1385.2" y2="279.3" stroke="#0f172a" stroke-width="1.3"/>
+<line x1="1378.2" y1="309.8" x2="1385.2" y2="309.8" stroke="#0f172a" stroke-width="1.3"/>
+<text x="1381.7" y="274.3" text-anchor="middle" class="small" font-weight="700">0.49</text>
+<rect x="1088" y="489" width="9" height="9" rx="1.5" fill="#94a3b8"/>
+<text x="1101" y="497" class="leg" font-weight="400">M0: Single-Target Tree</text>
+<rect x="1244" y="489" width="9" height="9" rx="1.5" fill="#f59e0b"/>
+<text x="1257" y="497" class="leg" font-weight="400">M1: Unsigned Graph</text>
+<rect x="1088" y="507" width="9" height="9" rx="1.5" fill="#0f766e"/>
+<text x="1101" y="515" class="leg" font-weight="700">M2: Leak-Free Signed Prop (85.7% Acc, MCC 0.70)</text>
+<text x="36" y="572" class="ptitle">C. BTK Scaffolding (L528W) &amp; 2x2 Genotype-Verified 1 h Collateral Surge (T474I Rescue)</text>
+<text x="36" y="589" class="psub">Montoya et al. Science 2024 (PXD039012, 871 unique non-redundant pY sites, channel CV = 0.57%)</text>
+<line x1="142.0" y1="610" x2="142.0" y2="956" stroke="#f1f5f9" stroke-width="1"/>
+<text x="142.0" y="970" text-anchor="middle" class="tick">-2.0</text>
+<line x1="236.6" y1="610" x2="236.6" y2="956" stroke="#f1f5f9" stroke-width="1"/>
+<text x="236.6" y="970" text-anchor="middle" class="tick">-1.0</text>
+<line x1="331.2" y1="610" x2="331.2" y2="956" stroke="#f1f5f9" stroke-width="1"/>
+<text x="331.2" y="970" text-anchor="middle" class="tick">+0.0</text>
+<line x1="425.8" y1="610" x2="425.8" y2="956" stroke="#f1f5f9" stroke-width="1"/>
+<text x="425.8" y="970" text-anchor="middle" class="tick">+1.0</text>
+<line x1="520.3" y1="610" x2="520.3" y2="956" stroke="#f1f5f9" stroke-width="1"/>
+<text x="520.3" y="970" text-anchor="middle" class="tick">+2.0</text>
+<line x1="331.2" y1="610" x2="331.2" y2="956" stroke="#64748b" stroke-width="1.2"/>
+<line x1="34" y1="743.1" x2="696" y2="743.1" stroke="#cbd5e1" stroke-dasharray="4,3"/>
+<text x="135" y="626.7" text-anchor="end" class="gene">BTK pY223 (auto)</text>
+<line x1="331.2" y1="623.3" x2="228.3" y2="623.3" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="193.4,618.3 198.4,623.3 193.4,628.3 188.4,623.3" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="310.1" y="619.1" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="228.3" cy="623.3" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="626.5" class="small">Autophospho</text>
+<text x="135" y="653.3" text-anchor="end" class="gene">BTK pY551 (LYN)</text>
+<line x1="331.2" y1="649.9" x2="326.4" y2="649.9" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="312.6,644.9 317.6,649.9 312.6,654.9 307.6,649.9" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="298.0" y="645.7" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="326.4" cy="649.9" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="653.1" class="small">Scaffold intact</text>
+<text x="135" y="679.9" text-anchor="end" class="gene">BTK pY334**</text>
+<line x1="331.2" y1="676.5" x2="173.5" y2="676.5" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="235.9,671.5 240.9,676.5 235.9,681.5 230.9,676.5" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="333.7" y="672.3" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="173.5" cy="676.5" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="679.7" class="small">2x2 q=0.006</text>
+<text x="135" y="706.6" text-anchor="end" class="gene">PLCG2 pY753*</text>
+<line x1="331.2" y1="703.2" x2="228.2" y2="703.2" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="415.8,698.2 420.8,703.2 415.8,708.2 410.8,703.2" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="283.5" y="699.0" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="228.2" cy="703.2" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="706.4" class="small">L528W +1.86x!</text>
+<text x="135" y="733.2" text-anchor="end" class="gene">PLCG2 pY759*</text>
+<line x1="331.2" y1="729.8" x2="269.7" y2="729.8" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="392.0,724.8 397.0,729.8 392.0,734.8 387.0,729.8" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="313.3" y="725.6" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="269.7" cy="729.8" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="733.0" class="small">2x2 q=0.017</text>
+<text x="135" y="759.8" text-anchor="end" class="gene">SYK pY629**</text>
+<line x1="331.2" y1="756.4" x2="440.3" y2="756.4" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="322.2,751.4 327.2,756.4 322.2,761.4 317.2,756.4" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="348.9" y="752.2" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="440.3" cy="756.4" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="759.6" class="small">2x2 q=0.004</text>
+<text x="135" y="786.4" text-anchor="end" class="gene">SYK pY352*</text>
+<line x1="331.2" y1="783.0" x2="384.7" y2="783.0" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="364.4,778.0 369.4,783.0 364.4,788.0 359.4,783.0" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="338.0" y="778.8" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="384.7" cy="783.0" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="786.2" class="small">2x2 q=0.036</text>
+<text x="135" y="813.0" text-anchor="end" class="gene">ERK1 pY204**</text>
+<line x1="331.2" y1="809.6" x2="437.8" y2="809.6" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="390.1,804.6 395.1,809.6 390.1,814.6 385.1,809.6" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="351.1" y="805.4" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="437.8" cy="809.6" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="812.8" class="small">2x2 q=0.002</text>
+<text x="135" y="839.6" text-anchor="end" class="gene">ERK2 pT185**</text>
+<line x1="331.2" y1="836.2" x2="426.7" y2="836.2" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="390.8,831.2 395.8,836.2 390.8,841.2 385.8,836.2" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="343.9" y="832.0" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="426.7" cy="836.2" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="839.4" class="small">2x2 q=0.002</text>
+<text x="135" y="866.2" text-anchor="end" class="gene">SHP-2 pY580***</text>
+<line x1="331.2" y1="862.8" x2="415.6" y2="862.8" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="361.0,857.8 366.0,862.8 361.0,867.8 356.0,862.8" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="330.9" y="858.6" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="415.6" cy="862.8" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="866.0" class="small">2x2 q=0.001</text>
+<text x="135" y="892.9" text-anchor="end" class="gene">SHP-1 pY541*</text>
+<line x1="331.2" y1="889.5" x2="383.6" y2="889.5" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="343.7,884.5 348.7,889.5 343.7,894.5 338.7,889.5" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="329.8" y="885.3" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="383.6" cy="889.5" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="892.7" class="small">2x2 q=0.015</text>
+<text x="135" y="919.5" text-anchor="end" class="gene">SHIP-1 pY865*</text>
+<line x1="331.2" y1="916.1" x2="433.8" y2="916.1" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="577.0,911.1 582.0,916.1 577.0,921.1 572.0,916.1" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="361.7" y="911.9" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="433.8" cy="916.1" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="919.3" class="small">L528W +6.1x!</text>
+<text x="135" y="946.1" text-anchor="end" class="gene">PRKCD pY313*</text>
+<line x1="331.2" y1="942.7" x2="415.3" y2="942.7" stroke="#cbd5e1" stroke-width="2"/>
+<polygon points="385.9,937.7 390.9,942.7 385.9,947.7 380.9,942.7" fill="#7c3aed" stroke="#ffffff" stroke-width="0.7"/>
+<rect x="349.7" y="938.5" width="8.4" height="8.4" rx="1.5" fill="#16a34a" stroke="#ffffff" stroke-width="0.7"/>
+<circle cx="415.3" cy="942.7" r="4.8" fill="#dc2626" stroke="#ffffff" stroke-width="0.7"/>
+<text x="604" y="945.9" class="small">2x2 q=0.019</text>
+<text x="369.0" y="986" text-anchor="middle" class="axlbl">Unique-Site Phospho log2FC (Smyth Empirical-Bayes Moderated)</text>
+<circle cx="42" cy="1000" r="4.8" fill="#dc2626"/>
+<text x="51" y="1003.5" class="leg">WT + 1h Pirto</text>
+<rect x="138" y="995.8" width="8.4" height="8.4" rx="1.5" fill="#16a34a"/>
+<text x="151" y="1003.5" class="leg">Gatekeeper T474I + 1h Pirto (0/871 sig!)</text>
+<polygon points="365,995 370,1000 365,1005 360,1000" fill="#7c3aed"/>
+<text x="375" y="1003.5" class="leg">Kinase-Dead L528W Basal vs WT</text>
+<text x="38" y="1025" class="badge" fill="#15803d">2x2 Interaction: 109/154 (70.8%) surges pass q&lt;0.05; 6-split held-out WT +0.81 vs T474I +0.19</text>
+<text x="742" y="572" class="ptitle">D. CDK6 5-Arm Matrix (3 h &amp; 24 h): Complex Stabilization vs. Bounded Collateral Flip</text>
+<text x="742" y="589" class="psub">Ng et al. Nat. Commun. 2022 (PXD021265; 7,460 proteins + 28,194 Class I sites; OLS-calibrated R)</text>
+<text x="742" y="614" class="sec">Target &amp; Trimer Abundance (Z-log2FC)</text>
+<line x1="810.0" y1="632" x2="810.0" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="810.0" y="954" text-anchor="middle" class="tick">-15</text>
+<line x1="866.7" y1="632" x2="866.7" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="866.7" y="954" text-anchor="middle" class="tick">-10</text>
+<line x1="923.3" y1="632" x2="923.3" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="923.3" y="954" text-anchor="middle" class="tick">-5</text>
+<line x1="980.0" y1="632" x2="980.0" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="980.0" y="954" text-anchor="middle" class="tick">+0</text>
+<line x1="1036.7" y1="632" x2="1036.7" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1036.7" y="954" text-anchor="middle" class="tick">+5</text>
+<line x1="980.0" y1="632" x2="980.0" y2="940" stroke="#64748b" stroke-width="1.2"/>
+<text x="929.0" y="970" text-anchor="middle" class="axlbl">Global Protein Z-log2FC</text>
+<text x="804" y="657.5" text-anchor="end" class="gene">CDK6 (3h)</text>
+<rect x="980.0" y="644.5" width="6.2" height="6.2" rx="1.2" fill="#ea580c"/>
+<rect x="836.9" y="651.5" width="143.1" height="6.2" rx="1.2" fill="#0284c7"/>
+<rect x="977.7" y="658.5" width="2.3" height="6.2" rx="1.2" fill="#64748b"/>
+<text x="804" y="701.5" text-anchor="end" class="gene">CDK6 (24h)*</text>
+<rect x="980.0" y="688.5" width="43.2" height="6.2" rx="1.2" fill="#ea580c"/>
+<rect x="839.7" y="695.5" width="140.3" height="6.2" rx="1.2" fill="#0284c7"/>
+<rect x="980.0" y="702.5" width="9.2" height="6.2" rx="1.2" fill="#64748b"/>
+<text x="804" y="745.5" text-anchor="end" class="gene">CDK4 (3h)*</text>
+<rect x="980.0" y="732.5" width="22.6" height="6.2" rx="1.2" fill="#ea580c"/>
+<rect x="940.6" y="739.5" width="39.4" height="6.2" rx="1.2" fill="#0284c7"/>
+<rect x="976.0" y="746.5" width="4.0" height="6.2" rx="1.2" fill="#64748b"/>
+<text x="804" y="789.5" text-anchor="end" class="gene">CDK4 (24h)*</text>
+<rect x="979.9" y="776.5" width="1.8" height="6.2" rx="1.2" fill="#ea580c"/>
+<rect x="886.5" y="783.5" width="93.5" height="6.2" rx="1.2" fill="#0284c7"/>
+<rect x="962.0" y="790.5" width="18.0" height="6.2" rx="1.2" fill="#64748b"/>
+<text x="804" y="833.5" text-anchor="end" class="gene">p27 (p=.067)</text>
+<rect x="980.0" y="820.5" width="45.7" height="6.2" rx="1.2" fill="#ea580c"/>
+<rect x="980.0" y="827.5" width="15.9" height="6.2" rx="1.2" fill="#0284c7"/>
+<rect x="980.0" y="834.5" width="20.5" height="6.2" rx="1.2" fill="#64748b"/>
+<text x="804" y="877.5" text-anchor="end" class="gene">IKZF1 (24h)</text>
+<rect x="980.0" y="864.5" width="1.8" height="6.2" rx="1.2" fill="#ea580c"/>
+<rect x="960.4" y="871.5" width="19.6" height="6.2" rx="1.2" fill="#0284c7"/>
+<rect x="896.1" y="878.5" width="83.9" height="6.2" rx="1.2" fill="#64748b"/>
+<text x="804" y="921.5" text-anchor="end" class="gene">RBL1 (24h)*</text>
+<rect x="891.9" y="908.5" width="88.1" height="6.2" rx="1.2" fill="#ea580c"/>
+<rect x="899.3" y="915.5" width="80.7" height="6.2" rx="1.2" fill="#0284c7"/>
+<rect x="878.1" y="922.5" width="101.9" height="6.2" rx="1.2" fill="#64748b"/>
+<text x="1068" y="614" class="sec">Primary Concordance vs. 3 h &amp; OLS 24 h Shifts</text>
+<line x1="1195.5" y1="632" x2="1195.5" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1195.5" y="954" text-anchor="middle" class="tick">-6</text>
+<line x1="1234.8" y1="632" x2="1234.8" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1234.8" y="954" text-anchor="middle" class="tick">-4</text>
+<line x1="1274.2" y1="632" x2="1274.2" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1274.2" y="954" text-anchor="middle" class="tick">-2</text>
+<line x1="1313.5" y1="632" x2="1313.5" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1313.5" y="954" text-anchor="middle" class="tick">+0</text>
+<line x1="1352.8" y1="632" x2="1352.8" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1352.8" y="954" text-anchor="middle" class="tick">+2</text>
+<line x1="1392.2" y1="632" x2="1392.2" y2="940" stroke="#f1f5f9" stroke-width="1"/>
+<text x="1392.2" y="954" text-anchor="middle" class="tick">+4</text>
+<line x1="1313.5" y1="632" x2="1313.5" y2="940" stroke="#64748b" stroke-width="1.2"/>
+<text x="1284.0" y="970" text-anchor="middle" class="axlbl">3 h Phospho Z or 24 h OLS Residual (Zp - b*Zprot)</text>
+<line x1="1064" y1="744.0" x2="1406" y2="744.0" stroke="#cbd5e1" stroke-dasharray="4,3"/>
+<text x="1160" y="649.4" text-anchor="end" class="gene" fill="#15803d">RBL2 pT401 (3h)</text>
+<line x1="1204.3" y1="646.0" x2="1217.3" y2="646.0" stroke="#cbd5e1" stroke-width="2.2"/>
+<polygon points="1311.2,641.5 1315.7,650.0 1306.7,650.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1200.1" y="641.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1217.3" cy="646.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="677.4" text-anchor="end" class="gene" fill="#15803d">CDKN1A pS130 (3h)</text>
+<line x1="1241.7" y1="674.0" x2="1256.9" y2="674.0" stroke="#cbd5e1" stroke-width="2.2"/>
+<polygon points="1326.5,669.5 1331.0,678.0 1322.0,678.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1237.5" y="669.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1256.9" cy="674.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="705.4" text-anchor="end" class="gene" fill="#15803d">RB1 pS795 (3h)</text>
+<line x1="1261.9" y1="702.0" x2="1269.4" y2="702.0" stroke="#cbd5e1" stroke-width="2.2"/>
+<polygon points="1311.2,697.5 1315.7,706.0 1306.7,706.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1257.7" y="697.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1269.4" cy="702.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="733.4" text-anchor="end" class="gene" fill="#15803d">FOXM1 pT612 (24h)</text>
+<line x1="1243.7" y1="730.0" x2="1231.5" y2="730.0" stroke="#cbd5e1" stroke-width="2.2"/>
+<polygon points="1218.8,725.5 1223.3,734.0 1214.3,734.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1239.5" y="725.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1231.5" cy="730.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="761.4" text-anchor="end" class="gene" fill="#0f172a">ZBTB38 pS947 (3h)*</text>
+<line x1="1256.1" y1="758.0" x2="1299.8" y2="758.0" stroke="#fca5a5" stroke-width="2.2"/>
+<polygon points="1305.5,753.5 1310.0,762.0 1301.0,762.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1251.9" y="753.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1299.8" cy="758.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="789.4" text-anchor="end" class="gene" fill="#0f172a">SRRM1 pT411 (3h)*</text>
+<line x1="1365.8" y1="786.0" x2="1317.6" y2="786.0" stroke="#fca5a5" stroke-width="2.2"/>
+<polygon points="1311.2,781.5 1315.7,790.0 1306.7,790.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1361.6" y="781.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1317.6" cy="786.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="817.4" text-anchor="end" class="gene" fill="#0f172a">SRRM1 pS409 (3h)*</text>
+<line x1="1365.3" y1="814.0" x2="1317.8" y2="814.0" stroke="#fca5a5" stroke-width="2.2"/>
+<polygon points="1311.4,809.5 1315.9,818.0 1306.9,818.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1361.1" y="809.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1317.8" cy="814.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="845.4" text-anchor="end" class="gene" fill="#0f172a">SUB1 pS10 (3h)*</text>
+<line x1="1364.8" y1="842.0" x2="1324.5" y2="842.0" stroke="#fca5a5" stroke-width="2.2"/>
+<polygon points="1287.5,837.5 1292.0,846.0 1283.0,846.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1360.6" y="837.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1324.5" cy="842.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="873.4" text-anchor="end" class="gene" fill="#0f172a">GTPBP2 pS82 (24h)**</text>
+<line x1="1344.6" y1="870.0" x2="1257.6" y2="870.0" stroke="#fca5a5" stroke-width="2.2"/>
+<polygon points="1265.5,865.5 1270.0,874.0 1261.0,874.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1340.4" y="865.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1257.6" cy="870.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="901.4" text-anchor="end" class="gene" fill="#0f172a">NEDD1 pS404 (24h)*</text>
+<line x1="1343.3" y1="898.0" x2="1275.5" y2="898.0" stroke="#fca5a5" stroke-width="2.2"/>
+<polygon points="1315.7,893.5 1320.2,902.0 1311.2,902.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1339.1" y="893.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1275.5" cy="898.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<text x="1160" y="929.4" text-anchor="end" class="gene" fill="#0f172a">GTSE1 pS439 (24h)*</text>
+<line x1="1284.0" y1="926.0" x2="1336.6" y2="926.0" stroke="#fca5a5" stroke-width="2.2"/>
+<polygon points="1328.0,921.5 1332.5,930.0 1323.5,930.0" fill="#64748b" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="1279.8" y="921.8" width="8.4" height="8.4" rx="1.5" fill="#ea580c" stroke="#ffffff" stroke-width="0.6"/>
+<circle cx="1336.6" cy="926.0" r="4.8" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
+<rect x="744" y="995.5" width="8.5" height="8.5" rx="1.5" fill="#ea580c"/>
+<text x="757" y="1003.5" class="leg">Palbociclib (Inh)</text>
+<circle cx="858" cy="1000" r="4.8" fill="#0284c7"/>
+<text x="867" y="1003.5" class="leg">BSJ-03-123 (CDK6 PROTAC, IKZF-sparing)</text>
+<polygon points="1104,995.5 1108.5,1004 1099.5,1004" fill="#64748b"/>
+<text x="1114" y="1003.5" class="leg">Unlinked Pom + Palb (24h; 3h = Pom)</text>
+<text x="744" y="1025" class="badge" fill="#0369a1">25 PSP CDK6 sites concordant (r = 0.923 at 3 h, 0.953 at 24 h); OLS-calibrated 24 h flip bounded to 3 sites!</text>
+</svg>

@@ -1,0 +1,2910 @@
+{
+  "metadata": {
+    "step": "Step 2C \u2014 Pan-Cancer Multi-Omic & Kinome-Wide Modality Discordance Validation",
+    "total_raw_az_wells": 25254,
+    "n_complete_3drug_az_lines": 302,
+    "n_az_qc_288_lines": 288,
+    "n_mapped_depmap_tpm_akt_lines": 280,
+    "n_procan_mapped_depmap_lines": 948,
+    "n_ccle_tmt_depmap_lines": 375,
+    "n_ccle_rppa_depmap_lines": 898,
+    "n_chronos_crispr_lines": 1150
+  },
+  "pillar1_akt_pancancer_modality_screen": {
+    "dose_grid_uM": [
+      0.001524,
+      0.004572,
+      0.013717,
+      0.041152,
+      0.123457,
+      0.37037,
+      1.111111,
+      3.333333,
+      10.0
+    ],
+    "raw_well_302_panel": {
+      "n_cell_lines": 302,
+      "per_drug": {
+        "Ipatasertib": {
+          "dose_profile": [
+            {
+              "dose_index": 1,
+              "conc_uM": 0.001524,
+              "mean_GI": 0.0032,
+              "median_GI": -0.0004,
+              "n_ge_GI50": 1,
+              "pct_ge_GI50": 0.33,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 2,
+              "conc_uM": 0.004572,
+              "mean_GI": -0.0054,
+              "median_GI": -0.0023,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 3,
+              "conc_uM": 0.013717,
+              "mean_GI": 0.008,
+              "median_GI": 0.0104,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 4,
+              "conc_uM": 0.041152,
+              "mean_GI": 0.0165,
+              "median_GI": 0.018,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 5,
+              "conc_uM": 0.123457,
+              "mean_GI": 0.044,
+              "median_GI": 0.0263,
+              "n_ge_GI50": 2,
+              "pct_ge_GI50": 0.66,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 6,
+              "conc_uM": 0.37037,
+              "mean_GI": 0.119,
+              "median_GI": 0.0695,
+              "n_ge_GI50": 21,
+              "pct_ge_GI50": 6.95,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 7,
+              "conc_uM": 1.111111,
+              "mean_GI": 0.2469,
+              "median_GI": 0.165,
+              "n_ge_GI50": 51,
+              "pct_ge_GI50": 16.89,
+              "n_cytotoxic_GI_gt_1": 8,
+              "pct_cytotoxic_GI_gt_1": 2.65
+            },
+            {
+              "dose_index": 8,
+              "conc_uM": 3.333333,
+              "mean_GI": 0.3788,
+              "median_GI": 0.2811,
+              "n_ge_GI50": 89,
+              "pct_ge_GI50": 29.47,
+              "n_cytotoxic_GI_gt_1": 17,
+              "pct_cytotoxic_GI_gt_1": 5.63
+            },
+            {
+              "dose_index": 9,
+              "conc_uM": 10.0,
+              "mean_GI": 0.5191,
+              "median_GI": 0.431,
+              "n_ge_GI50": 134,
+              "pct_ge_GI50": 44.37,
+              "n_cytotoxic_GI_gt_1": 29,
+              "pct_cytotoxic_GI_gt_1": 9.6
+            }
+          ],
+          "mean_GI_le1_11uM": 0.0617,
+          "median_GI_le1_11uM": 0.0433,
+          "mean_GI_le3_33uM": 0.1014,
+          "mean_tox_jump_3_33_to_10uM": 0.1403,
+          "median_tox_jump_3_33_to_10uM": 0.1223
+        },
+        "INY-03-041": {
+          "dose_profile": [
+            {
+              "dose_index": 1,
+              "conc_uM": 0.001524,
+              "mean_GI": 0.0033,
+              "median_GI": 0.0043,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 2,
+              "conc_uM": 0.004572,
+              "mean_GI": 0.0168,
+              "median_GI": 0.0103,
+              "n_ge_GI50": 1,
+              "pct_ge_GI50": 0.33,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 3,
+              "conc_uM": 0.013717,
+              "mean_GI": 0.029,
+              "median_GI": 0.027,
+              "n_ge_GI50": 2,
+              "pct_ge_GI50": 0.66,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 4,
+              "conc_uM": 0.041152,
+              "mean_GI": 0.0726,
+              "median_GI": 0.0384,
+              "n_ge_GI50": 13,
+              "pct_ge_GI50": 4.3,
+              "n_cytotoxic_GI_gt_1": 1,
+              "pct_cytotoxic_GI_gt_1": 0.33
+            },
+            {
+              "dose_index": 5,
+              "conc_uM": 0.123457,
+              "mean_GI": 0.1464,
+              "median_GI": 0.0679,
+              "n_ge_GI50": 22,
+              "pct_ge_GI50": 7.28,
+              "n_cytotoxic_GI_gt_1": 7,
+              "pct_cytotoxic_GI_gt_1": 2.32
+            },
+            {
+              "dose_index": 6,
+              "conc_uM": 0.37037,
+              "mean_GI": 0.2251,
+              "median_GI": 0.1329,
+              "n_ge_GI50": 47,
+              "pct_ge_GI50": 15.56,
+              "n_cytotoxic_GI_gt_1": 10,
+              "pct_cytotoxic_GI_gt_1": 3.31
+            },
+            {
+              "dose_index": 7,
+              "conc_uM": 1.111111,
+              "mean_GI": 0.344,
+              "median_GI": 0.2417,
+              "n_ge_GI50": 78,
+              "pct_ge_GI50": 25.83,
+              "n_cytotoxic_GI_gt_1": 16,
+              "pct_cytotoxic_GI_gt_1": 5.3
+            },
+            {
+              "dose_index": 8,
+              "conc_uM": 3.333333,
+              "mean_GI": 0.6292,
+              "median_GI": 0.5576,
+              "n_ge_GI50": 164,
+              "pct_ge_GI50": 54.3,
+              "n_cytotoxic_GI_gt_1": 43,
+              "pct_cytotoxic_GI_gt_1": 14.24
+            },
+            {
+              "dose_index": 9,
+              "conc_uM": 10.0,
+              "mean_GI": 1.7592,
+              "median_GI": 1.9192,
+              "n_ge_GI50": 297,
+              "pct_ge_GI50": 98.34,
+              "n_cytotoxic_GI_gt_1": 275,
+              "pct_cytotoxic_GI_gt_1": 91.06
+            }
+          ],
+          "mean_GI_le1_11uM": 0.1196,
+          "median_GI_le1_11uM": 0.0775,
+          "mean_GI_le3_33uM": 0.1833,
+          "mean_tox_jump_3_33_to_10uM": 1.13,
+          "median_tox_jump_3_33_to_10uM": 1.1996
+        },
+        "INY-050-040": {
+          "dose_profile": [
+            {
+              "dose_index": 1,
+              "conc_uM": 0.001524,
+              "mean_GI": 0.0041,
+              "median_GI": 0.0047,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 2,
+              "conc_uM": 0.004572,
+              "mean_GI": 0.012,
+              "median_GI": 0.0093,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 3,
+              "conc_uM": 0.013717,
+              "mean_GI": 0.0392,
+              "median_GI": 0.0267,
+              "n_ge_GI50": 4,
+              "pct_ge_GI50": 1.32,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 4,
+              "conc_uM": 0.041152,
+              "mean_GI": 0.1275,
+              "median_GI": 0.0549,
+              "n_ge_GI50": 25,
+              "pct_ge_GI50": 8.28,
+              "n_cytotoxic_GI_gt_1": 4,
+              "pct_cytotoxic_GI_gt_1": 1.32
+            },
+            {
+              "dose_index": 5,
+              "conc_uM": 0.123457,
+              "mean_GI": 0.2678,
+              "median_GI": 0.1302,
+              "n_ge_GI50": 54,
+              "pct_ge_GI50": 17.88,
+              "n_cytotoxic_GI_gt_1": 16,
+              "pct_cytotoxic_GI_gt_1": 5.3
+            },
+            {
+              "dose_index": 6,
+              "conc_uM": 0.37037,
+              "mean_GI": 0.4146,
+              "median_GI": 0.3061,
+              "n_ge_GI50": 97,
+              "pct_ge_GI50": 32.12,
+              "n_cytotoxic_GI_gt_1": 28,
+              "pct_cytotoxic_GI_gt_1": 9.27
+            },
+            {
+              "dose_index": 7,
+              "conc_uM": 1.111111,
+              "mean_GI": 0.5948,
+              "median_GI": 0.5138,
+              "n_ge_GI50": 158,
+              "pct_ge_GI50": 52.32,
+              "n_cytotoxic_GI_gt_1": 41,
+              "pct_cytotoxic_GI_gt_1": 13.58
+            },
+            {
+              "dose_index": 8,
+              "conc_uM": 3.333333,
+              "mean_GI": 1.1193,
+              "median_GI": 0.9819,
+              "n_ge_GI50": 261,
+              "pct_ge_GI50": 86.42,
+              "n_cytotoxic_GI_gt_1": 145,
+              "pct_cytotoxic_GI_gt_1": 48.01
+            },
+            {
+              "dose_index": 9,
+              "conc_uM": 10.0,
+              "mean_GI": 1.9113,
+              "median_GI": 1.9877,
+              "n_ge_GI50": 302,
+              "pct_ge_GI50": 100.0,
+              "n_cytotoxic_GI_gt_1": 295,
+              "pct_cytotoxic_GI_gt_1": 97.68
+            }
+          ],
+          "mean_GI_le1_11uM": 0.2086,
+          "median_GI_le1_11uM": 0.1415,
+          "mean_GI_le3_33uM": 0.3224,
+          "mean_tox_jump_3_33_to_10uM": 0.792,
+          "median_tox_jump_3_33_to_10uM": 0.8645
+        }
+      },
+      "iny05040_gt_ipatasertib_le1_11uM": {
+        "count": 260,
+        "pct": 86.09,
+        "binomial_p": 1.510815320634593e-39,
+        "paired_t": 14.8806,
+        "paired_t_p": 6.421967878703292e-38,
+        "mean_delta_GI_le1_11uM": 0.1468
+      },
+      "iny05040_gt_ipatasertib_le3_33uM": {
+        "count": 291,
+        "pct": 96.36,
+        "binomial_p": 1.0126985048150036e-71,
+        "paired_t": 23.7011,
+        "paired_t_p": 8.48919439512988e-71,
+        "mean_delta_GI_le3_33uM": 0.221
+      },
+      "cytostatic_to_cytotoxic_conversion": {
+        "at_370nM_count": 28,
+        "at_370nM_fisher_p": 3.866550702513531e-09,
+        "at_1_11uM_count": 33,
+        "at_1_11uM_fisher_p": 7.501755208381253e-07,
+        "at_3_33uM_count": 128,
+        "at_3_33uM_reverse_count": 0,
+        "at_3_33uM_fisher_p": 1.3086967521789181e-34
+      }
+    },
+    "qc_288_panel_raw_wells": {
+      "n_cell_lines": 288,
+      "per_drug": {
+        "Ipatasertib": {
+          "dose_profile": [
+            {
+              "dose_index": 1,
+              "conc_uM": 0.001524,
+              "mean_GI": 0.0051,
+              "median_GI": 0.0003,
+              "n_ge_GI50": 1,
+              "pct_ge_GI50": 0.35,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 2,
+              "conc_uM": 0.004572,
+              "mean_GI": -0.0057,
+              "median_GI": -0.0033,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 3,
+              "conc_uM": 0.013717,
+              "mean_GI": 0.0089,
+              "median_GI": 0.0104,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 4,
+              "conc_uM": 0.041152,
+              "mean_GI": 0.0166,
+              "median_GI": 0.0173,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 5,
+              "conc_uM": 0.123457,
+              "mean_GI": 0.0447,
+              "median_GI": 0.025,
+              "n_ge_GI50": 2,
+              "pct_ge_GI50": 0.69,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 6,
+              "conc_uM": 0.37037,
+              "mean_GI": 0.1199,
+              "median_GI": 0.0677,
+              "n_ge_GI50": 20,
+              "pct_ge_GI50": 6.94,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 7,
+              "conc_uM": 1.111111,
+              "mean_GI": 0.2467,
+              "median_GI": 0.1606,
+              "n_ge_GI50": 50,
+              "pct_ge_GI50": 17.36,
+              "n_cytotoxic_GI_gt_1": 7,
+              "pct_cytotoxic_GI_gt_1": 2.43
+            },
+            {
+              "dose_index": 8,
+              "conc_uM": 3.333333,
+              "mean_GI": 0.3807,
+              "median_GI": 0.2846,
+              "n_ge_GI50": 87,
+              "pct_ge_GI50": 30.21,
+              "n_cytotoxic_GI_gt_1": 16,
+              "pct_cytotoxic_GI_gt_1": 5.56
+            },
+            {
+              "dose_index": 9,
+              "conc_uM": 10.0,
+              "mean_GI": 0.5215,
+              "median_GI": 0.4372,
+              "n_ge_GI50": 129,
+              "pct_ge_GI50": 44.79,
+              "n_cytotoxic_GI_gt_1": 27,
+              "pct_cytotoxic_GI_gt_1": 9.38
+            }
+          ],
+          "mean_GI_le1_11uM": 0.0623,
+          "median_GI_le1_11uM": 0.0433,
+          "mean_GI_le3_33uM": 0.1021,
+          "mean_tox_jump_3_33_to_10uM": 0.1408,
+          "median_tox_jump_3_33_to_10uM": 0.1226
+        },
+        "INY-03-041": {
+          "dose_profile": [
+            {
+              "dose_index": 1,
+              "conc_uM": 0.001524,
+              "mean_GI": 0.0057,
+              "median_GI": 0.0053,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 2,
+              "conc_uM": 0.004572,
+              "mean_GI": 0.0191,
+              "median_GI": 0.0108,
+              "n_ge_GI50": 1,
+              "pct_ge_GI50": 0.35,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 3,
+              "conc_uM": 0.013717,
+              "mean_GI": 0.0303,
+              "median_GI": 0.027,
+              "n_ge_GI50": 2,
+              "pct_ge_GI50": 0.69,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 4,
+              "conc_uM": 0.041152,
+              "mean_GI": 0.0772,
+              "median_GI": 0.0389,
+              "n_ge_GI50": 13,
+              "pct_ge_GI50": 4.51,
+              "n_cytotoxic_GI_gt_1": 1,
+              "pct_cytotoxic_GI_gt_1": 0.35
+            },
+            {
+              "dose_index": 5,
+              "conc_uM": 0.123457,
+              "mean_GI": 0.1514,
+              "median_GI": 0.0679,
+              "n_ge_GI50": 22,
+              "pct_ge_GI50": 7.64,
+              "n_cytotoxic_GI_gt_1": 7,
+              "pct_cytotoxic_GI_gt_1": 2.43
+            },
+            {
+              "dose_index": 6,
+              "conc_uM": 0.37037,
+              "mean_GI": 0.2335,
+              "median_GI": 0.1335,
+              "n_ge_GI50": 46,
+              "pct_ge_GI50": 15.97,
+              "n_cytotoxic_GI_gt_1": 10,
+              "pct_cytotoxic_GI_gt_1": 3.47
+            },
+            {
+              "dose_index": 7,
+              "conc_uM": 1.111111,
+              "mean_GI": 0.3563,
+              "median_GI": 0.2474,
+              "n_ge_GI50": 77,
+              "pct_ge_GI50": 26.74,
+              "n_cytotoxic_GI_gt_1": 16,
+              "pct_cytotoxic_GI_gt_1": 5.56
+            },
+            {
+              "dose_index": 8,
+              "conc_uM": 3.333333,
+              "mean_GI": 0.6356,
+              "median_GI": 0.5625,
+              "n_ge_GI50": 158,
+              "pct_ge_GI50": 54.86,
+              "n_cytotoxic_GI_gt_1": 41,
+              "pct_cytotoxic_GI_gt_1": 14.24
+            },
+            {
+              "dose_index": 9,
+              "conc_uM": 10.0,
+              "mean_GI": 1.7562,
+              "median_GI": 1.9192,
+              "n_ge_GI50": 283,
+              "pct_ge_GI50": 98.26,
+              "n_cytotoxic_GI_gt_1": 262,
+              "pct_cytotoxic_GI_gt_1": 90.97
+            }
+          ],
+          "mean_GI_le1_11uM": 0.1248,
+          "median_GI_le1_11uM": 0.0795,
+          "mean_GI_le3_33uM": 0.1887,
+          "mean_tox_jump_3_33_to_10uM": 1.1206,
+          "median_tox_jump_3_33_to_10uM": 1.1913
+        },
+        "INY-050-040": {
+          "dose_profile": [
+            {
+              "dose_index": 1,
+              "conc_uM": 0.001524,
+              "mean_GI": 0.0058,
+              "median_GI": 0.0055,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 2,
+              "conc_uM": 0.004572,
+              "mean_GI": 0.0111,
+              "median_GI": 0.0099,
+              "n_ge_GI50": 0,
+              "pct_ge_GI50": 0.0,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 3,
+              "conc_uM": 0.013717,
+              "mean_GI": 0.0428,
+              "median_GI": 0.0275,
+              "n_ge_GI50": 4,
+              "pct_ge_GI50": 1.39,
+              "n_cytotoxic_GI_gt_1": 0,
+              "pct_cytotoxic_GI_gt_1": 0.0
+            },
+            {
+              "dose_index": 4,
+              "conc_uM": 0.041152,
+              "mean_GI": 0.1313,
+              "median_GI": 0.0552,
+              "n_ge_GI50": 24,
+              "pct_ge_GI50": 8.33,
+              "n_cytotoxic_GI_gt_1": 4,
+              "pct_cytotoxic_GI_gt_1": 1.39
+            },
+            {
+              "dose_index": 5,
+              "conc_uM": 0.123457,
+              "mean_GI": 0.2739,
+              "median_GI": 0.1353,
+              "n_ge_GI50": 53,
+              "pct_ge_GI50": 18.4,
+              "n_cytotoxic_GI_gt_1": 16,
+              "pct_cytotoxic_GI_gt_1": 5.56
+            },
+            {
+              "dose_index": 6,
+              "conc_uM": 0.37037,
+              "mean_GI": 0.421,
+              "median_GI": 0.3064,
+              "n_ge_GI50": 94,
+              "pct_ge_GI50": 32.64,
+              "n_cytotoxic_GI_gt_1": 28,
+              "pct_cytotoxic_GI_gt_1": 9.72
+            },
+            {
+              "dose_index": 7,
+              "conc_uM": 1.111111,
+              "mean_GI": 0.5973,
+              "median_GI": 0.5159,
+              "n_ge_GI50": 152,
+              "pct_ge_GI50": 52.78,
+              "n_cytotoxic_GI_gt_1": 39,
+              "pct_cytotoxic_GI_gt_1": 13.54
+            },
+            {
+              "dose_index": 8,
+              "conc_uM": 3.333333,
+              "mean_GI": 1.107,
+              "median_GI": 0.9779,
+              "n_ge_GI50": 247,
+              "pct_ge_GI50": 85.76,
+              "n_cytotoxic_GI_gt_1": 135,
+              "pct_cytotoxic_GI_gt_1": 46.88
+            },
+            {
+              "dose_index": 9,
+              "conc_uM": 10.0,
+              "mean_GI": 1.909,
+              "median_GI": 1.9884,
+              "n_ge_GI50": 288,
+              "pct_ge_GI50": 100.0,
+              "n_cytotoxic_GI_gt_1": 281,
+              "pct_cytotoxic_GI_gt_1": 97.57
+            }
+          ],
+          "mean_GI_le1_11uM": 0.2119,
+          "median_GI_le1_11uM": 0.1419,
+          "mean_GI_le3_33uM": 0.3238,
+          "mean_tox_jump_3_33_to_10uM": 0.8019,
+          "median_tox_jump_3_33_to_10uM": 0.8763
+        }
+      },
+      "iny05040_gt_ipatasertib_le1_11uM": {
+        "count": 249,
+        "pct": 86.46,
+        "binomial_p": 1.2987428751724168e-38,
+        "paired_t": 14.5917,
+        "paired_t_p": 1.8620938372775527e-36,
+        "mean_delta_GI_le1_11uM": 0.1496
+      },
+      "iny05040_gt_ipatasertib_le3_33uM": {
+        "count": 277,
+        "pct": 96.18,
+        "binomial_p": 9.773558931735678e-68,
+        "paired_t": 22.8902,
+        "paired_t_p": 1.0740844141756315e-66,
+        "mean_delta_GI_le3_33uM": 0.2217
+      },
+      "cytostatic_to_cytotoxic_conversion": {
+        "at_370nM_count": 28,
+        "at_370nM_fisher_p": 3.739124107930597e-09,
+        "at_1_11uM_count": 32,
+        "at_1_11uM_fisher_p": 7.109984797137728e-07,
+        "at_3_33uM_count": 119,
+        "at_3_33uM_reverse_count": 0,
+        "at_3_33uM_fisher_p": 6.472067267193534e-32
+      }
+    },
+    "az_288_parametric_summary": {
+      "n_lines": 288,
+      "mean_pGI50_ipatasertib": 5.3829,
+      "mean_pGI50_iny03041": 5.738,
+      "mean_pGI50_iny05040": 6.1074,
+      "mean_delta_pGI50": 0.7245,
+      "geometric_mean_potency_fold_gain": 5.3,
+      "iny05040_gt_ipatasertib_pGI50_count": 287,
+      "iny05040_gt_ipatasertib_pGI50_pct": 99.65,
+      "right_censored_GI50_gt_10uM_ipatasertib": 161,
+      "right_censored_GI50_gt_10uM_iny05040": 0,
+      "sole_exception_cell_line": "A498"
+    },
+    "confounder_and_covariate_audit": {
+      "doubling_time_h": {
+        "n": 302,
+        "spearman_r_delta_GI_le1_11uM": 0.0477,
+        "p_delta_GI_le1_11uM": 0.40905723086370827,
+        "spearman_r_iny05040_GI_le1_11uM": 0.0646,
+        "p_iny05040": 0.26325149628700173,
+        "spearman_r_ipatasertib_GI_le1_11uM": 0.063,
+        "p_ipatasertib": 0.27500096428019094,
+        "spearman_r_delta_pGI50_288": 0.0224,
+        "p_delta_pGI50_288": 0.7055893371915865
+      },
+      "ABCB1": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": -0.3407,
+        "p_delta_GI_le1_11uM": 4.898062673932201e-09,
+        "spearman_r_delta_GI_le3_33uM": -0.3318,
+        "p_delta_GI_le3_33uM": 1.2717914106691295e-08,
+        "spearman_r_delta_pGI50_288": -0.3358,
+        "p_delta_pGI50_288": 1.8476113293298233e-08
+      },
+      "ABCG2": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": -0.0976,
+        "p_delta_GI_le1_11uM": 0.10327623339903236,
+        "spearman_r_delta_GI_le3_33uM": -0.1242,
+        "p_delta_GI_le3_33uM": 0.03783818444802021,
+        "spearman_r_delta_pGI50_288": -0.0139,
+        "p_delta_pGI50_288": 0.8208872509953832
+      },
+      "ABCC1": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": -0.0083,
+        "p_delta_GI_le1_11uM": 0.8895709224988985,
+        "spearman_r_delta_GI_le3_33uM": -0.115,
+        "p_delta_GI_le3_33uM": 0.05461209990968571,
+        "spearman_r_delta_pGI50_288": -0.175,
+        "p_delta_pGI50_288": 0.004137570411963528
+      },
+      "CRBN": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": 0.0024,
+        "p_delta_GI_le1_11uM": 0.9676177441817118,
+        "spearman_r_delta_GI_le3_33uM": -0.008,
+        "p_delta_GI_le3_33uM": 0.8936670496852832,
+        "spearman_r_delta_pGI50_288": 0.0588,
+        "p_delta_pGI50_288": 0.33868724703310926
+      },
+      "DDB1": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": -0.0179,
+        "p_delta_GI_le1_11uM": 0.7660909362300734,
+        "spearman_r_delta_GI_le3_33uM": -0.0376,
+        "p_delta_GI_le3_33uM": 0.530552378739396,
+        "spearman_r_delta_pGI50_288": -0.0712,
+        "p_delta_pGI50_288": 0.24627383185885765
+      },
+      "CUL4A": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": -0.0062,
+        "p_delta_GI_le1_11uM": 0.9183580958844608,
+        "spearman_r_delta_GI_le3_33uM": -0.028,
+        "p_delta_GI_le3_33uM": 0.6405113527410333,
+        "spearman_r_delta_pGI50_288": -0.1258,
+        "p_delta_pGI50_288": 0.039986474929303274
+      },
+      "CUL4B": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": -0.135,
+        "p_delta_GI_le1_11uM": 0.023834225834753593,
+        "spearman_r_delta_GI_le3_33uM": -0.1369,
+        "p_delta_GI_le3_33uM": 0.02194472468163196,
+        "spearman_r_delta_pGI50_288": -0.046,
+        "p_delta_pGI50_288": 0.45460229968811827
+      },
+      "RBX1": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": 0.0438,
+        "p_delta_GI_le1_11uM": 0.46579858299479404,
+        "spearman_r_delta_GI_le3_33uM": 0.0589,
+        "p_delta_GI_le3_33uM": 0.3262507422359814,
+        "spearman_r_delta_pGI50_288": 0.0987,
+        "p_delta_pGI50_288": 0.10746739176629494
+      },
+      "VHL": {
+        "n": 280,
+        "spearman_r_delta_GI_le1_11uM": 0.1638,
+        "p_delta_GI_le1_11uM": 0.006009030503779355,
+        "spearman_r_delta_GI_le3_33uM": 0.1591,
+        "p_delta_GI_le3_33uM": 0.007663508060054402,
+        "spearman_r_delta_pGI50_288": 0.0817,
+        "p_delta_pGI50_288": 0.18295748004721157
+      }
+    },
+    "abcb1_ols_deconfounding": {
+      "n": 280,
+      "intercept_le1_11uM": 0.1854,
+      "slope_abcb1_le1_11uM": -0.0325,
+      "slope_abcb1_le3_33uM": -0.0342
+    },
+    "chronos_akt_crispr_alignment": {
+      "n_cell_lines": 226,
+      "ipatasertib_vs_max_AKT123_spearman_r": 0.2358,
+      "ipatasertib_vs_max_AKT123_p": 0.00034893378569202875,
+      "iny03041_vs_max_AKT123_spearman_r": 0.2639,
+      "iny03041_vs_max_AKT123_p": 5.883293987624153e-05,
+      "iny05040_vs_max_AKT123_spearman_r": 0.3195,
+      "iny05040_vs_max_AKT123_p": 9.334312174694439e-07,
+      "delta_GI_le1uM_orth_vs_max_AKT123_spearman_r": 0.2594,
+      "delta_GI_le1uM_orth_vs_max_AKT123_p": 7.954848097517006e-05,
+      "ipatasertib_vs_AKT1_spearman_r": 0.1838,
+      "iny05040_vs_AKT1_spearman_r": 0.2159,
+      "delta_GI_le1uM_orth_vs_AKT1_spearman_r": 0.1326,
+      "delta_GI_le1uM_orth_vs_AKT1_p": 0.04645626832788184,
+      "iny05040_minus_ipatasertib_rho_gain": 0.0837,
+      "iny05040_minus_ipatasertib_rho_ci95": [
+        -0.0104,
+        0.1791
+      ],
+      "iny05040_minus_ipatasertib_boot_p": 0.076
+    },
+    "genotype_stratification": {
+      "PI3K_PTEN_AKT_mut": {
+        "n": 44,
+        "mean_ipa_GI_le1_11uM": 0.1172,
+        "mean_iny05_GI_le1_11uM": 0.4106,
+        "mean_delta_GI_le1_11uM": 0.2934,
+        "mean_delta_GI_le1_11uM_orth": 0.1328,
+        "pct_GI50_at_1_11uM_ipa": 45.5,
+        "pct_GI50_at_1_11uM_iny05": 81.8,
+        "pct_cytotoxic_at_3_33uM_ipa": 15.9,
+        "pct_cytotoxic_at_3_33uM_iny05": 61.4
+      },
+      "RAS_RAF_mut_only": {
+        "n": 82,
+        "mean_ipa_GI_le1_11uM": 0.0377,
+        "mean_iny05_GI_le1_11uM": 0.1175,
+        "mean_delta_GI_le1_11uM": 0.0798,
+        "mean_delta_GI_le1_11uM_orth": -0.0631,
+        "pct_GI50_at_1_11uM_ipa": 6.1,
+        "pct_GI50_at_1_11uM_iny05": 36.6,
+        "pct_cytotoxic_at_3_33uM_ipa": 2.4,
+        "pct_cytotoxic_at_3_33uM_iny05": 34.1
+      },
+      "Double_mut": {
+        "n": 20,
+        "mean_ipa_GI_le1_11uM": 0.0549,
+        "mean_iny05_GI_le1_11uM": 0.2111,
+        "mean_delta_GI_le1_11uM": 0.1562,
+        "mean_delta_GI_le1_11uM_orth": 0.0085,
+        "pct_GI50_at_1_11uM_ipa": 15.0,
+        "pct_GI50_at_1_11uM_iny05": 70.0,
+        "pct_cytotoxic_at_3_33uM_ipa": 0.0,
+        "pct_cytotoxic_at_3_33uM_iny05": 25.0
+      },
+      "Triple_WT": {
+        "n": 133,
+        "mean_ipa_GI_le1_11uM": 0.0616,
+        "mean_iny05_GI_le1_11uM": 0.2019,
+        "mean_delta_GI_le1_11uM": 0.1404,
+        "mean_delta_GI_le1_11uM_orth": -0.0054,
+        "pct_GI50_at_1_11uM_ipa": 14.3,
+        "pct_GI50_at_1_11uM_iny05": 51.1,
+        "pct_cytotoxic_at_3_33uM_ipa": 5.3,
+        "pct_cytotoxic_at_3_33uM_iny05": 54.9
+      }
+    },
+    "rppa_phosphoproteomic_biomarkers": {
+      "n_tested_non_caution": 139,
+      "n_fdr_lt_0_05_le1_11uM": 17,
+      "n_fdr_lt_0_10_le1_11uM": 23,
+      "top_20_antibodies": [
+        {
+          "antibody": "Annexin 1",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.3068,
+          "p_le1_11uM_orth": 3.501157099687677e-07,
+          "spearman_r_le3_33uM_orth": -0.2835,
+          "p_le3_33uM_orth": 2.728333080137713e-06,
+          "spearman_r_iny05_raw": -0.17,
+          "spearman_r_ipa_raw": -0.1019,
+          "bh_fdr_le1_11uM": 4.866608368565871e-05,
+          "bh_fdr_le3_33uM": 0.0003792382981391421
+        },
+        {
+          "antibody": "Akt_pT308",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.2896,
+          "p_le1_11uM_orth": 1.6213227876780063e-06,
+          "spearman_r_le3_33uM_orth": 0.2456,
+          "p_le3_33uM_orth": 5.3047473492827183e-05,
+          "spearman_r_iny05_raw": 0.3169,
+          "spearman_r_ipa_raw": 0.2734,
+          "bh_fdr_le1_11uM": 8.7467735619766e-05,
+          "bh_fdr_le3_33uM": 0.0018433997038757447
+        },
+        {
+          "antibody": "Tuberin_pT1462",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.2879,
+          "p_le1_11uM_orth": 1.8877928551028632e-06,
+          "spearman_r_le3_33uM_orth": 0.2705,
+          "p_le3_33uM_orth": 7.967056550678149e-06,
+          "spearman_r_iny05_raw": 0.3306,
+          "spearman_r_ipa_raw": 0.286,
+          "bh_fdr_le1_11uM": 8.7467735619766e-05,
+          "bh_fdr_le3_33uM": 0.0005537104302721313
+        },
+        {
+          "antibody": "Transglutaminase",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.2555,
+          "p_le1_11uM_orth": 2.5646013792578453e-05,
+          "spearman_r_le3_33uM_orth": -0.2579,
+          "p_le3_33uM_orth": 2.139799622648605e-05,
+          "spearman_r_iny05_raw": -0.2205,
+          "spearman_r_ipa_raw": -0.1111,
+          "bh_fdr_le1_11uM": 0.0008911989792921012,
+          "bh_fdr_le3_33uM": 0.000991440491827187
+        },
+        {
+          "antibody": "Akt_pS473",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.2519,
+          "p_le1_11uM_orth": 3.3601291223680905e-05,
+          "spearman_r_le3_33uM_orth": 0.219,
+          "p_le3_33uM_orth": 0.00032845339368046706,
+          "spearman_r_iny05_raw": 0.3292,
+          "spearman_r_ipa_raw": 0.2608,
+          "bh_fdr_le1_11uM": 0.0009341158960183291,
+          "bh_fdr_le3_33uM": 0.0065221459602264175
+        },
+        {
+          "antibody": "PAI-1",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.2267,
+          "p_le1_11uM_orth": 0.00019788945066272394,
+          "spearman_r_le3_33uM_orth": -0.2109,
+          "p_le3_33uM_orth": 0.000549606615672244,
+          "spearman_r_iny05_raw": -0.2094,
+          "spearman_r_ipa_raw": -0.1464,
+          "bh_fdr_le1_11uM": 0.004204052186402514,
+          "bh_fdr_le3_33uM": 0.009549414947305239
+        },
+        {
+          "antibody": "PKC-alpha",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.2244,
+          "p_le1_11uM_orth": 0.00023053168722358126,
+          "spearman_r_le3_33uM_orth": -0.2211,
+          "p_le3_33uM_orth": 0.00028597162497590836,
+          "spearman_r_iny05_raw": -0.2933,
+          "spearman_r_ipa_raw": -0.1654,
+          "bh_fdr_le1_11uM": 0.004204052186402514,
+          "bh_fdr_le3_33uM": 0.0065221459602264175
+        },
+        {
+          "antibody": "Caveolin-1",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.2237,
+          "p_le1_11uM_orth": 0.00024195983806633172,
+          "spearman_r_le3_33uM_orth": -0.2064,
+          "p_le3_33uM_orth": 0.0007255457238949623,
+          "spearman_r_iny05_raw": -0.1587,
+          "spearman_r_ipa_raw": -0.1411,
+          "bh_fdr_le1_11uM": 0.004204052186402514,
+          "bh_fdr_le3_33uM": 0.010085085562139976
+        },
+        {
+          "antibody": "Bim(CST2933)",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.2075,
+          "p_le1_11uM_orth": 0.0006743784808500034,
+          "spearman_r_le3_33uM_orth": 0.22,
+          "p_le3_33uM_orth": 0.0003076255060791597,
+          "spearman_r_iny05_raw": 0.1402,
+          "spearman_r_ipa_raw": 0.0988,
+          "bh_fdr_le1_11uM": 0.010183753591191622,
+          "bh_fdr_le3_33uM": 0.0065221459602264175
+        },
+        {
+          "antibody": "MIG-6",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.2062,
+          "p_le1_11uM_orth": 0.0007326441432511958,
+          "spearman_r_le3_33uM_orth": -0.1714,
+          "p_le3_33uM_orth": 0.005152337277046687,
+          "spearman_r_iny05_raw": -0.2167,
+          "spearman_r_ipa_raw": -0.1783,
+          "bh_fdr_le1_11uM": 0.010183753591191622,
+          "bh_fdr_le3_33uM": 0.05115534867924925
+        },
+        {
+          "antibody": "Bim(EP1036)",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.1986,
+          "p_le1_11uM_orth": 0.0011547169877511242,
+          "spearman_r_le3_33uM_orth": 0.2083,
+          "p_le3_33uM_orth": 0.0006421935199106458,
+          "spearman_r_iny05_raw": 0.1398,
+          "spearman_r_ipa_raw": 0.1035,
+          "bh_fdr_le1_11uM": 0.014486336537426084,
+          "bh_fdr_le3_33uM": 0.009918322140842196
+        },
+        {
+          "antibody": "TAZ",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.1972,
+          "p_le1_11uM_orth": 0.001250618981648295,
+          "spearman_r_le3_33uM_orth": -0.1913,
+          "p_le3_33uM_orth": 0.0017550416468025104,
+          "spearman_r_iny05_raw": -0.1342,
+          "spearman_r_ipa_raw": -0.0516,
+          "bh_fdr_le1_11uM": 0.014486336537426084,
+          "bh_fdr_le3_33uM": 0.020329232408795746
+        },
+        {
+          "antibody": "YB-1_pS102",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.1901,
+          "p_le1_11uM_orth": 0.0018760268295510887,
+          "spearman_r_le3_33uM_orth": -0.1586,
+          "p_le3_33uM_orth": 0.009711574880182048,
+          "spearman_r_iny05_raw": -0.1889,
+          "spearman_r_ipa_raw": -0.1366,
+          "bh_fdr_le1_11uM": 0.02005905610058472,
+          "bh_fdr_le3_33uM": 0.06749544541726524
+        },
+        {
+          "antibody": "p27_pT198",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.186,
+          "p_le1_11uM_orth": 0.002359629028601522,
+          "spearman_r_le3_33uM_orth": 0.1324,
+          "p_le3_33uM_orth": 0.03118009499359476,
+          "spearman_r_iny05_raw": 0.1714,
+          "spearman_r_ipa_raw": 0.0963,
+          "bh_fdr_le1_11uM": 0.023427745355400823,
+          "bh_fdr_le3_33uM": 0.17336132816438687
+        },
+        {
+          "antibody": "Myosin IIa pS1943",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.179,
+          "p_le1_11uM_orth": 0.003465375585800001,
+          "spearman_r_le3_33uM_orth": -0.1612,
+          "p_le3_33uM_orth": 0.00856949905957375,
+          "spearman_r_iny05_raw": -0.1243,
+          "spearman_r_ipa_raw": -0.0923,
+          "bh_fdr_le1_11uM": 0.032112480428413345,
+          "bh_fdr_le3_33uM": 0.06269265101477639
+        },
+        {
+          "antibody": "PRAS40_pT246",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.1719,
+          "p_le1_11uM_orth": 0.005010811844714407,
+          "spearman_r_le3_33uM_orth": 0.1656,
+          "p_le3_33uM_orth": 0.0068953741553419235,
+          "spearman_r_iny05_raw": 0.2379,
+          "spearman_r_ipa_raw": 0.1864,
+          "bh_fdr_le1_11uM": 0.04353142790095641,
+          "bh_fdr_le3_33uM": 0.05637982397603102
+        },
+        {
+          "antibody": "EGFR",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.169,
+          "p_le1_11uM_orth": 0.00580757037757323,
+          "spearman_r_le3_33uM_orth": -0.1029,
+          "p_le3_33uM_orth": 0.09452658827350058,
+          "spearman_r_iny05_raw": -0.1098,
+          "spearman_r_ipa_raw": -0.0702,
+          "bh_fdr_le1_11uM": 0.04748542838133406,
+          "bh_fdr_le3_33uM": 0.298618085682195
+        },
+        {
+          "antibody": "ATM",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.161,
+          "p_le1_11uM_orth": 0.008641582742638656,
+          "spearman_r_le3_33uM_orth": -0.1692,
+          "p_le3_33uM_orth": 0.005767088635469069,
+          "spearman_r_iny05_raw": -0.1078,
+          "spearman_r_ipa_raw": -0.069,
+          "bh_fdr_le1_11uM": 0.06673222229037629,
+          "bh_fdr_le3_33uM": 0.05323599576131461
+        },
+        {
+          "antibody": "GSK3-alpha-beta_pS21_S9",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": 0.1597,
+          "p_le1_11uM_orth": 0.009204353728684155,
+          "spearman_r_le3_33uM_orth": 0.168,
+          "p_le3_33uM_orth": 0.006127884404180099,
+          "spearman_r_iny05_raw": 0.169,
+          "spearman_r_ipa_raw": 0.1434,
+          "bh_fdr_le1_11uM": 0.06733711412037355,
+          "bh_fdr_le3_33uM": 0.05323599576131461
+        },
+        {
+          "antibody": "VEGFR2",
+          "n": 265,
+          "spearman_r_le1_11uM_orth": -0.1585,
+          "p_le1_11uM_orth": 0.009741030697373467,
+          "spearman_r_le3_33uM_orth": -0.2002,
+          "p_le3_33uM_orth": 0.001047764485472288,
+          "spearman_r_iny05_raw": -0.1308,
+          "spearman_r_ipa_raw": -0.0359,
+          "bh_fdr_le1_11uM": 0.0677001633467456,
+          "bh_fdr_le3_33uM": 0.013239933043695277
+        }
+      ]
+    },
+    "dual_ms_proteomics_replication": {
+      "n_shared_proteins_tested": 4486,
+      "n_replicated_both_p05_same_sign": 209,
+      "n_replicated_both_p05_and_meta_fdr05": 208,
+      "flagship_mechanistic_proteins": {
+        "ENSA": {
+          "gene": "ENSA",
+          "procan_n": 176,
+          "procan_r_le1uM": 0.275,
+          "procan_p_le1uM": 0.0002206493618838404,
+          "procan_r_le3uM": 0.3151,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2809,
+          "ccle_tmt_p_le1uM": 0.00045610015669190736,
+          "ccle_tmt_r_le3uM": 0.3017,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 5.0922,
+          "stouffer_meta_p": 3.5387385206711786e-07,
+          "stouffer_bh_fdr": 0.00024544467157478015
+        },
+        "LSS": {
+          "gene": "LSS",
+          "procan_n": 189,
+          "procan_r_le1uM": 0.2276,
+          "procan_p_le1uM": 0.001635058611809265,
+          "procan_r_le3uM": 0.1491,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.3252,
+          "ccle_tmt_p_le1uM": 4.3525537553475746e-05,
+          "ccle_tmt_r_le3uM": 0.3328,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 5.0741,
+          "stouffer_meta_p": 3.893826725513922e-07,
+          "stouffer_bh_fdr": 0.00024544467157478015
+        },
+        "PARP1": {
+          "gene": "PARP1",
+          "procan_n": 190,
+          "procan_r_le1uM": 0.2276,
+          "procan_p_le1uM": 0.0015888628469423267,
+          "procan_r_le3uM": 0.2573,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2759,
+          "ccle_tmt_p_le1uM": 0.000581449504406064,
+          "ccle_tmt_r_le3uM": 0.287,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.6472,
+          "stouffer_meta_p": 3.364584406446048e-06,
+          "stouffer_bh_fdr": 0.0005805202172044989
+        },
+        "ANXA1": {
+          "gene": "ANXA1",
+          "procan_n": 178,
+          "procan_r_le1uM": -0.3166,
+          "procan_p_le1uM": 1.662776588355268e-05,
+          "procan_r_le3uM": -0.3205,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.4748,
+          "ccle_tmt_p_le1uM": 6.420744337659559e-10,
+          "ccle_tmt_r_le3uM": -0.4307,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -7.3565,
+          "stouffer_meta_p": 1.8880265110312785e-13,
+          "stouffer_bh_fdr": 8.469686928486315e-10
+        },
+        "TGM2": {
+          "gene": "TGM2",
+          "procan_n": 127,
+          "procan_r_le1uM": -0.2288,
+          "procan_p_le1uM": 0.009656750550568674,
+          "procan_r_le3uM": -0.1742,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.422,
+          "ccle_tmt_p_le1uM": 6.125648430514906e-08,
+          "ccle_tmt_r_le3uM": -0.3689,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -5.7429,
+          "stouffer_meta_p": 9.305576042892979e-09,
+          "stouffer_bh_fdr": 1.3914938042805969e-05
+        },
+        "CAV1": {
+          "gene": "CAV1",
+          "procan_n": 139,
+          "procan_r_le1uM": -0.166,
+          "procan_p_le1uM": 0.05086983246097516,
+          "procan_r_le3uM": -0.1898,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.3538,
+          "ccle_tmt_p_le1uM": 7.787505807039382e-06,
+          "ccle_tmt_r_le3uM": -0.3221,
+          "same_sign": true,
+          "both_p_lt_0_05": false,
+          "stouffer_z": -4.5808,
+          "stouffer_meta_p": 4.632733124369388e-06,
+          "stouffer_bh_fdr": 0.0006297709332097295
+        },
+        "PRKCA": {
+          "gene": "PRKCA",
+          "procan_n": 114,
+          "procan_r_le1uM": -0.0943,
+          "procan_p_le1uM": 0.3184180958590572,
+          "procan_r_le3uM": -0.1302,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2563,
+          "ccle_tmt_p_le1uM": 0.0014335212978040556,
+          "ccle_tmt_r_le3uM": -0.2404,
+          "same_sign": true,
+          "both_p_lt_0_05": false,
+          "stouffer_z": -3.0629,
+          "stouffer_meta_p": 0.0021918948355540424,
+          "stouffer_bh_fdr": 0.03161684962152873
+        },
+        "ITGB1": {
+          "gene": "ITGB1",
+          "procan_n": 187,
+          "procan_r_le1uM": -0.2138,
+          "procan_p_le1uM": 0.003296753377530344,
+          "procan_r_le3uM": -0.2672,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2588,
+          "ccle_tmt_p_le1uM": 0.0012841800898291305,
+          "ccle_tmt_r_le3uM": -0.2297,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.3384,
+          "stouffer_meta_p": 1.4355243253268655e-05,
+          "stouffer_bh_fdr": 0.001265768113436763
+        },
+        "EGFR": {
+          "gene": "EGFR",
+          "procan_n": 152,
+          "procan_r_le1uM": -0.0163,
+          "procan_p_le1uM": 0.8421150037390802,
+          "procan_r_le3uM": 0.0711,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2056,
+          "ccle_tmt_p_le1uM": 0.011043074379361452,
+          "ccle_tmt_r_le3uM": -0.129,
+          "same_sign": true,
+          "both_p_lt_0_05": false,
+          "stouffer_z": -1.9378,
+          "stouffer_meta_p": 0.05264256626033814,
+          "stouffer_bh_fdr": 0.20046643036510095
+        }
+      },
+      "top_25_replicated": [
+        {
+          "gene": "ANXA1",
+          "procan_n": 178,
+          "procan_r_le1uM": -0.3166,
+          "procan_p_le1uM": 1.662776588355268e-05,
+          "procan_r_le3uM": -0.3205,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.4748,
+          "ccle_tmt_p_le1uM": 6.420744337659559e-10,
+          "ccle_tmt_r_le3uM": -0.4307,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -7.3565,
+          "stouffer_meta_p": 1.8880265110312785e-13,
+          "stouffer_bh_fdr": 8.469686928486315e-10
+        },
+        {
+          "gene": "LSM14A",
+          "procan_n": 165,
+          "procan_r_le1uM": 0.3132,
+          "procan_p_le1uM": 4.211500559706988e-05,
+          "procan_r_le3uM": 0.3109,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.353,
+          "ccle_tmt_p_le1uM": 8.17145418174804e-06,
+          "ccle_tmt_r_le3uM": 0.3074,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 6.0436,
+          "stouffer_meta_p": 1.507306395469328e-09,
+          "stouffer_bh_fdr": 3.380888245037703e-06
+        },
+        {
+          "gene": "TGM2",
+          "procan_n": 127,
+          "procan_r_le1uM": -0.2288,
+          "procan_p_le1uM": 0.009656750550568674,
+          "procan_r_le3uM": -0.1742,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.422,
+          "ccle_tmt_p_le1uM": 6.125648430514906e-08,
+          "ccle_tmt_r_le3uM": -0.3689,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -5.7429,
+          "stouffer_meta_p": 9.305576042892979e-09,
+          "stouffer_bh_fdr": 1.3914938042805969e-05
+        },
+        {
+          "gene": "CORO1C",
+          "procan_n": 189,
+          "procan_r_le1uM": -0.2222,
+          "procan_p_le1uM": 0.002122400886746708,
+          "procan_r_le3uM": -0.2494,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.3887,
+          "ccle_tmt_p_le1uM": 7.449663773960759e-07,
+          "ccle_tmt_r_le3uM": -0.3184,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -5.5918,
+          "stouffer_meta_p": 2.2473536302997503e-08,
+          "stouffer_bh_fdr": 2.52040709638117e-05
+        },
+        {
+          "gene": "RTN4",
+          "procan_n": 190,
+          "procan_r_le1uM": -0.2697,
+          "procan_p_le1uM": 0.00016809847831641703,
+          "procan_r_le3uM": -0.3658,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2883,
+          "ccle_tmt_p_le1uM": 0.00031604933996681034,
+          "ccle_tmt_r_le3uM": -0.2546,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -5.2057,
+          "stouffer_meta_p": 1.9324068005884074e-07,
+          "stouffer_bh_fdr": 0.0001733755381487919
+        },
+        {
+          "gene": "ENSA",
+          "procan_n": 176,
+          "procan_r_le1uM": 0.275,
+          "procan_p_le1uM": 0.0002206493618838404,
+          "procan_r_le3uM": 0.3151,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2809,
+          "ccle_tmt_p_le1uM": 0.00045610015669190736,
+          "ccle_tmt_r_le3uM": 0.3017,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 5.0922,
+          "stouffer_meta_p": 3.5387385206711786e-07,
+          "stouffer_bh_fdr": 0.00024544467157478015
+        },
+        {
+          "gene": "LSS",
+          "procan_n": 189,
+          "procan_r_le1uM": 0.2276,
+          "procan_p_le1uM": 0.001635058611809265,
+          "procan_r_le3uM": 0.1491,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.3252,
+          "ccle_tmt_p_le1uM": 4.3525537553475746e-05,
+          "ccle_tmt_r_le3uM": 0.3328,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 5.0741,
+          "stouffer_meta_p": 3.893826725513922e-07,
+          "stouffer_bh_fdr": 0.00024544467157478015
+        },
+        {
+          "gene": "LYAR",
+          "procan_n": 190,
+          "procan_r_le1uM": -0.2476,
+          "procan_p_le1uM": 0.0005732723332982321,
+          "procan_r_le3uM": -0.1669,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2979,
+          "ccle_tmt_p_le1uM": 0.0001936077414458976,
+          "ccle_tmt_r_le3uM": -0.1708,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -5.0518,
+          "stouffer_meta_p": 4.377078405256891e-07,
+          "stouffer_bh_fdr": 0.00024544467157478015
+        },
+        {
+          "gene": "CTSB",
+          "procan_n": 181,
+          "procan_r_le1uM": -0.1881,
+          "procan_p_le1uM": 0.011208326010028547,
+          "procan_r_le3uM": -0.2313,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.3573,
+          "ccle_tmt_p_le1uM": 6.2266179144409766e-06,
+          "ccle_tmt_r_le3uM": -0.387,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.9226,
+          "stouffer_meta_p": 8.541253484844044e-07,
+          "stouffer_bh_fdr": 0.00036916883451515366
+        },
+        {
+          "gene": "SEC16A",
+          "procan_n": 190,
+          "procan_r_le1uM": 0.2244,
+          "procan_p_le1uM": 0.0018582950045669293,
+          "procan_r_le3uM": 0.2315,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.3109,
+          "ccle_tmt_p_le1uM": 9.659606179341488e-05,
+          "ccle_tmt_r_le3uM": 0.2864,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.9189,
+          "stouffer_meta_p": 8.704684377194351e-07,
+          "stouffer_bh_fdr": 0.00036916883451515366
+        },
+        {
+          "gene": "GRPEL1",
+          "procan_n": 190,
+          "procan_r_le1uM": -0.2675,
+          "procan_p_le1uM": 0.00019031505122315225,
+          "procan_r_le3uM": -0.2503,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2569,
+          "ccle_tmt_p_le1uM": 0.0013992405557735315,
+          "ccle_tmt_r_le3uM": -0.2048,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.9112,
+          "stouffer_meta_p": 9.05228974513306e-07,
+          "stouffer_bh_fdr": 0.00036916883451515366
+        },
+        {
+          "gene": "CCDC117",
+          "procan_n": 117,
+          "procan_r_le1uM": 0.3066,
+          "procan_p_le1uM": 0.000774206808240291,
+          "procan_r_le3uM": 0.351,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2817,
+          "ccle_tmt_p_le1uM": 0.00043815875007791315,
+          "ccle_tmt_r_le3uM": 0.291,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.8601,
+          "stouffer_meta_p": 1.1731975146886125e-06,
+          "stouffer_bh_fdr": 0.00040767605024596114
+        },
+        {
+          "gene": "BSG",
+          "procan_n": 190,
+          "procan_r_le1uM": -0.2756,
+          "procan_p_le1uM": 0.00011876792077446188,
+          "procan_r_le3uM": -0.2296,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2401,
+          "ccle_tmt_p_le1uM": 0.002886415428585843,
+          "ccle_tmt_r_le3uM": -0.2154,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.855,
+          "stouffer_meta_p": 1.2038267460086847e-06,
+          "stouffer_bh_fdr": 0.00040767605024596114
+        },
+        {
+          "gene": "PRDX2",
+          "procan_n": 184,
+          "procan_r_le1uM": 0.1503,
+          "procan_p_le1uM": 0.04174745135904697,
+          "procan_r_le3uM": 0.2162,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.3886,
+          "ccle_tmt_p_le1uM": 7.502310282516626e-07,
+          "ccle_tmt_r_le3uM": 0.3661,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.8346,
+          "stouffer_meta_p": 1.3341301408918492e-06,
+          "stouffer_bh_fdr": 0.00040767605024596114
+        },
+        {
+          "gene": "PAFAH1B3",
+          "procan_n": 189,
+          "procan_r_le1uM": 0.2356,
+          "procan_p_le1uM": 0.001100508601414594,
+          "procan_r_le3uM": 0.2741,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2878,
+          "ccle_tmt_p_le1uM": 0.0003233946206784916,
+          "ccle_tmt_r_le3uM": 0.2338,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.8303,
+          "stouffer_meta_p": 1.363161113171961e-06,
+          "stouffer_bh_fdr": 0.00040767605024596114
+        },
+        {
+          "gene": "NCEH1",
+          "procan_n": 180,
+          "procan_r_le1uM": -0.2279,
+          "procan_p_le1uM": 0.0020905968047026688,
+          "procan_r_le3uM": -0.2497,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.3005,
+          "ccle_tmt_p_le1uM": 0.00016894825895123904,
+          "ccle_tmt_r_le3uM": -0.2341,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.8108,
+          "stouffer_meta_p": 1.503282388963307e-06,
+          "stouffer_bh_fdr": 0.0004214827998055872
+        },
+        {
+          "gene": "IRGQ",
+          "procan_n": 180,
+          "procan_r_le1uM": 0.2014,
+          "procan_p_le1uM": 0.0067021446779845974,
+          "procan_r_le3uM": 0.2358,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.3285,
+          "ccle_tmt_p_le1uM": 3.591178771167444e-05,
+          "ccle_tmt_r_le3uM": 0.2947,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.7924,
+          "stouffer_meta_p": 1.6476170215232668e-06,
+          "stouffer_bh_fdr": 0.00043477705638549264
+        },
+        {
+          "gene": "FLAD1",
+          "procan_n": 188,
+          "procan_r_le1uM": 0.234,
+          "procan_p_le1uM": 0.0012309156861975271,
+          "procan_r_le3uM": 0.2092,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2825,
+          "ccle_tmt_p_le1uM": 0.00042200405060516304,
+          "ccle_tmt_r_le3uM": 0.2957,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.7606,
+          "stouffer_meta_p": 1.930636096518316e-06,
+          "stouffer_bh_fdr": 0.00048115741827673135
+        },
+        {
+          "gene": "HPCAL1",
+          "procan_n": 137,
+          "procan_r_le1uM": -0.2635,
+          "procan_p_le1uM": 0.0018626859630084887,
+          "procan_r_le3uM": -0.2429,
+          "ccle_tmt_n": 142,
+          "ccle_tmt_r_le1uM": -0.2934,
+          "ccle_tmt_p_le1uM": 0.0003937457583859459,
+          "ccle_tmt_r_le3uM": -0.2493,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.7087,
+          "stouffer_meta_p": 2.4926638111864662e-06,
+          "stouffer_bh_fdr": 0.0005635277188810151
+        },
+        {
+          "gene": "IDH2",
+          "procan_n": 190,
+          "procan_r_le1uM": 0.2852,
+          "procan_p_le1uM": 6.666873745221733e-05,
+          "procan_r_le3uM": 0.2158,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2104,
+          "ccle_tmt_p_le1uM": 0.00926528720074062,
+          "ccle_tmt_r_le3uM": 0.1835,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.7071,
+          "stouffer_meta_p": 2.512383945078088e-06,
+          "stouffer_bh_fdr": 0.0005635277188810151
+        },
+        {
+          "gene": "PRNP",
+          "procan_n": 115,
+          "procan_r_le1uM": -0.2289,
+          "procan_p_le1uM": 0.013854346240780774,
+          "procan_r_le3uM": -0.1943,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.3242,
+          "ccle_tmt_p_le1uM": 4.601993110150166e-05,
+          "ccle_tmt_r_le3uM": -0.2827,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.6897,
+          "stouffer_meta_p": 2.735426375391802e-06,
+          "stouffer_bh_fdr": 0.0005805202172044989
+        },
+        {
+          "gene": "DCXR",
+          "procan_n": 190,
+          "procan_r_le1uM": 0.2062,
+          "procan_p_le1uM": 0.004309688542259483,
+          "procan_r_le3uM": 0.1996,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.3042,
+          "ccle_tmt_p_le1uM": 0.00013911040462044193,
+          "ccle_tmt_r_le3uM": 0.2457,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.6675,
+          "stouffer_meta_p": 3.0490012576080246e-06,
+          "stouffer_bh_fdr": 0.0005805202172044989
+        },
+        {
+          "gene": "TXNRD1",
+          "procan_n": 189,
+          "procan_r_le1uM": -0.2501,
+          "procan_p_le1uM": 0.0005178243906959242,
+          "procan_r_le3uM": -0.2575,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2511,
+          "ccle_tmt_p_le1uM": 0.001808814267849386,
+          "ccle_tmt_r_le3uM": -0.2632,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.6674,
+          "stouffer_meta_p": 3.050669084294359e-06,
+          "stouffer_bh_fdr": 0.0005805202172044989
+        },
+        {
+          "gene": "SLC4A7",
+          "procan_n": 185,
+          "procan_r_le1uM": -0.2311,
+          "procan_p_le1uM": 0.0015520891107964519,
+          "procan_r_le3uM": -0.2308,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": -0.2751,
+          "ccle_tmt_p_le1uM": 0.000602072127453164,
+          "ccle_tmt_r_le3uM": -0.189,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": -4.6489,
+          "stouffer_meta_p": 3.3377732318009455e-06,
+          "stouffer_bh_fdr": 0.0005805202172044989
+        },
+        {
+          "gene": "PARP1",
+          "procan_n": 190,
+          "procan_r_le1uM": 0.2276,
+          "procan_p_le1uM": 0.0015888628469423267,
+          "procan_r_le3uM": 0.2573,
+          "ccle_tmt_n": 152,
+          "ccle_tmt_r_le1uM": 0.2759,
+          "ccle_tmt_p_le1uM": 0.000581449504406064,
+          "ccle_tmt_r_le3uM": 0.287,
+          "same_sign": true,
+          "both_p_lt_0_05": true,
+          "stouffer_z": 4.6472,
+          "stouffer_meta_p": 3.364584406446048e-06,
+          "stouffer_bh_fdr": 0.0005805202172044989
+        }
+      ]
+    },
+    "leak_free_nested_cv_prediction": {
+      "target_continuous": "Delta_GI_le1_11uM (INY-05-040 minus Ipatasertib, sub-micromolar selective window)",
+      "target_binary": "Cytostatic-to-Cytotoxic Conversion at <=3.33 uM (Ipatasertib GI<=1.0 -> INY-05-040 GI>1.0)",
+      "n_positive_cytotoxic_conversions": 117,
+      "model0_clinical_lineage_dt_genotype": {
+        "n_samples": 280,
+        "n_features_raw": 3,
+        "oos_pearson_r": 0.3691,
+        "oos_pearson_p": 1.8238880478731713e-10,
+        "oos_pearson_r_ci95": [
+          0.2575,
+          0.4745
+        ],
+        "oos_spearman_rho": 0.3533,
+        "oos_spearman_p": 1.1870703025838982e-09,
+        "oos_rmse": 0.1602,
+        "oos_mae": 0.1083,
+        "oos_cytotoxic_roc_auc": 0.5487,
+        "oos_cytotoxic_roc_ci95": [
+          0.4774,
+          0.6177
+        ],
+        "oos_cytotoxic_pr_auc": 0.4546,
+        "across_repeats_mean_r": 0.365,
+        "across_repeats_sd_r": 0.0178,
+        "confusion_matrix_prevalence_matched": {
+          "tp": 55,
+          "fp": 62,
+          "tn": 101,
+          "fn": 62,
+          "threshold": 0.4504
+        }
+      },
+      "model1_plus_abcb1_and_e3_ligase": {
+        "n_samples": 280,
+        "n_features_raw": 9,
+        "oos_pearson_r": 0.4956,
+        "oos_pearson_p": 9.237940923595828e-19,
+        "oos_pearson_r_ci95": [
+          0.4067,
+          0.5707
+        ],
+        "oos_spearman_rho": 0.4986,
+        "oos_spearman_p": 5.3343475163081245e-19,
+        "oos_rmse": 0.1499,
+        "oos_mae": 0.1038,
+        "oos_cytotoxic_roc_auc": 0.5889,
+        "oos_cytotoxic_roc_ci95": [
+          0.5231,
+          0.6545
+        ],
+        "oos_cytotoxic_pr_auc": 0.5083,
+        "across_repeats_mean_r": 0.4897,
+        "across_repeats_sd_r": 0.014,
+        "confusion_matrix_prevalence_matched": {
+          "tp": 59,
+          "fp": 58,
+          "tn": 105,
+          "fn": 58,
+          "threshold": 0.4411
+        }
+      },
+      "model2a_pre_step2c_canonical_pathway": {
+        "n_samples": 280,
+        "n_features_raw": 46,
+        "oos_pearson_r": 0.5215,
+        "oos_pearson_p": 6.293752168281036e-21,
+        "oos_pearson_r_ci95": [
+          0.4319,
+          0.5989
+        ],
+        "oos_spearman_rho": 0.5193,
+        "oos_spearman_p": 9.769935464419246e-21,
+        "oos_rmse": 0.1476,
+        "oos_mae": 0.1032,
+        "oos_cytotoxic_roc_auc": 0.5857,
+        "oos_cytotoxic_roc_ci95": [
+          0.5218,
+          0.6509
+        ],
+        "oos_cytotoxic_pr_auc": 0.5179,
+        "across_repeats_mean_r": 0.5119,
+        "across_repeats_sd_r": 0.0234,
+        "confusion_matrix_prevalence_matched": {
+          "tp": 55,
+          "fp": 62,
+          "tn": 101,
+          "fn": 62,
+          "threshold": 0.4473
+        }
+      },
+      "model2b_inside_fold_multiomic_signaling": {
+        "n_samples": 280,
+        "n_features_raw": 24,
+        "oos_pearson_r": 0.5367,
+        "oos_pearson_p": 2.7463938169156973e-22,
+        "oos_pearson_r_ci95": [
+          0.4451,
+          0.6139
+        ],
+        "oos_spearman_rho": 0.5032,
+        "oos_spearman_p": 2.2264760551320724e-19,
+        "oos_rmse": 0.1464,
+        "oos_mae": 0.1045,
+        "oos_cytotoxic_roc_auc": 0.6111,
+        "oos_cytotoxic_roc_ci95": [
+          0.5463,
+          0.6777
+        ],
+        "oos_cytotoxic_pr_auc": 0.5063,
+        "across_repeats_mean_r": 0.5251,
+        "across_repeats_sd_r": 0.0231,
+        "confusion_matrix_prevalence_matched": {
+          "tp": 62,
+          "fp": 55,
+          "tn": 108,
+          "fn": 55,
+          "threshold": 0.4547
+        },
+        "top_inside_fold_selected_features": [
+          {
+            "feature": "ProCan:RTN4",
+            "selected_folds": 48,
+            "pct_folds": 96.0
+          },
+          {
+            "feature": "ProCan:ITGB1",
+            "selected_folds": 44,
+            "pct_folds": 88.0
+          },
+          {
+            "feature": "ProCan:ERLIN1",
+            "selected_folds": 43,
+            "pct_folds": 86.0
+          },
+          {
+            "feature": "ProCan:BSG",
+            "selected_folds": 43,
+            "pct_folds": 86.0
+          },
+          {
+            "feature": "ProCan:CORO1C",
+            "selected_folds": 36,
+            "pct_folds": 72.0
+          },
+          {
+            "feature": "ProCan:FASTKD2",
+            "selected_folds": 30,
+            "pct_folds": 60.0
+          },
+          {
+            "feature": "ProCan:RALB",
+            "selected_folds": 30,
+            "pct_folds": 60.0
+          },
+          {
+            "feature": "ProCan:NCEH1",
+            "selected_folds": 29,
+            "pct_folds": 58.0
+          },
+          {
+            "feature": "ProCan:ALDH1B1",
+            "selected_folds": 28,
+            "pct_folds": 56.0
+          },
+          {
+            "feature": "ProCan:ABCC1",
+            "selected_folds": 27,
+            "pct_folds": 54.0
+          },
+          {
+            "feature": "ProCan:ACADVL",
+            "selected_folds": 23,
+            "pct_folds": 46.0
+          },
+          {
+            "feature": "ProCan:SH3BGRL",
+            "selected_folds": 22,
+            "pct_folds": 44.0
+          },
+          {
+            "feature": "ProCan:LRRC59",
+            "selected_folds": 18,
+            "pct_folds": 36.0
+          },
+          {
+            "feature": "ProCan:COLGALT1",
+            "selected_folds": 18,
+            "pct_folds": 36.0
+          },
+          {
+            "feature": "ProCan:GRPEL1",
+            "selected_folds": 17,
+            "pct_folds": 34.0
+          }
+        ]
+      },
+      "bootstrap_model1_vs_model0": {
+        "delta_pearson_r": 0.1265,
+        "delta_pearson_r_ci95": [
+          0.0739,
+          0.1859
+        ],
+        "delta_pearson_r_boot_p": 0.001,
+        "delta_roc_auc": 0.0402,
+        "delta_roc_auc_ci95": [
+          -0.0086,
+          0.0935
+        ],
+        "delta_roc_auc_boot_p": 0.122
+      },
+      "bootstrap_model2a_vs_model1": {
+        "delta_pearson_r": 0.0259,
+        "delta_pearson_r_ci95": [
+          -0.0123,
+          0.0596
+        ],
+        "delta_pearson_r_boot_p": 0.162,
+        "delta_roc_auc": -0.0032,
+        "delta_roc_auc_ci95": [
+          -0.032,
+          0.0263
+        ],
+        "delta_roc_auc_boot_p": 0.874
+      },
+      "bootstrap_model2a_vs_model0": {
+        "delta_pearson_r": 0.1524,
+        "delta_pearson_r_ci95": [
+          0.0772,
+          0.2296
+        ],
+        "delta_pearson_r_boot_p": 0.001,
+        "delta_roc_auc": 0.037,
+        "delta_roc_auc_ci95": [
+          -0.0182,
+          0.0977
+        ],
+        "delta_roc_auc_boot_p": 0.206
+      },
+      "bootstrap_model2b_vs_model1": {
+        "delta_pearson_r": 0.0411,
+        "delta_pearson_r_ci95": [
+          -0.0094,
+          0.0866
+        ],
+        "delta_pearson_r_boot_p": 0.128,
+        "delta_roc_auc": 0.0223,
+        "delta_roc_auc_ci95": [
+          -0.038,
+          0.0829
+        ],
+        "delta_roc_auc_boot_p": 0.494
+      },
+      "bootstrap_model2b_vs_model0": {
+        "delta_pearson_r": 0.1676,
+        "delta_pearson_r_ci95": [
+          0.0778,
+          0.2565
+        ],
+        "delta_pearson_r_boot_p": 0.001,
+        "delta_roc_auc": 0.0625,
+        "delta_roc_auc_ci95": [
+          -0.0094,
+          0.1306
+        ],
+        "delta_roc_auc_boot_p": 0.078
+      },
+      "lineage_adjusted_sensitivity_check": {
+        "L0_lineage_genotype_dt": {
+          "n_samples": 280,
+          "n_features_raw": 15,
+          "oos_pearson_r": 0.5105,
+          "oos_pearson_p": 5.525174278031599e-20,
+          "oos_pearson_r_ci95": [
+            0.4001,
+            0.5923
+          ],
+          "oos_spearman_rho": 0.4614,
+          "oos_spearman_p": 3.6132974122632426e-16,
+          "oos_rmse": 0.1488,
+          "oos_mae": 0.1051,
+          "oos_cytotoxic_roc_auc": 0.5503,
+          "oos_cytotoxic_roc_ci95": [
+            0.4808,
+            0.612
+          ],
+          "oos_cytotoxic_pr_auc": 0.4971,
+          "across_repeats_mean_r": 0.504,
+          "across_repeats_sd_r": 0.0193,
+          "confusion_matrix_prevalence_matched": {
+            "tp": 51,
+            "fp": 66,
+            "tn": 97,
+            "fn": 66,
+            "threshold": 0.427
+          }
+        },
+        "L1_plus_abcb1_e3": {
+          "n_samples": 280,
+          "n_features_raw": 21,
+          "oos_pearson_r": 0.5392,
+          "oos_pearson_p": 1.6051014297973e-22,
+          "oos_pearson_r_ci95": [
+            0.4378,
+            0.6135
+          ],
+          "oos_spearman_rho": 0.5205,
+          "oos_spearman_p": 7.601470909008137e-21,
+          "oos_rmse": 0.1464,
+          "oos_mae": 0.1031,
+          "oos_cytotoxic_roc_auc": 0.5677,
+          "oos_cytotoxic_roc_ci95": [
+            0.5001,
+            0.6347
+          ],
+          "oos_cytotoxic_pr_auc": 0.5251,
+          "across_repeats_mean_r": 0.5322,
+          "across_repeats_sd_r": 0.0168,
+          "confusion_matrix_prevalence_matched": {
+            "tp": 53,
+            "fp": 64,
+            "tn": 99,
+            "fn": 64,
+            "threshold": 0.438
+          }
+        },
+        "L2a_plus_pre_step2c_pathway": {
+          "n_samples": 280,
+          "n_features_raw": 58,
+          "oos_pearson_r": 0.5441,
+          "oos_pearson_p": 5.640431141394146e-23,
+          "oos_pearson_r_ci95": [
+            0.4443,
+            0.6217
+          ],
+          "oos_spearman_rho": 0.5324,
+          "oos_spearman_p": 6.7971937875577675e-22,
+          "oos_rmse": 0.1464,
+          "oos_mae": 0.102,
+          "oos_cytotoxic_roc_auc": 0.5691,
+          "oos_cytotoxic_roc_ci95": [
+            0.5038,
+            0.6353
+          ],
+          "oos_cytotoxic_pr_auc": 0.5237,
+          "across_repeats_mean_r": 0.5365,
+          "across_repeats_sd_r": 0.0175,
+          "confusion_matrix_prevalence_matched": {
+            "tp": 53,
+            "fp": 64,
+            "tn": 99,
+            "fn": 64,
+            "threshold": 0.4332
+          }
+        },
+        "L2b_plus_inside_fold_omics": {
+          "n_samples": 280,
+          "n_features_raw": 36,
+          "oos_pearson_r": 0.5393,
+          "oos_pearson_p": 1.5853583214414892e-22,
+          "oos_pearson_r_ci95": [
+            0.4327,
+            0.6155
+          ],
+          "oos_spearman_rho": 0.5082,
+          "oos_spearman_p": 8.577798867243509e-20,
+          "oos_rmse": 0.1474,
+          "oos_mae": 0.1048,
+          "oos_cytotoxic_roc_auc": 0.6286,
+          "oos_cytotoxic_roc_ci95": [
+            0.5656,
+            0.6882
+          ],
+          "oos_cytotoxic_pr_auc": 0.5675,
+          "across_repeats_mean_r": 0.5315,
+          "across_repeats_sd_r": 0.0193,
+          "confusion_matrix_prevalence_matched": {
+            "tp": 61,
+            "fp": 56,
+            "tn": 107,
+            "fn": 56,
+            "threshold": 0.4463
+          },
+          "top_inside_fold_selected_features": [
+            {
+              "feature": "ProCan:RTN4",
+              "selected_folds": 48,
+              "pct_folds": 96.0
+            },
+            {
+              "feature": "ProCan:ITGB1",
+              "selected_folds": 44,
+              "pct_folds": 88.0
+            },
+            {
+              "feature": "ProCan:ERLIN1",
+              "selected_folds": 43,
+              "pct_folds": 86.0
+            },
+            {
+              "feature": "ProCan:BSG",
+              "selected_folds": 43,
+              "pct_folds": 86.0
+            },
+            {
+              "feature": "ProCan:CORO1C",
+              "selected_folds": 36,
+              "pct_folds": 72.0
+            },
+            {
+              "feature": "ProCan:FASTKD2",
+              "selected_folds": 30,
+              "pct_folds": 60.0
+            },
+            {
+              "feature": "ProCan:RALB",
+              "selected_folds": 30,
+              "pct_folds": 60.0
+            },
+            {
+              "feature": "ProCan:NCEH1",
+              "selected_folds": 29,
+              "pct_folds": 58.0
+            },
+            {
+              "feature": "ProCan:ALDH1B1",
+              "selected_folds": 28,
+              "pct_folds": 56.0
+            },
+            {
+              "feature": "ProCan:ABCC1",
+              "selected_folds": 27,
+              "pct_folds": 54.0
+            },
+            {
+              "feature": "ProCan:ACADVL",
+              "selected_folds": 23,
+              "pct_folds": 46.0
+            },
+            {
+              "feature": "ProCan:SH3BGRL",
+              "selected_folds": 22,
+              "pct_folds": 44.0
+            },
+            {
+              "feature": "ProCan:LRRC59",
+              "selected_folds": 18,
+              "pct_folds": 36.0
+            },
+            {
+              "feature": "ProCan:COLGALT1",
+              "selected_folds": 18,
+              "pct_folds": 36.0
+            },
+            {
+              "feature": "ProCan:GRPEL1",
+              "selected_folds": 17,
+              "pct_folds": 34.0
+            }
+          ]
+        },
+        "bootstrap_L2b_vs_L0": {
+          "delta_pearson_r": 0.0288,
+          "delta_pearson_r_ci95": [
+            0.0084,
+            0.0506
+          ],
+          "delta_pearson_r_boot_p": 0.004,
+          "delta_roc_auc": 0.0783,
+          "delta_roc_auc_ci95": [
+            0.0351,
+            0.126
+          ],
+          "delta_roc_auc_boot_p": 0.001
+        },
+        "bootstrap_L2b_vs_L1": {
+          "delta_pearson_r": 0.0001,
+          "delta_pearson_r_ci95": [
+            -0.0113,
+            0.011
+          ],
+          "delta_pearson_r_boot_p": 0.984,
+          "delta_roc_auc": 0.0609,
+          "delta_roc_auc_ci95": [
+            0.0144,
+            0.1095
+          ],
+          "delta_roc_auc_boot_p": 0.008
+        }
+      }
+    }
+  },
+  "pillar2_pankinome_drug_crispr_atlas": {
+    "n_pure_kinase_inhibitors": 285,
+    "n_unique_primary_kinases": 76,
+    "median_spearman_r_best_target": 0.0877,
+    "iqr_spearman_r_best_target": [
+      0.0331,
+      0.1565
+    ],
+    "median_spearman_r_max_paralog": 0.0609,
+    "n_sig_positive_p05": 131,
+    "pct_sig_positive_p05": 45.96,
+    "n_sig_positive_fdr05": 109,
+    "pct_sig_positive_fdr05": 38.25,
+    "n_weak_or_discordant_r_lt_0_15": 206,
+    "pct_weak_or_discordant_r_lt_0_15": 72.28,
+    "n_negative_r_lt_0": 45,
+    "pct_negative_r_lt_0": 15.79,
+    "structural_class_comparison": {
+      "single_axis_catalytic_n": 97,
+      "single_axis_median_r": 0.1175,
+      "single_axis_mean_r": 0.161,
+      "multidomain_scaffold_n": 41,
+      "multidomain_scaffold_median_r": 0.045,
+      "multidomain_scaffold_mean_r": 0.0464,
+      "welch_t": 6.186,
+      "welch_p": 1.0096899394020482e-08
+    },
+    "top_10_concordant": [
+      {
+        "drug": "poziotinib",
+        "primary_kinase": "EGFR",
+        "annotated_kinases": "EGFR,ERBB2,ERBB4",
+        "n_targets": 3,
+        "moa": "EGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 562,
+        "spearman_r_best_target": 0.4362,
+        "p_best_target": 1.670348993457411e-27,
+        "spearman_r_max_paralog": 0.4769,
+        "p_max_paralog": 2.952572206080723e-33,
+        "mean_viability_auc": 0.7752,
+        "pct_auc_gt_1_hyperviability": 3.92,
+        "bh_fdr_best_target": 4.760494631353621e-25,
+        "bh_fdr_max_paralog": 8.41483078733006e-31
+      },
+      {
+        "drug": "taselisib",
+        "primary_kinase": "PIK3CA",
+        "annotated_kinases": "PIK3CA",
+        "n_targets": 1,
+        "moa": "PI3K inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 392,
+        "spearman_r_best_target": 0.4288,
+        "p_best_target": 5.789681132971502e-19,
+        "spearman_r_max_paralog": 0.4288,
+        "p_max_paralog": 5.789681132971502e-19,
+        "mean_viability_auc": 0.9154,
+        "pct_auc_gt_1_hyperviability": 20.13,
+        "bh_fdr_best_target": 5.5001970763229264e-17,
+        "bh_fdr_max_paralog": 2.0625739036210975e-17
+      },
+      {
+        "drug": "AST-1306",
+        "primary_kinase": "EGFR",
+        "annotated_kinases": "EGFR,ERBB2",
+        "n_targets": 2,
+        "moa": "EGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 242,
+        "spearman_r_best_target": 0.4163,
+        "p_best_target": 1.4564794506416076e-11,
+        "spearman_r_max_paralog": 0.4009,
+        "p_max_paralog": 9.33428219637492e-11,
+        "mean_viability_auc": 0.9104,
+        "pct_auc_gt_1_hyperviability": 11.64,
+        "bh_fdr_best_target": 2.3060924635158786e-10,
+        "bh_fdr_max_paralog": 1.330135212983426e-09
+      },
+      {
+        "drug": "afatinib",
+        "primary_kinase": "EGFR",
+        "annotated_kinases": "EGFR,ERBB2,ERBB4",
+        "n_targets": 3,
+        "moa": "EGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 325,
+        "spearman_r_best_target": 0.3796,
+        "p_best_target": 1.406777513601071e-12,
+        "spearman_r_max_paralog": 0.4541,
+        "p_max_paralog": 6.155180583144403e-18,
+        "mean_viability_auc": 0.8114,
+        "pct_auc_gt_1_hyperviability": 5.32,
+        "bh_fdr_best_target": 2.672877275842035e-11,
+        "bh_fdr_max_paralog": 1.754226466196155e-16
+      },
+      {
+        "drug": "BMS-690514",
+        "primary_kinase": "EGFR",
+        "annotated_kinases": "EGFR,ERBB2,FLT3,KDR",
+        "n_targets": 4,
+        "moa": "EGFR inhibitor, VEGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 556,
+        "spearman_r_best_target": 0.3667,
+        "p_best_target": 3.8777400643451957e-19,
+        "spearman_r_max_paralog": 0.4249,
+        "p_max_paralog": 8.757763764075687e-26,
+        "mean_viability_auc": 0.8583,
+        "pct_auc_gt_1_hyperviability": 6.82,
+        "bh_fdr_best_target": 5.5001970763229264e-17,
+        "bh_fdr_max_paralog": 8.319875575871903e-24
+      },
+      {
+        "drug": "dacomitinib",
+        "primary_kinase": "ERBB2",
+        "annotated_kinases": "EGFR,ERBB2,ERBB4",
+        "n_targets": 3,
+        "moa": "EGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 553,
+        "spearman_r_best_target": 0.3628,
+        "p_best_target": 1.2019309775803033e-18,
+        "spearman_r_max_paralog": 0.4266,
+        "p_max_paralog": 7.379893983825153e-26,
+        "mean_viability_auc": 0.8039,
+        "pct_auc_gt_1_hyperviability": 0.28,
+        "bh_fdr_best_target": 8.56375821525966e-17,
+        "bh_fdr_max_paralog": 8.319875575871903e-24
+      },
+      {
+        "drug": "AZD8931",
+        "primary_kinase": "EGFR",
+        "annotated_kinases": "EGFR,ERBB2,ERBB3",
+        "n_targets": 3,
+        "moa": "EGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 536,
+        "spearman_r_best_target": 0.3607,
+        "p_best_target": 6.517232374410173e-18,
+        "spearman_r_max_paralog": 0.4156,
+        "p_max_paralog": 8.476892347022462e-24,
+        "mean_viability_auc": 0.8499,
+        "pct_auc_gt_1_hyperviability": 6.71,
+        "bh_fdr_best_target": 3.714822453413798e-16,
+        "bh_fdr_max_paralog": 6.039785797253504e-22
+      },
+      {
+        "drug": "ZM-306416",
+        "primary_kinase": "EGFR",
+        "annotated_kinases": "EGFR,FLT1,FLT4,KDR",
+        "n_targets": 4,
+        "moa": "Abl kinase inhibitor, src inhibitor, VEGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 379,
+        "spearman_r_best_target": 0.357,
+        "p_best_target": 7.844843439050162e-13,
+        "spearman_r_max_paralog": 0.3121,
+        "p_max_paralog": 5.236990814208909e-10,
+        "mean_viability_auc": 0.9989,
+        "pct_auc_gt_1_hyperviability": 40.93,
+        "bh_fdr_best_target": 1.71983106163792e-11,
+        "bh_fdr_max_paralog": 6.784283554770633e-09
+      },
+      {
+        "drug": "lapatinib",
+        "primary_kinase": "ERBB2",
+        "annotated_kinases": "EGFR,ERBB2",
+        "n_targets": 2,
+        "moa": "EGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 546,
+        "spearman_r_best_target": 0.3481,
+        "p_best_target": 5.4030270456642785e-17,
+        "spearman_r_max_paralog": 0.3958,
+        "p_max_paralog": 6.307392759817519e-22,
+        "mean_viability_auc": 0.9126,
+        "pct_auc_gt_1_hyperviability": 7.86,
+        "bh_fdr_best_target": 2.5664378466905324e-15,
+        "bh_fdr_max_paralog": 3.595213873095986e-20
+      },
+      {
+        "drug": "neratinib",
+        "primary_kinase": "ERBB2",
+        "annotated_kinases": "EGFR,ERBB2,KDR",
+        "n_targets": 3,
+        "moa": "EGFR inhibitor",
+        "kinase_structural_class": "SingleAxis_Catalytic_RTK_Lipid",
+        "n_lines": 549,
+        "spearman_r_best_target": 0.3456,
+        "p_best_target": 7.554538405903008e-17,
+        "spearman_r_max_paralog": 0.3594,
+        "p_max_paralog": 3.53156676494053e-18,
+        "mean_viability_auc": 0.8829,
+        "pct_auc_gt_1_hyperviability": 8.45,
+        "bh_fdr_best_target": 3.075776350974796e-15,
+        "bh_fdr_max_paralog": 1.1183294755645012e-16
+      }
+    ],
+    "bottom_10_discordant": [
+      {
+        "drug": "SB-218078",
+        "primary_kinase": "CHEK1",
+        "annotated_kinases": "CHEK1",
+        "n_targets": 1,
+        "moa": "CHK inhibitor",
+        "kinase_structural_class": "CellCycle_MAPK_SerThr_Other",
+        "n_lines": 389,
+        "spearman_r_best_target": -0.0653,
+        "p_best_target": 0.19895175390867847,
+        "spearman_r_max_paralog": -0.0653,
+        "p_max_paralog": 0.19895175390867847,
+        "mean_viability_auc": 0.8948,
+        "pct_auc_gt_1_hyperviability": 19.78,
+        "bh_fdr_best_target": 0.32586925209180095,
+        "bh_fdr_max_paralog": 0.3805453011004924
+      },
+      {
+        "drug": "SU3327",
+        "primary_kinase": "MAPK8",
+        "annotated_kinases": "MAPK8",
+        "n_targets": 1,
+        "moa": "JNK inhibitor",
+        "kinase_structural_class": "MultiDomain_Scaffold_Hub",
+        "n_lines": 394,
+        "spearman_r_best_target": -0.0711,
+        "p_best_target": 0.15897586252090978,
+        "spearman_r_max_paralog": -0.0711,
+        "p_max_paralog": 0.15897586252090978,
+        "mean_viability_auc": 0.8867,
+        "pct_auc_gt_1_hyperviability": 1.7,
+        "bh_fdr_best_target": 0.274594671627026,
+        "bh_fdr_max_paralog": 0.3190712733694316
+      },
+      {
+        "drug": "CHIR-98014",
+        "primary_kinase": "GSK3A",
+        "annotated_kinases": "GSK3A,GSK3B",
+        "n_targets": 2,
+        "moa": "glycogen synthase kinase inhibitor",
+        "kinase_structural_class": "MultiDomain_Scaffold_Hub",
+        "n_lines": 359,
+        "spearman_r_best_target": -0.0723,
+        "p_best_target": 0.17175982395041633,
+        "spearman_r_max_paralog": -0.0953,
+        "p_max_paralog": 0.07137481312954652,
+        "mean_viability_auc": 1.1773,
+        "pct_auc_gt_1_hyperviability": 78.89,
+        "bh_fdr_best_target": 0.29425416737371723,
+        "bh_fdr_max_paralog": 0.16538066456846143
+      },
+      {
+        "drug": "PRT062070",
+        "primary_kinase": "SYK",
+        "annotated_kinases": "SYK",
+        "n_targets": 1,
+        "moa": "JAK inhibitor, syk inhibitor",
+        "kinase_structural_class": "MultiDomain_Scaffold_Hub",
+        "n_lines": 381,
+        "spearman_r_best_target": -0.0773,
+        "p_best_target": 0.13197504083731137,
+        "spearman_r_max_paralog": -0.0773,
+        "p_max_paralog": 0.13197504083731137,
+        "mean_viability_auc": 1.0693,
+        "pct_auc_gt_1_hyperviability": 37.22,
+        "bh_fdr_best_target": 0.23217831258415889,
+        "bh_fdr_max_paralog": 0.27255714955531696
+      },
+      {
+        "drug": "KI-8751",
+        "primary_kinase": "KDR",
+        "annotated_kinases": "KDR",
+        "n_targets": 1,
+        "moa": "KIT inhibitor, PDGFR tyrosine kinase receptor inhibitor, VEGFR inhibitor",
+        "kinase_structural_class": "CellCycle_MAPK_SerThr_Other",
+        "n_lines": 383,
+        "spearman_r_best_target": -0.0778,
+        "p_best_target": 0.1286976943093654,
+        "spearman_r_max_paralog": -0.0778,
+        "p_max_paralog": 0.1286976943093654,
+        "mean_viability_auc": 0.9477,
+        "pct_auc_gt_1_hyperviability": 20.79,
+        "bh_fdr_best_target": 0.2286277745458909,
+        "bh_fdr_max_paralog": 0.26867935548823674
+      },
+      {
+        "drug": "UNC2250",
+        "primary_kinase": "MERTK",
+        "annotated_kinases": "MERTK",
+        "n_targets": 1,
+        "moa": "MER tyrosine kinase inhibitor",
+        "kinase_structural_class": "CellCycle_MAPK_SerThr_Other",
+        "n_lines": 372,
+        "spearman_r_best_target": -0.0812,
+        "p_best_target": 0.11797189164330846,
+        "spearman_r_max_paralog": -0.0812,
+        "p_max_paralog": 0.11797189164330846,
+        "mean_viability_auc": 0.9677,
+        "pct_auc_gt_1_hyperviability": 30.79,
+        "bh_fdr_best_target": 0.2155255712714289,
+        "bh_fdr_max_paralog": 0.25337195392256096
+      },
+      {
+        "drug": "telatinib",
+        "primary_kinase": "KDR",
+        "annotated_kinases": "KDR",
+        "n_targets": 1,
+        "moa": "KIT inhibitor, PDGFR tyrosine kinase receptor inhibitor, VEGFR inhibitor",
+        "kinase_structural_class": "CellCycle_MAPK_SerThr_Other",
+        "n_lines": 383,
+        "spearman_r_best_target": -0.0908,
+        "p_best_target": 0.0758669819048659,
+        "spearman_r_max_paralog": -0.0908,
+        "p_max_paralog": 0.0758669819048659,
+        "mean_viability_auc": 1.1229,
+        "pct_auc_gt_1_hyperviability": 54.19,
+        "bh_fdr_best_target": 0.14816185970360027,
+        "bh_fdr_max_paralog": 0.17437169228134503
+      },
+      {
+        "drug": "GW-441756",
+        "primary_kinase": "NTRK1",
+        "annotated_kinases": "NTRK1",
+        "n_targets": 1,
+        "moa": "growth factor receptor inhibitor",
+        "kinase_structural_class": "CellCycle_MAPK_SerThr_Other",
+        "n_lines": 357,
+        "spearman_r_best_target": -0.0937,
+        "p_best_target": 0.07714820557824673,
+        "spearman_r_max_paralog": -0.0937,
+        "p_max_paralog": 0.07714820557824673,
+        "mean_viability_auc": 1.0616,
+        "pct_auc_gt_1_hyperviability": 63.32,
+        "bh_fdr_best_target": 0.1485624229040562,
+        "bh_fdr_max_paralog": 0.17589790871840252
+      },
+      {
+        "drug": "PQ-401",
+        "primary_kinase": "IGF1R",
+        "annotated_kinases": "IGF1R",
+        "n_targets": 1,
+        "moa": "IGF-1 inhibitor",
+        "kinase_structural_class": "MultiDomain_Scaffold_Hub",
+        "n_lines": 350,
+        "spearman_r_best_target": -0.1456,
+        "p_best_target": 0.006353316488181512,
+        "spearman_r_max_paralog": -0.1456,
+        "p_max_paralog": 0.006353316488181512,
+        "mean_viability_auc": 1.2451,
+        "pct_auc_gt_1_hyperviability": 68.32,
+        "bh_fdr_best_target": 0.018476481623793173,
+        "bh_fdr_max_paralog": 0.02081258849576702
+      },
+      {
+        "drug": "NVP-TAE226",
+        "primary_kinase": "PTK2",
+        "annotated_kinases": "PTK2",
+        "n_targets": 1,
+        "moa": "protein tyrosine kinase inhibitor",
+        "kinase_structural_class": "MultiDomain_Scaffold_Hub",
+        "n_lines": 386,
+        "spearman_r_best_target": -0.1561,
+        "p_best_target": 0.002095658711249528,
+        "spearman_r_max_paralog": -0.1561,
+        "p_max_paralog": 0.002095658711249528,
+        "mean_viability_auc": 0.6762,
+        "pct_auc_gt_1_hyperviability": 0.65,
+        "bh_fdr_best_target": 0.007110270627453755,
+        "bh_fdr_max_paralog": 0.0077566588663131875
+      }
+    ]
+  },
+  "pillar3_modality_class_contrasts": {
+    "raf_monomer_vs_dimer_paradox": {
+      "dabrafenib": {
+        "drug": "dabrafenib",
+        "modality_class": "Monomer_Selective_TypeI_5",
+        "screens": [
+          "HTS002",
+          "MTS010"
+        ],
+        "braf_mut_n": 58,
+        "braf_mut_mean_auc": 0.6661,
+        "braf_mut_mean_lfc": -1.399,
+        "ras_mut_n": 164,
+        "ras_mut_mean_auc": 0.9591,
+        "ras_mut_pct_auc_gt_1_surge": 20.12,
+        "ras_mut_mean_lfc": -0.232,
+        "ras_mut_pct_lfc_gt_0_surge": 39.84,
+        "wt_n": 423,
+        "wt_mean_auc": 0.9933,
+        "wt_pct_auc_gt_1_surge": 23.17,
+        "welch_t_ras_vs_braf_auc": 9.0887,
+        "welch_p_ras_vs_braf_auc": 1.696140712965513e-14
+      },
+      "vemurafenib": {
+        "drug": "vemurafenib",
+        "modality_class": "Monomer_Selective_TypeI_5",
+        "screens": [
+          "HTS002",
+          "MTS010"
+        ],
+        "braf_mut_n": 56,
+        "braf_mut_mean_auc": 0.8536,
+        "braf_mut_mean_lfc": -1.179,
+        "ras_mut_n": 157,
+        "ras_mut_mean_auc": 1.0694,
+        "ras_mut_pct_auc_gt_1_surge": 44.59,
+        "ras_mut_mean_lfc": -0.1448,
+        "ras_mut_pct_lfc_gt_0_surge": 39.37,
+        "wt_n": 395,
+        "wt_mean_auc": 1.0604,
+        "wt_pct_auc_gt_1_surge": 43.04,
+        "welch_t_ras_vs_braf_auc": 8.4987,
+        "welch_p_ras_vs_braf_auc": 9.866268464870764e-14
+      },
+      "lgx818": {
+        "drug": "lgx818",
+        "modality_class": "Monomer_Selective_TypeI_5",
+        "screens": [
+          "HTS002"
+        ],
+        "braf_mut_n": 47,
+        "braf_mut_mean_auc": 0.7941,
+        "braf_mut_mean_lfc": -1.3572,
+        "ras_mut_n": 112,
+        "ras_mut_mean_auc": 1.1553,
+        "ras_mut_pct_auc_gt_1_surge": 54.46,
+        "ras_mut_mean_lfc": -0.1031,
+        "ras_mut_pct_lfc_gt_0_surge": 48.21,
+        "wt_n": 275,
+        "wt_mean_auc": 1.2771,
+        "wt_pct_auc_gt_1_surge": 73.45,
+        "welch_t_ras_vs_braf_auc": 4.8268,
+        "welch_p_ras_vs_braf_auc": 8.636170659337947e-06
+      },
+      "plx-4720": {
+        "drug": "plx-4720",
+        "modality_class": "Monomer_Selective_Tool",
+        "screens": [
+          "HTS002"
+        ],
+        "braf_mut_n": 48,
+        "braf_mut_mean_auc": 0.8291,
+        "braf_mut_mean_lfc": -1.2553,
+        "ras_mut_n": 120,
+        "ras_mut_mean_auc": 0.8903,
+        "ras_mut_pct_auc_gt_1_surge": 8.33,
+        "ras_mut_mean_lfc": -0.3567,
+        "ras_mut_pct_lfc_gt_0_surge": 24.37,
+        "wt_n": 300,
+        "wt_mean_auc": 0.9012,
+        "wt_pct_auc_gt_1_surge": 12.33,
+        "welch_t_ras_vs_braf_auc": 3.0135,
+        "welch_p_ras_vs_braf_auc": 0.003208455104255365
+      },
+      "tak-632": {
+        "drug": "tak-632",
+        "modality_class": "PanRAF_TypeII_Dimer",
+        "screens": [
+          "HTS002"
+        ],
+        "braf_mut_n": 46,
+        "braf_mut_mean_auc": 0.7086,
+        "braf_mut_mean_lfc": -1.2805,
+        "ras_mut_n": 108,
+        "ras_mut_mean_auc": 0.7767,
+        "ras_mut_pct_auc_gt_1_surge": 0.0,
+        "ras_mut_mean_lfc": -0.5538,
+        "ras_mut_pct_lfc_gt_0_surge": 29.63,
+        "wt_n": 292,
+        "wt_mean_auc": 0.7915,
+        "wt_pct_auc_gt_1_surge": 1.71,
+        "welch_t_ras_vs_braf_auc": 4.764,
+        "welch_p_ras_vs_braf_auc": 1.087979801919792e-05
+      },
+      "az-628": {
+        "drug": "az-628",
+        "modality_class": "PanRAF_TypeII_Dimer",
+        "screens": [
+          "HTS002"
+        ],
+        "braf_mut_n": 47,
+        "braf_mut_mean_auc": 0.8511,
+        "braf_mut_mean_lfc": -1.1016,
+        "ras_mut_n": 118,
+        "ras_mut_mean_auc": 0.9512,
+        "ras_mut_pct_auc_gt_1_surge": 25.42,
+        "ras_mut_mean_lfc": -0.3254,
+        "ras_mut_pct_lfc_gt_0_surge": 45.76,
+        "wt_n": 281,
+        "wt_mean_auc": 1.0469,
+        "wt_pct_auc_gt_1_surge": 43.77,
+        "welch_t_ras_vs_braf_auc": 3.7227,
+        "welch_p_ras_vs_braf_auc": 0.0003194782501733762
+      },
+      "raf265": {
+        "drug": "raf265",
+        "modality_class": "PanRAF_TypeII_Dimer",
+        "screens": [
+          "HTS002"
+        ],
+        "braf_mut_n": 47,
+        "braf_mut_mean_auc": 0.8029,
+        "braf_mut_mean_lfc": -0.8492,
+        "ras_mut_n": 117,
+        "ras_mut_mean_auc": 0.8677,
+        "ras_mut_pct_auc_gt_1_surge": 12.82,
+        "ras_mut_mean_lfc": -0.262,
+        "ras_mut_pct_lfc_gt_0_surge": 46.15,
+        "wt_n": 297,
+        "wt_mean_auc": 0.8954,
+        "wt_pct_auc_gt_1_surge": 18.18,
+        "welch_t_ras_vs_braf_auc": 2.4417,
+        "welch_p_ras_vs_braf_auc": 0.01663705906780071
+      },
+      "sorafenib": {
+        "drug": "sorafenib",
+        "modality_class": "MultiKinase_TypeII_RAF",
+        "screens": [
+          "HTS002",
+          "MTS010"
+        ],
+        "braf_mut_n": 59,
+        "braf_mut_mean_auc": 0.9645,
+        "braf_mut_mean_lfc": -0.0897,
+        "ras_mut_n": 174,
+        "ras_mut_mean_auc": 0.922,
+        "ras_mut_pct_auc_gt_1_surge": 14.94,
+        "ras_mut_mean_lfc": -0.1633,
+        "ras_mut_pct_lfc_gt_0_surge": 38.17,
+        "wt_n": 479,
+        "wt_mean_auc": 0.9389,
+        "wt_pct_auc_gt_1_surge": 17.33,
+        "welch_t_ras_vs_braf_auc": -2.4065,
+        "welch_p_ras_vs_braf_auc": 0.01777130797664223
+      },
+      "vemurafenib_vs_az628_ras_mut_welch": {
+        "t": 5.3722,
+        "p": 1.7677270891882658e-07
+      },
+      "lgx818_vs_az628_ras_mut_welch": {
+        "t": 5.8199,
+        "p": 2.838898527937219e-08
+      },
+      "vemurafenib_vs_tak632_ras_mut_welch": {
+        "t": 18.7106,
+        "p": 2.330708113994352e-46
+      }
+    },
+    "mtor_allosteric_frb_vs_catalytic": {
+      "everolimus": {
+        "drug": "everolimus",
+        "modality_class": "Allosteric_FRB_Rapalog",
+        "n_crispr": 564,
+        "spearman_r_RPTOR_crispr": 0.2185,
+        "p_RPTOR_crispr": 1.5888783537398378e-07,
+        "spearman_r_RICTOR_crispr": 0.0824,
+        "p_RICTOR_crispr": 0.05056515394455447,
+        "spearman_r_MTOR_crispr": 0.1371,
+        "spearman_r_RPPA_S6_pS235_S236": 0.0131,
+        "p_RPPA_S6": 0.7393236668194886
+      },
+      "temsirolimus": {
+        "drug": "temsirolimus",
+        "modality_class": "Allosteric_FRB_Rapalog",
+        "n_crispr": 558,
+        "spearman_r_RPTOR_crispr": 0.2074,
+        "p_RPTOR_crispr": 7.691658564152495e-07,
+        "spearman_r_RICTOR_crispr": 0.0504,
+        "p_RICTOR_crispr": 0.2343305209619292,
+        "spearman_r_MTOR_crispr": 0.1569,
+        "spearman_r_RPPA_S6_pS235_S236": 0.1031,
+        "p_RPPA_S6": 0.009584221053995154
+      },
+      "sirolimus": {
+        "drug": "sirolimus",
+        "modality_class": "Allosteric_FRB_Rapalog",
+        "n_crispr": 364,
+        "spearman_r_RPTOR_crispr": 0.1951,
+        "p_RPTOR_crispr": 0.00018007387885064376,
+        "spearman_r_RICTOR_crispr": 0.0569,
+        "p_RICTOR_crispr": 0.2787003697219893,
+        "spearman_r_MTOR_crispr": 0.0801,
+        "spearman_r_RPPA_S6_pS235_S236": 0.0688,
+        "p_RPPA_S6": 0.15808807741149034
+      },
+      "deforolimus": {
+        "drug": "deforolimus",
+        "modality_class": "Allosteric_FRB_Rapalog",
+        "n_crispr": 395,
+        "spearman_r_RPTOR_crispr": 0.1775,
+        "p_RPTOR_crispr": 0.00039236576614429226,
+        "spearman_r_RICTOR_crispr": 0.0873,
+        "p_RICTOR_crispr": 0.08314771887320148,
+        "spearman_r_MTOR_crispr": 0.1061,
+        "spearman_r_RPPA_S6_pS235_S236": 0.0811,
+        "p_RPPA_S6": 0.08340842154574714
+      },
+      "azd2014": {
+        "drug": "azd2014",
+        "modality_class": "Catalytic_ATP_mTORC1_2",
+        "n_crispr": 575,
+        "spearman_r_RPTOR_crispr": 0.0848,
+        "p_RPTOR_crispr": 0.04204727094967474,
+        "spearman_r_RICTOR_crispr": 0.0932,
+        "p_RICTOR_crispr": 0.0254194933791862,
+        "spearman_r_MTOR_crispr": 0.1381,
+        "spearman_r_RPPA_S6_pS235_S236": -0.0747,
+        "p_RPPA_S6": 0.056102082450882045
+      },
+      "pp242": {
+        "drug": "pp242",
+        "modality_class": "Catalytic_ATP_mTORC1_2",
+        "n_crispr": 391,
+        "spearman_r_RPTOR_crispr": 0.0693,
+        "p_RPTOR_crispr": 0.17163250813444308,
+        "spearman_r_RICTOR_crispr": 0.1213,
+        "p_RICTOR_crispr": 0.016415594926527236,
+        "spearman_r_MTOR_crispr": 0.0729,
+        "spearman_r_RPPA_S6_pS235_S236": -0.0703,
+        "p_RPPA_S6": 0.13729017360801965
+      },
+      "azd8055": {
+        "drug": "azd8055",
+        "modality_class": "Catalytic_ATP_mTORC1_2",
+        "n_crispr": 380,
+        "spearman_r_RPTOR_crispr": 0.1784,
+        "p_RPTOR_crispr": 0.0004740974833245131,
+        "spearman_r_RICTOR_crispr": 0.1411,
+        "p_RICTOR_crispr": 0.005873208510677719,
+        "spearman_r_MTOR_crispr": 0.1912,
+        "spearman_r_RPPA_S6_pS235_S236": -0.0727,
+        "p_RPPA_S6": 0.12888652992606775
+      },
+      "osi-027": {
+        "drug": "osi-027",
+        "modality_class": "Catalytic_ATP_mTORC1_2",
+        "n_crispr": 399,
+        "spearman_r_RPTOR_crispr": 0.0015,
+        "p_RPTOR_crispr": 0.9768382636793153,
+        "spearman_r_RICTOR_crispr": 0.0676,
+        "p_RICTOR_crispr": 0.177952330703272,
+        "spearman_r_MTOR_crispr": 0.0326,
+        "spearman_r_RPPA_S6_pS235_S236": -0.0596,
+        "p_RPPA_S6": 0.2025451858676719
+      },
+      "mln0128": {
+        "drug": "mln0128",
+        "modality_class": "Catalytic_ATP_mTORC1_2",
+        "n_crispr": 560,
+        "spearman_r_RPTOR_crispr": 0.1196,
+        "p_RPTOR_crispr": 0.0046085738792100255,
+        "spearman_r_RICTOR_crispr": 0.0748,
+        "p_RICTOR_crispr": 0.07706022349615078,
+        "spearman_r_MTOR_crispr": 0.1739,
+        "spearman_r_RPPA_S6_pS235_S236": -0.0352,
+        "p_RPPA_S6": 0.37810255903373113
+      }
+    },
+    "cdk4_6_paralog_stoichiometry_vs_p16": {
+      "palbociclib": {
+        "procan_dia_ms": {
+          "n_ratio_rb1_intact": 182,
+          "r_log2_CDK6_CDK4_vs_discordance": 0.3621,
+          "p_log2_CDK6_CDK4_vs_discordance": 5.097553013009573e-07,
+          "r_log2_CDK6_CDK4_vs_CDK6_crispr": 0.3702,
+          "p_log2_CDK6_CDK4_vs_CDK6_crispr": 2.6844024973597305e-07,
+          "r_log2_CDK6_CDK4_vs_drug": -0.0024,
+          "n_p16_rb1_intact": 83,
+          "r_CDKN2A_prot_vs_drug": -0.1267,
+          "p_CDKN2A_prot_vs_drug": 0.253762643704287,
+          "r_CDKN2A_prot_vs_dual_CDK46_crispr": -0.0654,
+          "p_CDKN2A_prot_vs_dual_CDK46_crispr": 0.5568974832019273,
+          "r_CDKN2A_prot_vs_dual_discordance": 0.0609,
+          "p_CDKN2A_prot_vs_dual_discordance": 0.5844858851051776
+        },
+        "ccle_tmt_ms": {
+          "n_ratio_rb1_intact": 255,
+          "r_log2_CDK6_CDK4_vs_discordance": 0.4581,
+          "p_log2_CDK6_CDK4_vs_discordance": 1.2406760237979715e-14,
+          "r_log2_CDK6_CDK4_vs_CDK6_crispr": 0.573,
+          "p_log2_CDK6_CDK4_vs_CDK6_crispr": 1.1749749653807863e-23,
+          "r_log2_CDK6_CDK4_vs_drug": 0.1898,
+          "n_p16_rb1_intact": 255,
+          "r_CDKN2A_prot_vs_drug": -0.2475,
+          "p_CDKN2A_prot_vs_drug": 6.47970551217895e-05,
+          "r_CDKN2A_prot_vs_dual_CDK46_crispr": -0.2006,
+          "p_CDKN2A_prot_vs_dual_CDK46_crispr": 0.0012784468296462477,
+          "r_CDKN2A_prot_vs_dual_discordance": -0.0701,
+          "p_CDKN2A_prot_vs_dual_discordance": 0.2645938560006419
+        }
+      },
+      "ribociclib": {
+        "procan_dia_ms": {
+          "n_ratio_rb1_intact": 180,
+          "r_log2_CDK6_CDK4_vs_discordance": 0.3772,
+          "p_log2_CDK6_CDK4_vs_discordance": 1.792307255950947e-07,
+          "r_log2_CDK6_CDK4_vs_CDK6_crispr": 0.385,
+          "p_log2_CDK6_CDK4_vs_CDK6_crispr": 9.493366903948247e-08,
+          "r_log2_CDK6_CDK4_vs_drug": -0.003,
+          "n_p16_rb1_intact": 78,
+          "r_CDKN2A_prot_vs_drug": 0.1346,
+          "p_CDKN2A_prot_vs_drug": 0.24007360011023116,
+          "r_CDKN2A_prot_vs_dual_CDK46_crispr": -0.047,
+          "p_CDKN2A_prot_vs_dual_CDK46_crispr": 0.6827975757572116,
+          "r_CDKN2A_prot_vs_dual_discordance": -0.119,
+          "p_CDKN2A_prot_vs_dual_discordance": 0.2994802647797259
+        },
+        "ccle_tmt_ms": {
+          "n_ratio_rb1_intact": 252,
+          "r_log2_CDK6_CDK4_vs_discordance": 0.5303,
+          "p_log2_CDK6_CDK4_vs_discordance": 1.1105382484044946e-19,
+          "r_log2_CDK6_CDK4_vs_CDK6_crispr": 0.5871,
+          "p_log2_CDK6_CDK4_vs_CDK6_crispr": 9.615972656025177e-25,
+          "r_log2_CDK6_CDK4_vs_drug": 0.0279,
+          "n_p16_rb1_intact": 252,
+          "r_CDKN2A_prot_vs_drug": -0.1578,
+          "p_CDKN2A_prot_vs_drug": 0.012149057229751244,
+          "r_CDKN2A_prot_vs_dual_CDK46_crispr": -0.1979,
+          "p_CDKN2A_prot_vs_dual_CDK46_crispr": 0.0015932303989955317,
+          "r_CDKN2A_prot_vs_dual_discordance": -0.1249,
+          "p_CDKN2A_prot_vs_dual_discordance": 0.047697288946128125
+        }
+      },
+      "abemaciclib": {
+        "procan_dia_ms": {
+          "n_ratio_rb1_intact": 183,
+          "r_log2_CDK6_CDK4_vs_discordance": 0.3806,
+          "p_log2_CDK6_CDK4_vs_discordance": 1.0717902984999544e-07,
+          "r_log2_CDK6_CDK4_vs_CDK6_crispr": 0.3826,
+          "p_log2_CDK6_CDK4_vs_CDK6_crispr": 9.068129432639146e-08,
+          "r_log2_CDK6_CDK4_vs_drug": -0.0399,
+          "n_p16_rb1_intact": 84,
+          "r_CDKN2A_prot_vs_drug": -0.1786,
+          "p_CDKN2A_prot_vs_drug": 0.10410940500161137,
+          "r_CDKN2A_prot_vs_dual_CDK46_crispr": -0.0829,
+          "p_CDKN2A_prot_vs_dual_CDK46_crispr": 0.45354899415746386,
+          "r_CDKN2A_prot_vs_dual_discordance": -0.0422,
+          "p_CDKN2A_prot_vs_dual_discordance": 0.7031028174295467
+        },
+        "ccle_tmt_ms": {
+          "n_ratio_rb1_intact": 258,
+          "r_log2_CDK6_CDK4_vs_discordance": 0.5669,
+          "p_log2_CDK6_CDK4_vs_discordance": 2.4513776614913102e-23,
+          "r_log2_CDK6_CDK4_vs_CDK6_crispr": 0.585,
+          "p_log2_CDK6_CDK4_vs_CDK6_crispr": 4.348047982835892e-25,
+          "r_log2_CDK6_CDK4_vs_drug": 0.0004,
+          "n_p16_rb1_intact": 258,
+          "r_CDKN2A_prot_vs_drug": -0.1411,
+          "p_CDKN2A_prot_vs_drug": 0.023440404972022,
+          "r_CDKN2A_prot_vs_dual_CDK46_crispr": -0.1723,
+          "p_CDKN2A_prot_vs_dual_CDK46_crispr": 0.005523908645140876,
+          "r_CDKN2A_prot_vs_dual_discordance": -0.1358,
+          "p_CDKN2A_prot_vs_dual_discordance": 0.02925797917716846
+        }
+      }
+    }
+  }
+}

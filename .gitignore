@@ -1,0 +1,24 @@
+# Large raw public datasets (~1.9 GB; fetched reproducibly via fetch_*.py scripts)
+data/
+
+# Unpublished manuscript PDFs, LaTeX sources & cover letters (mirrors PrabakaranLab repo convention)
+manuscript/
+main.pdf
+Prabakaran_2014_Reference_and_Citations.md
+
+# Python cache & OS metadata
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Local tool metadata
+.licenses/
